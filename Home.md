@@ -6,7 +6,7 @@ BioHackathon 2015 action items (will be prepared in the Google Docs)
 
 ## Symposium slides
 
-Symposium slides will be linked here.
+* [Lightning talk about Dydra](https://speakerdeck.com/bendiken/dydra-at-biohackathon-2015) by @bendiken
 
 ## Publication
 
