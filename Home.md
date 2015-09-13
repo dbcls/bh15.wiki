@@ -6,8 +6,14 @@ BioHackathon 2015 action items (will be prepared in the Google Docs)
 
 ## Symposium slides
 
+### Software development in bioinformatics
+
 * [Bionode: Modular and universal bioinformatics](https://www.dropbox.com/s/hae8rs2dti05eft/bmpvieira-biohack15.pdf?dl=0) by [@bmpvieira](https://twitter.com/bmpvieira)
-* [Lightning talk about Dydra](https://speakerdeck.com/bendiken/dydra-at-biohackathon-2015) by [@bendiken](https://twitter.com/bendiken)
+
+### Lightning talks
+
+* [Semantic Wet Lab: Publishing Protocols and Workflow](https://speakerdeck.com/inutano/semantic-wet-lab-publishing-protocols-and-workflow) by [@inutano](https://twitter.com/inutano)
+* [Dydra at BioHackathon 2015](https://speakerdeck.com/bendiken/dydra-at-biohackathon-2015) by [@bendiken](https://twitter.com/bendiken)
 
 ## Publication
 
