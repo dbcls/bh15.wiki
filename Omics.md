@@ -21,3 +21,10 @@
  * Data curation (adding/correcting more terminology)
  * RDF standardization (following the guidelines)
  * R package distribution (for the benefit to the potential users)
+
+# Day 1
+
+## Group name
+
+Participants: Foo Bar, ...
+
