@@ -33,7 +33,7 @@ Participants: Foo Bar, ...
 ## AtMet
 - [x] creating [SummarizedExperiment](http://bioconductor.jp/packages/3.2/bioc/html/SummarizedExperiment.html) for AtMetExpress project
 
-  We tried to convert our dataset called '[MeKO](http://www.ncbi.nlm.nih.gov/pubmed/24828308)' (in Bioconductor's ExpressionSet) into SummarizedExperiment. Using our MetaboLights's metadata (ISAtab format file) we integrated them with the SummarizedExperiment data.
+  We tried to convert our dataset called '[MeKO](http://www.ncbi.nlm.nih.gov/pubmed/24828308)' (in Bioconductor's ExpressionSet) into SummarizedExperiment. Using our MetaboLights's metadata ([MTBLS47](http://www.ebi.ac.uk/metabolights/MTBLS47), ISAtab format file) we integrated them with the SummarizedExperiment data.
   [Results](https://github.com/afukushima/PVT/tree/master/data/SummarizedExperiment)
 
 - [ ] sqlite driver for d2rq
