@@ -15,7 +15,7 @@
   * KEGG OC RDF application
 * Public NGS data
   * DBCLS SRA update (Takeru Nakazato, Oishi)
-  * AOE update: Inclusion of RNA-seq data in SRA (Bono, Oishi)
+  * AOE update: Inclusion of RNA-seq data in SRA (Bono, Nakazato, Oishi)
 * GGGenome & CRISPRdirect update [Yuki Naito]
 
 # Day 1
