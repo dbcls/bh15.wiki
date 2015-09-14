@@ -2,6 +2,7 @@
  * Metabolite curation in AtMet metabolome data set
  * Flavonoids, glucosinolate etc.
  * Name, IDs (PubChem etc.)
+ * Serialization of metabolome profiles
  * Make secondary metabolite pathway maps (Wikipathway format)
  * Conversion from Bioconductor sqlite db to RDF with D2RQ
 
@@ -36,4 +37,4 @@ Participants: Foo Bar, ...
 ## PIERO
 ### RDF standarization
 - [ ] definition page for predicates
-- [ ] PIEROutil R package installation with devutil
+- [x] PIEROutil R package installation with devutil
