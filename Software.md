@@ -50,6 +50,11 @@ Development of tools and applications for Linked Open Data
       * biogem simplification
         * Switch from jeweler to bundler
     * Split independent functional components from bioruby core to biogems
+      * Components having external dependencies
+        * bioruby-phyloxml ?
+          * Based on https://github.com/csw/bioruby-phyloxml
+          * Adding support for Nokogiri (XML parser) based on https://github.com/csw/bioruby/tree/phyloxml-nokogiri
+        * bioruby-biosql ?
 
 # Day 1
 
