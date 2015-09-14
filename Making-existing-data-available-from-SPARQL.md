@@ -9,7 +9,7 @@
 # Use case
 
 * How many SNPs within a gene model or upstream region
-** what is know about those genes (previous annotation related to disease?)
+* what is know about those genes (previous annotation related to disease?)
 
 # Day 1
 
