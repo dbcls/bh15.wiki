@@ -49,5 +49,5 @@ Participants: Foo Bar, ...
 ** give some feedbacks to Issaku
 
 ## Proteomics
+* [jPOST repository](http://jpost.org/repository/)
 * [metadata candidates](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780)
-
