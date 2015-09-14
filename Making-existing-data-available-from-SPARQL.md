@@ -2,4 +2,6 @@
 
 
 # Existing tools
-** [tabix](http://www.htslib.org/doc/tabix.html)
+
+* [bio-vcf](https://github.com/pjotrp/bioruby-vcf)
+* [tabix](http://www.htslib.org/doc/tabix.html)
