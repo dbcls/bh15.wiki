@@ -49,3 +49,10 @@ Development of tools and applications for Linked Open Data
     * Biogems
       * biogem simplification
     * Split independent functional components from bioruby core to biogems
+
+# Day 1
+
+## Group name
+
+Participants: Foo Bar, ...
+
