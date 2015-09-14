@@ -48,6 +48,6 @@ Participants: Foo Bar, ...
 * Reviewed GlycoNAVI RDF (S Kawashima)
 ** give some feedbacks to Issaku
 
-
-
+## Proteomics
+* [metadata candidates](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780)
 
