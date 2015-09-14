@@ -2,7 +2,7 @@ Welcome to the [BioHackathon 2015](http://2015.biohackathon.org/) wiki!
 
 ## Working groups
 
-BioHackathon 2015 action items (will be prepared in the Google Docs)
+BioHackathon 2015 action items (will be prepared in the Google Docs at [http://tinyurl.com/bh15wg](http://tinyurl.com/bh15wg))
 
 ## Symposium slides
 
