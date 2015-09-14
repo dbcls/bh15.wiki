@@ -24,7 +24,7 @@ Development of tools and applications for Linked Open Data
 * SMART API - semantic annotation of web APIs  http://smartapi.info - (MichelD) [Nick interested]
   * develop documentation 
   * annotate biohack15 APIs 
-* [Semantic Wetlab](https://docs.google.com/document/d/1Vaanru1SrN6tRjYQyxfxq-SpIPv8FTpyxQ8FzwdZijQ/edit?usp=sharing) (Alexander Garcia, Ohta Tazro, Jean-Luc Perret)
+* [Semantic Wetlab](https://docs.google.com/document/d/1Vaanru1SrN6tRjYQyxfxq-SpIPv8FTpyxQ8FzwdZijQ/edit?usp=sharing) (Alexander Garcia, Ohta Tazro, Erick Antezana, Jean-Luc Perret)
   * Ontologies for representing investigations [OBI?][SIO?][EDAM][ISA]
     * experimental design
     * rdf specification for workflows
