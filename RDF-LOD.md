@@ -27,5 +27,5 @@ Progress:
 Next steps:
 * replace data with meta(data), metadata, or data
 * compare to published [FAIR principles](https://www.force11.org/group/fairgroup/fairprinciples)
-
+* initiate discussion with FAIR principles stewards and Barend Mons
 
