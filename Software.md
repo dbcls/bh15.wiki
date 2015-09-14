@@ -48,6 +48,7 @@ Development of tools and applications for Linked Open Data
     * UniProt RDF module (alternative to SPTRParser)
     * Biogems
       * biogem simplification
+        * Switch from jeweler to bundler
     * Split independent functional components from bioruby core to biogems
 
 # Day 1
