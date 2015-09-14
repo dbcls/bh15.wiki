@@ -2,7 +2,8 @@
  * Metabolite curation in AtMet metabolome data set
  * Flavonoids, glucosinolate etc.
  * Name, IDs (PubChem etc.)
- * Make secondary metabolite pathway maps (Wikipathway format)	
+ * Make secondary metabolite pathway maps (Wikipathway format)
+ * Conversion from Bioconductor sqlite db to RDF with D2RQ
 
 * Glycomics (Thomas, Aoki, Shinmachi, Matsubara, Issaku, E. Bolton, Mas Kot, Okuda, S-Kawashima)
  * Glycan ontology
