@@ -6,6 +6,8 @@ BioHackathon 2015 action items (will be prepared in the Google Docs at [http://t
 
 ## Symposium slides
 
+* [The UniProt SPARQL endpoint in production](www.slideshare.net/jervenbolleman/sparqluniprotorg-in-production)
+
 ### Software development in bioinformatics
 
 * [Bionode: Modular and universal bioinformatics](https://www.dropbox.com/s/hae8rs2dti05eft/bmpvieira-biohack15.pdf?dl=0) by [@bmpvieira](https://twitter.com/bmpvieira)
