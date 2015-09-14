@@ -9,6 +9,8 @@ The room-wide chat channel on Freenode IRC is #biohack15.
 ## Symposium slides
 
 * [The UniProt SPARQL endpoint in production](http://www.slideshare.net/jervenbolleman/sparqluniprotorg-in-production)
+* [Efforts in the semantic standardization of orthology content](https://speakerdeck.com/jesualdotomasfernandezbreis/efforts-in-the-semantic-standardization-of-orthology-content)
+
 
 ### Software development in bioinformatics
 
