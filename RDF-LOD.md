@@ -1,0 +1,20 @@
+# RDF / LOD (data)
+Standardization of RDF data, metadata, ontologies and provenance
+
+* Provenance vocabularies (Arto Bendiken, S Kawashima, T Katayama)
+* Making existing data available from SPARQL (Jerven Bolleman, Arto Bendiken, Shin Kawano, Kieron Taylor, Joe Miyamoto, Raoul)
+  * VCF file as SPARQL database
+  * On the demand/fly conversion into triples - without conversion
+  * Gene Expression Analyses/generic datasets
+  * SPARQL endpoint for Tara Ocean data, link to MicrobeDB
+* Create a Phenotype RDF data (mouse, rat, cell) (T,Takatsuki, [S Kawashima (interested)], [R Vos (interested)], Rob H (interested)),S.Kumagai(interested)  [why not use Bio2RDF? ]
+* FAIR - Findable Accessible Interoperable Reusable Data (MarkW and MichelD - group leads)
+  * FAIR Principles - revisited (http://datafairport.org ; https://www.force11.org/group/fairgroup/fairprinciples)  (MarkW, MarkT, MichelD Erick [interested] Nick [Interested])  (potential new document describing the principles https://docs.google.com/document/d/1XEW76g3cLqOBmgQZGZOxWB0I1rwQrJSixpWL4UallTc/edit)
+  * Server and Client for Triple Pattern Fragments (in Perl + other languages)  (MarkW) (http://www.hydra-cg.com/spec/latest/triple-pattern-fragments/) - a way to expose non-RDF data sources as triples; a way to push SPARQL query resolution to the client, rather than the server. (Client-side algorithm here:  http://ceur-ws.org/Vol-1272/paper_10.pdf)
+* NBDC RDF portal [Akio, Shuichi, Toshiaki]
+* NBDC NikkajiRDF [Tatsuya]
+
+# Day 1
+
+Participants: Foo Bar
+
