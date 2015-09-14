@@ -44,6 +44,9 @@ Participants: Foo Bar, ...
 - [x] PIEROutil R package installation with devutil
 
 ## Glycomics
-### Refinement of RDF (GlycoEpitope, GlyTouCan, GlycoNAVI etc.)
+### Refinement of Glycomics RDF
+* Reviewed GlycoNAVI RDF (S Kawashima)
+
+
 
 
