@@ -46,6 +46,7 @@ Participants: Foo Bar, ...
 ## Glycomics
 ### Refinement of Glycomics RDF
 * Reviewed GlycoNAVI RDF (S Kawashima)
+** give some feedbacks to Issaku
 
 
 
