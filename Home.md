@@ -2,14 +2,14 @@ Welcome to the [BioHackathon 2015](http://2015.biohackathon.org/) wiki!
 
 ## Working groups
 
-BioHackathon 2015 action items (will be prepared in the Google Docs at [http://tinyurl.com/bh15wg](http://tinyurl.com/bh15wg))
+BioHackathon 2015 action items (drafted in the Google Docs at [http://tinyurl.com/bh15wg](http://tinyurl.com/bh15wg))
 
-* RDF/LOD
-* Ontology
-* Genomics
-* Omics
-* Software
-* Text and data mining
+* [[RDF/LOD]]
+* [[Ontology]]
+* [[Genomics]]
+* [[Omics]]
+* [[Software]]
+* [[Text and data mining]]
 
 The room-wide chat channel on Freenode IRC is #biohack15.
 
