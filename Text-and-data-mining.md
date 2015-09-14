@@ -21,3 +21,10 @@
 ## Group name
 
 Participants: Foo Bar, ...
+
+## Text mining annotation alignment and analysis (no group name :D)
+ * Started integration of several text mined data sets: DisGeNET (diseases + genes), PubTator (diseases + genes + variants + species), HPO Pubmed annotations
+ * Goals:
+  * Naive comparison of text mined concepts - for quality purposes
+  * Detection of gaps between mined data and curated domain knowledge with focus on disease - gene - phenotype associations (e.g., inferring new phenotypes for rare disorders)
+  * Clustering of genes based on phenotypes and / or phenotypes based on genes - and perhaps going forward towards BPs | MFs, etc ... (integration with GO)
