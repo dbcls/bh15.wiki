@@ -31,7 +31,10 @@
 Participants: Foo Bar, ...
 
 ## AtMet
-- [ ] creating SummarizedExperiment for AtMet
+- [x] creating SummarizedExperiment for AtMetExpress project
+  We tried to convert our dataset called 'MeKO' of Bioconductor's ExpressionSet into SummarizedExperiment. Using our MetaboLights's metadata (ISAtab format file) we integrated them with the SummarizedExperiment data.
+  [Results](https://github.com/afukushima/PVT/tree/master/data/SummarizedExperiment)
+
 - [ ] sqlite driver for d2rq
 
 ## PIERO
