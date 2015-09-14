@@ -5,7 +5,7 @@ Standardization of RDF data, metadata, ontologies and provenance
 * Making existing data available from SPARQL (Jerven Bolleman, Arto Bendiken, Shin Kawano, Kieron Taylor, Joe Miyamoto, Raoul)
   * VCF file as SPARQL database
     * [sample vcf file](http://data.dbcls.jp/~kawano/BH15/)
-  * On the demand/fly conversion into triples - without conversion
+  * On the demand/fly conversion into triples - without conversion (look at bgzf & tabix for indexed access to vcf)
   * Gene Expression Analyses/generic datasets
   * SPARQL endpoint for Tara Ocean data, link to MicrobeDB
 * Create a Phenotype RDF data (mouse, rat, cell) (T,Takatsuki, interested: S Kawashima, R Vos, Rob H, S.Kumagai) [why not use Bio2RDF?]
