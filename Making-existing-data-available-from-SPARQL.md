@@ -10,6 +10,8 @@
 
 * How many SNPs within a gene model or upstream region
 * what is know about those genes (previous annotation related to disease?)
+* Given X number of VCF files, each with an associated phenotype, which variants do they have in common.
+
 
 # Day 1
 
