@@ -49,6 +49,7 @@ Participants: Foo Bar, ...
 ** give some feedbacks to Issaku
 
 ## Proteomics
+* [jPOST structure](http://data.dbcls.jp/~kawano/BH15/proteome/jpost.png)
 * [TODO map](http://data.dbcls.jp/~kawano/BH15/proteome/map.pdf)
 * [jPOST repository](http://jpost.org/repository/)
   * [metadata candidates](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780)
