@@ -1,0 +1,23 @@
+# Ontology
+
+* Metadata on samples, environments and experimental protocols 
+  * Ontology mapping between MIxS and MSV, ENVO and MEO for INSDC submission (Hiroshi Mori, Shinya Suzuki, Takatomo Fujisawa, Okabeppu,  [S Kawashima (interested)])
+* AberOWL
+  * SPARQL interface [Rob H]
+* Question answering over OWL+RDF data (Rob H, Hongyan Wu, Jin-Dong, [S Kawashima (interested)],[G Fu (interested)]) MarkW [interested] S Kumagai[interested] 
+  * generate static HTML snapshots, schema.org markup [Rob H, Michel]
+  * Integration with Bio2RDF/UniProt/EBI-RDF [Rob H, Jerven interested, Michel]
+  * Test Konklude reasoner on AberOWL [Rob H]
+* Ontology metadata (like VOID, just for ontologies) [Rob H]
+  * BioPortal, NBDC RDF portal etc.
+  * Evaluation of ontologies [Jesualdo, Rob]
+* HPO Japanese translation:  scraping data from papers(Elements of Morphology: Standard Terminology http://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.v149a:1/issuetoc ) and Japansese webpages at http://plaza.umin.ac.jp/p-genet/atlas/ [HiroMishima]
+* Cross comparison of Drug ontologies (G. Fu)
+  * Drug ontologies (relevant): ChEBI, NDFRT, NCIt, MeSH, SNOMET-CT
+  * lexical comparison and instance-based comparison
+  * structural, functional, and therapeutic annotations
+
+# Day 1
+
+Participants: Foo Bar, ...
+
