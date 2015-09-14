@@ -1,0 +1,51 @@
+# Software
+
+Development of tools and applications for Linked Open Data
+
+* Quality assessment of SPARQL endpoints, RDF data and triple stores (cf. yummydata https://github.com/dbcls/bh14/wiki/Yummydata ) [Atsuko(interested)]
+  * Automation of utilization, documentation and visualization of RDF data [Atsuko(interested), Kouji(Interested), Yas]
+* SPARQL Builder (Kouji, Yasunori, Atsuko) (see also YASGUI, yasgui.org)
+  * Improvement of current version (see http://sparqlbuilder.org/) collaborating with other groups (such as Automation of ulitization, Quality assesment, Federated query)
+* [Schema Salad](https://github.com/common-workflow-language/schema_salad) (Peter)
+* Federated query via SPARQL endpoints(Hongyan, Atsuko, Jin-Dong, Kouji) (Kieron for Ensembl + PubMed)
+* Text search with triple store
+  * Embedding ElasticSearch functions in RDF store to enhance query function and performance, such as autocompletion and so on (G. Fu)
+* the BioVirtuoso Docker data containers (HiroMishima, https://github.com/misshie/bio-virtuoso )[T Nakazato(interested)]
+  * Bio2RDF - MichelD
+  * OrphaData, better RDFized HPO Annotation
+* Common Workflow Language, portable workflows, container standards (Peter, Colin, Tazro)
+  * CWL tutorial
+  * wrapping tools and writing workflows using CWL
+  * containers, runtime configuration
+  * writing CWL implementations (JS, Ruby, Java?)
+  * tool & workflow registries, workflow metadata ontologies (Dublin core, EDAM, DOAP)
+  * visualisation
+  * software discovery
+* SMART API - semantic annotation of web APIs  http://smartapi.info - (MichelD) [Nick interested]
+  * develop documentation 
+  * annotate biohack15 APIs 
+* Semantic Wetlab (Alexander Garcia, Ohta Tazro, Jean-Luc Perret)
+  * Ontologies for representing investigations [OBI?][SIO?][EDAM][ISA]
+    * experimental design
+    * rdf specification for workflows
+    * tools for designing, planning and running experiments (how good should look like, use case)
+* Reproducible software and data deployment (Pjotr Prins)
+  * GUIX for databases  (Jerven Bolleman, Raoul)
+  * Software discovery (Pjotr, Raoul)
+  * Ruby biogem support (Pjotr, Raoul, Naohisa)
+  * GUIX for UniProt RDF releases (Jerven)
+  * GUIX UniProt virtuoso local builds
+    * With minimal auto tuning for memory
+  * Reproducible software and data with Dat, hyperos.io (Bruno, Tazro)
+    * Bionode pipeline inside, visualization with BioJS, nyaplot, D3
+* Visualisation
+  * D3 visualisation work group (Toshiaki, Naoki, Pjotr, Peter, Bruno, MichelD)
+* Open-Bio
+  * BioRuby (Naohisa Goto,)
+    * Sequence metadata RDF conversion (consider using RDF.rb --Arto Bendiken)
+      * Revisit Bio::Sequence internal data structure for better RDFize
+      * https://github.com/dbcls/rdfsummit/tree/master/insdc2ttl (Toshiaki Katayama, Takatomo Fujisawa)
+    * UniProt RDF module (alternative to SPTRParser)
+    * Biogems
+      * biogem simplification
+    * Split independent functional components from bioruby core to biogems
