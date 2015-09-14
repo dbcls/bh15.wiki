@@ -8,7 +8,7 @@ The room-wide chat channel on Freenode IRC is #biohack15.
 
 ## Symposium slides
 
-* [The UniProt SPARQL endpoint in production](www.slideshare.net/jervenbolleman/sparqluniprotorg-in-production)
+* [The UniProt SPARQL endpoint in production](http://www.slideshare.net/jervenbolleman/sparqluniprotorg-in-production)
 
 ### Software development in bioinformatics
 
