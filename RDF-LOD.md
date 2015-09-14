@@ -17,7 +17,10 @@ Standardization of RDF data, metadata, ontologies and provenance
 
 # Day 1
 
-## Group name
+## FAIR
 
-Participants: Foo Bar
+Participants: Michel Dumontier, Mark Wilkinson, Mark Thompson, Nick Juty
+Progress: Discussed and refined all FAIR principles. see [document|https://docs.google.com/document/d/1XEW76g3cLqOBmgQZGZOxWB0I1rwQrJSixpWL4UallTc/edit?usp=sharing]
+Next action items: replace data with meta(data), metadata, or data. compare to published FAIR document
+
 
