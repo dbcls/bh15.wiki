@@ -29,3 +29,11 @@
 
 Participants: Foo Bar, ...
 
+## AtMet
+- [ ] creating SummarizedExperiment for AtMet
+- [ ] sqlite driver for d2rq
+
+## PIERO
+### RDF standarization
+- [ ] definition page for predicates
+- [ ] PIEROutil R package installation with devutil
