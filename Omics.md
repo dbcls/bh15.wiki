@@ -37,6 +37,7 @@ Participants: Foo Bar, ...
   [Results](https://github.com/afukushima/PVT/tree/master/data/SummarizedExperiment)
 
 - [ ] R package for LinkDB RDF
+  - [ ] get all compound linkdb IDs (https://gist.github.com/kozo2/9427ba01b0542a94114d)
 - [ ] sqlite driver for d2rq
 
 ## PIERO
