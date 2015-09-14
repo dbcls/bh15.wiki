@@ -40,7 +40,7 @@ Participants: Foo Bar, ...
 
 ## PIERO
 ### RDF standarization
-- [ ] definition page for predicates
+- [x] definition page for predicates
 - [x] PIEROutil R package installation with devutil
 
 ## Glycomics
