@@ -20,4 +20,4 @@
 
 # Day 1
 
-Participants: Foo Bar, ...
+Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://github.com/rvosa))
