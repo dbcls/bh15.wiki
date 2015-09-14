@@ -43,7 +43,7 @@ Participants: Foo Bar, ...
 - [ ] definition page for predicates
 - [x] PIEROutil R package installation with devutil
 
-## Glycomics (Thomas, Aoki, Shinmachi, Matsubara, Issaku, E. Bolton, Mas Kot, Okuda, S-Kawashima)
+## Glycomics
 ### Refinement of RDF (GlycoEpitope, GlyTouCan, GlycoNAVI etc.)
 
 
