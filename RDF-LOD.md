@@ -4,6 +4,7 @@ Standardization of RDF data, metadata, ontologies and provenance
 * Provenance vocabularies (Arto Bendiken, S Kawashima, T Katayama)
 * Making existing data available from SPARQL (Jerven Bolleman, Arto Bendiken, Shin Kawano, Kieron Taylor, Joe Miyamoto, Raoul)
   * VCF file as SPARQL database
+    * [sample vcf file](http://data.dbcls.jp/~kawano/BH15/)
   * On the demand/fly conversion into triples - without conversion
   * Gene Expression Analyses/generic datasets
   * SPARQL endpoint for Tara Ocean data, link to MicrobeDB
