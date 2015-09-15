@@ -14,7 +14,7 @@ BioHackathon 2015 action items (drafted in the Google Docs at [http://tinyurl.co
 The room-wide chat channel on Freenode IRC is #biohack15.
 
 ## Symposium slides
-* [BioHackathon2015](http://www.slideshare.net/misshie/biohackathon-2015-in-nagasaki) by Hiro Mishima [@mishima_eng](https://twitter.com/mishima_eng)
+* [BioHackathon2015](http://www.slideshare.net/misshie/biohackathon-2015-in-nagasaki) by [@mishima_eng](https://twitter.com/mishima_eng)
 * [The UniProt SPARQL endpoint in production](http://www.slideshare.net/jervenbolleman/sparqluniprotorg-in-production)
 * [Efforts in the semantic standardization of orthology content](https://speakerdeck.com/jesualdotomasfernandezbreis/efforts-in-the-semantic-standardization-of-orthology-content)
 
