@@ -58,7 +58,12 @@ Development of tools and applications for Linked Open Data
 
 # Day 1
 
-## Group name
+## Bio-virtuoso
+Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
+* the BioVirtuoso Docker data containers (https://github.com/misshie/bio-virtuoso )
+* purpose: Developing Docker containers for easy deploymet of the Virtuoso database engine with preloaded multiple RDF biodatabases.
+* Monarch Initiative offeres good RDFized databases at http://data.monarchinitiative.org/ttl/
+* A SPARQL endpoint using bio-virtuoso is at http://www6069ui.sakura.ne.jp:8890/sparql . Try to submit "SELECT DISTINCT ?g WHERE { GRAPH ?g {?s ?p ?o .}}"
 
-Participants: Foo Bar, ...
+
 
