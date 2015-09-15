@@ -32,7 +32,7 @@ Since the recent launch of [fossilcalibrations.org](http://fossilcalibrations.or
 
 5. Calibrate the tree, e.g. with treePL (penalized likelihood).
 
-6. Invent a way to detect incompatibility. For example, given the "ratogram", we might say that there is a problem if the highest and the lowest rate differ by more than two standard deviations.
+6. Invent a way to detect incompatibility. For example, given the "ratogram", we might say that there is a problem if the highest and the lowest rate differ by more than two standard deviations. Negative branch lengths is another obvious symptom.
 
 7. Invent a way to assign "blame" for the incompatibility. For example, if the same fossil participates in a lot of problematic ratograms, it's probably that fossil's fault. If some particular gene (or category of genes) it's probably the fault of the gene. Among fossils, we should probably trust index fossils more than others.
 
