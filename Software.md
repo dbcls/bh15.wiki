@@ -57,7 +57,6 @@ Development of tools and applications for Linked Open Data
         * bioruby-biosql ?
 
 # Day 1
-
 ## Bio-virtuoso
 Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
 * the BioVirtuoso Docker data containers (https://github.com/misshie/bio-virtuoso )
@@ -66,5 +65,7 @@ Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
 * Containers are all updated using Momarch Initiative's TTLs. Documents are also updated.
 * A SPARQL endpoint using bio-virtuoso is at http://www6069ui.sakura.ne.jp:8890/sparql . Try to submit "SELECT DISTINCT ?g WHERE { GRAPH ?g {?s ?p ?o .}}"
 
+# Day 2
+## project
 
 
