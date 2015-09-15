@@ -52,6 +52,7 @@ Development of tools and applications for Linked Open Data
       * Revisit Bio::Sequence internal data structure for better RDFize
       * https://github.com/dbcls/rdfsummit/tree/master/insdc2ttl (Toshiaki Katayama, Takatomo Fujisawa)
     * UniProt RDF module (alternative to SPTRParser)
+      * A JSON-LD based prototype, https://github.com/nakao/uniprot-rdf-module (Mitsu)
     * Biogems
       * biogem simplification
         * Switch from jeweler to bundler
