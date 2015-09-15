@@ -26,9 +26,9 @@ Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://githu
 
 # Day 2
 ###
-Discuss ideas for the 
-Surveyed the anatomy ontology for invertebrates. 
-* [[AnatomyOntologyForMetazoan]]
+* Discuss ideas for the Linking fossils and bioinformatics
+* Surveyed the anatomy ontology for invertebrates. 
+    [[AnatomyOntologyForMetazoan]]
 
 ###Liftover HGVD
 Participants: [@misshie](http://github.com/misshie)
