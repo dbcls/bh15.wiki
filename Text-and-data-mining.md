@@ -35,7 +35,7 @@
  * Goal
    * To collect annotations to literature and align them
    * To estabilish interoperability between text annotation resources
-   * To make them publicly accessible through dereferenceable URIs, REST API, SPARQL endpoint
+   * To make them publicly accessible through dereferenceable URIs, REST API, RDF and SPARQL endpoints
    * To find and develop applications
  * Participants
    * Wei, Tudor, Núria, Mark T., Jee-Hyub, Kevin, Alex G, Jin-Dong ...
