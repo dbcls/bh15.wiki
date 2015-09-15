@@ -28,7 +28,15 @@
 Participants: Foo Bar, ...
 
 ## Text mining annotation alignment and analysis (no group name :D)
- * Started integration of several text mined data sets: DisGeNET (diseases + genes), PubTator (diseases + genes + variants + species), HPO Pubmed annotations
+ * Started integration of several text mined data sets:
+   * DisGeNET (diseases + genes)
+   * PubTator (diseases + genes + variants + species)
+   * HPO Pubmed annotations
+   * DisGeRel? (diseases + genes)
+ * API-level interoperability
+   * PubTator - Phenotype CR - PubAnnotation
+ * Todo
+   * PubAnnotation to accomodate document level annotation
  * Goals:
   * Naive comparison of text mined concepts - for quality purposes
   * Detection of gaps between mined data and curated domain knowledge with focus on disease - gene - phenotype associations (e.g., inferring new phenotypes for rare disorders)
