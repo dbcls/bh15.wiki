@@ -6,7 +6,7 @@
 - [ ] Data curation of metabolite list of Arabidopsis metabolome data in AtMet Database (T Tokimatsu)
   - name, IDs (PubChem CID, KEGG, KNApSAcK etc.) (Continuing...) 
 
-## PIERO
+## PIERO Reaction Ontology
 - [ ] pathview integration with PIEROutil (https://github.com/kozo2/PIEROutil)
 - [ ] shortest path search with PIEROutil
 - [ ] Data curation of terminology
