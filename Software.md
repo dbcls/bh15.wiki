@@ -78,3 +78,5 @@ Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
 # Day 2
 ## project
 Participants: ...
+* CWL tutorial given by Peter Amstutz.  Attended by Benedict Paten, Bruno Viera, Alex Garcia, Tazro Ohta, more+
+** Discussion of combining CWL, Docker Hub, Elixir Tool Registry to provide a central repository for bioinformatics tools that can be directly downloaded and executed in workflows (no installation)
