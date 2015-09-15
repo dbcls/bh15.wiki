@@ -68,7 +68,7 @@ Development of tools and applications for Linked Open Data
 Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
 * the BioVirtuoso Docker data containers (https://github.com/misshie/bio-virtuoso )
 * purpose: Developing Docker containers for easy deploymet of the Virtuoso database engine with preloaded multiple RDF biodatabases.
-* Monarch Initiative offeres good RDFized databases at http://data.monarchinitiative.org/ttl/
+* Monarch Initiative offeres good RDFized databases at http://data.monarchinitiative.org/ttl/ (Thanks, Jeremy)
 * Related projects
   * SciGraph at https://github.com/SciGraph/SciGraph
   * Blazegraph at https://blog.blazegraph.com/
