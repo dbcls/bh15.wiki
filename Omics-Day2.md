@@ -5,6 +5,7 @@
 
 ## PIERO
 - [ ] pathview integration with PIEROutil (https://github.com/kozo2/PIEROutil)
+- [ ] shortest path search with PIEROutil
 - [ ] Data curation of terminology
 
 ## Glycomics
