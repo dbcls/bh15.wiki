@@ -1,7 +1,6 @@
 # Text and data mining
 
 * Textmining phenotypes (Rob H, Hongyan Wu,  Yas; interested: S Kawashima, Tudor, R Vos, Mark W, S Kumagai, MichelD, interested: Joe Miyamoto)
-  * Drug labels and human/mouse/rat phenotypes
   * Drug interactions and phenotypes 
   * complex phenotypes
   * environment-phenotype interactions
@@ -44,3 +43,6 @@ Participants: Foo Bar, ...
   * Naive comparison of text mined concepts - for quality purposes
   * Detection of gaps between mined data and curated domain knowledge with focus on disease - gene - phenotype associations (e.g., inferring new phenotypes for rare disorders)
   * Clustering of genes based on phenotypes and / or phenotypes based on genes - and perhaps going forward towards BPs | MFs, etc ... (integration with GO)
+
+* Textmining phenotypes
+  * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
