@@ -5,7 +5,7 @@
 * Question answering over OWL+RDF data (Rob H, Hongyan Wu, Jin-Dong, [S Kawashima (interested)],[G Fu (interested)]) MarkW [interested] S Kumagai[interested] 
   * generate static HTML snapshots [done], schema.org markup [done] [Rob H, Michel]
   * Integration with Bio2RDF/UniProt/EBI-RDF [Rob H, Jerven interested, Michel]
-  * Test Konklude reasoner on AberOWL [Rob H]
+  * Test Konklude reasoner on AberOWL (requires update of OWLLink API to OWLAPI 4, so maybe tomorrow) [Rob H]
 * Ontology metadata (like VOID, just for ontologies) [Rob H]
   * BioPortal, NBDC RDF portal etc.
   * Evaluation of ontologies [Jesualdo, Rob]
