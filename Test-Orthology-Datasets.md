@@ -4,7 +4,7 @@
 
 This webpage describes the tests performed with the transformed datasets.
 
-The aim is to show the interoperability of different data sources and different data structures ("flat" ortholog grouping and hierarchical ortholog grouping).
+The aim of the tests is to show the interoperability of different data sources and different data structures ("flat" ortholog grouping and hierarchical ortholog grouping).
 
 Hierarchical ortholog grouping considered:
 
