@@ -66,3 +66,4 @@ Participants: Foo Bar, ...
 * Reviewed WURCS RDF (S Kawashima)
 ** give some feedbacks to Issaku
 
+
