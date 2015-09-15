@@ -10,9 +10,9 @@ Participants: Foo Bar, ...
   We tried to convert our dataset called '[MeKO](http://www.ncbi.nlm.nih.gov/pubmed/24828308)' (in Bioconductor's ExpressionSet) into SummarizedExperiment. Using our MetaboLights's metadata ([MTBLS47](http://www.ebi.ac.uk/metabolights/MTBLS47), ISAtab format file) we integrated them with the SummarizedExperiment data.
   [Results](https://github.com/afukushima/PVT/tree/master/data/SummarizedExperiment)
 
-- [ ] R package for LinkDB RDF
-  - [ ] get all compound linkdb IDs (https://gist.github.com/kozo2/9427ba01b0542a94114d)
-- [ ] sqlite driver for d2rq
+- [x] R package for LinkDB RDF (https://github.com/kozo2/linkdbrdf)
+  - get all compound linkdb IDs (https://gist.github.com/kozo2/9427ba01b0542a94114d)
+- [ ] sqlite driver for d2rq (from bioconductor sqlite db to RDF)
 
 ## PIERO
 ### RDF standarization
