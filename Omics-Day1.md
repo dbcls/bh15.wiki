@@ -4,7 +4,7 @@
 
 Participants: Foo Bar, ...
 
-## AtMet
+## AtMet metabolimics
 - [x] creating [SummarizedExperiment](http://bioconductor.jp/packages/3.2/bioc/html/SummarizedExperiment.html) for AtMetExpress project
 
   We tried to convert our dataset called '[MeKO](http://www.ncbi.nlm.nih.gov/pubmed/24828308)' (in Bioconductor's ExpressionSet) into SummarizedExperiment. Using our MetaboLights's metadata ([MTBLS47](http://www.ebi.ac.uk/metabolights/MTBLS47), ISAtab format file) we integrated them with the SummarizedExperiment data.
@@ -16,7 +16,7 @@ Participants: Foo Bar, ...
 - [ ] Data curation of metabolite list of Arabidopsis metabolome data in AtMet Database (T Tokimatsu)
   - name, IDs (PubChem CID, KEGG, KNApSAcK etc.) (Continuing...) 
 
-## PIERO
+## PIERO Reaction Ontology
 ### RDF standarization
 - [x] definition page for predicates
 - [x] PIEROutil R package installation with devutil
