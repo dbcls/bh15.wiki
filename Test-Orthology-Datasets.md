@@ -15,6 +15,6 @@ We have been able to transform orthology content from OrthoXML to RDF.
 * _Homo sapiens_
 * _Mus musculus_
 
-### Some sample queries and results
+### Results
+[Some sample queries and results](http://mbgd.genome.ad.jp/sparql/example.php?category=oo)
 
-[http://mbgd.genome.ad.jp/sparql/example.php?category=oo](http://mbgd.genome.ad.jp/sparql/example.php?category=oo).
