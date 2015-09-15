@@ -51,4 +51,18 @@ Elements of Morphology: Standard Terminology (EMST) Japanese edition has 397 con
 In addition, we obtained 10,307 HPO words that partially match at least one LSD word.
 An example is that the LSD word "[juxtaglomerular cell](http://lsd.dbcls.jp/pubby/page/term/E218924)" matches the HPO word "[Renal juxtaglomerular cell hypertrophy/hyperplasia](http://purl.obolibrary.org/obo/HP_0000111)".
 
-Other than LSD, [Mammalian phenotype (MP)](http://www.obofoundry.org/cgi-bin/detail.cgi?id=mammalian_phenotype) has its Japanese translation, which has 6,483 concepts. Of these concepts, HPO has 452 case-insensitive exact matches and 1,458 partial matches.
+Other than LSD, [Mammalian phenotype (MP)](http://www.obofoundry.org/cgi-bin/detail.cgi?id=mammalian_phenotype) has its Japanese translation, which has 9,085 concepts. Of these concepts, HPO has 588 case-insensitive exact matches and 1,665 partial matches.
+
+```
+      1 1
+      8 3
+     85 4
+    199 5
+    236 6
+    287 7
+    236 8
+    124 9
+     39 10
+      7 11
+      2 12
+```
