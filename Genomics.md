@@ -29,7 +29,5 @@ Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://githu
 
 ###Liftover HGVD
 Participants: [@misshie](http://github.com/misshie)
-
-HGVD was converted into a VCF file. See https://github.com/misshie/hgvd2annovar
-
-Trying to use CrossMap at http://crossmap.sourceforge.net/
+* HGVD was converted into a VCF file. See https://github.com/misshie/hgvd2annovar
+* Trying to use CrossMap at http://crossmap.sourceforge.net/
