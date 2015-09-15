@@ -4,7 +4,7 @@
 
 This webpage describes the tests performed with the transformed datasets.
 
-![hoge](http://mbgd.genome.ad.jp/sparql/docs/gene_phylogeny5.png)
+![hoge](http://mbgd.genome.ad.jp/sparql/docs/tree2.png)
 
 ## Day 2
 We have been able to transform orthology content from OrthoXML to RDF.
