@@ -13,7 +13,7 @@ Participants: Foo Bar, ...
 - [x] R package for LinkDB RDF (https://github.com/kozo2/linkdbrdf)
   - get all compound linkdb IDs (https://gist.github.com/kozo2/9427ba01b0542a94114d)
 - [ ] sqlite driver for d2rq (from bioconductor sqlite db to RDF)
-- [ ] Data curation of metabolite list of Arabidopsis metabolome data in AtMet Database (T Tokimatsu)
+- [ ] Data curation of Arabidopsis metabolites list in AtMet Database (Arabidopsis metabolome database) (T Tokimatsu)
   - name, IDs (PubChem CID, KEGG, KNApSAcK etc.) (Continuing...) 
 
 ## PIERO Reaction Ontology
