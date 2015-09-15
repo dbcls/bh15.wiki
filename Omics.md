@@ -58,4 +58,6 @@ Participants: Foo Bar, ...
 * [jPOST repository](http://jpost.org/repository/)
   * [metadata candidates](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780)
 
-# [[Day2]]
+# [[Omics-Day2]]
+
+
