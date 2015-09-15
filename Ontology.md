@@ -17,9 +17,9 @@
 
 # Day 1
 
-## Ontology mapping between MIxS and MSV, ENVO and MEO for INSDC submission (Hiroshi Mori, Shinya Suzuki, Takatomo Fujisawa, Okabeppu,  [S Kawashima (interested)])
+* Ontology mapping between MIxS and MSV, ENVO and MEO for INSDC submission (Hiroshi Mori, Shinya Suzuki, Takatomo Fujisawa, Okabeppu,  [S Kawashima (interested)])
 
-MEO Class → EnvO Class 
+MEO Class → ENVO Class 
 
 We  will describe relations with  SKOS mapping properties.
 http://www.w3.org/TR/skos-reference/#mapping
@@ -28,7 +28,7 @@ skos:closeMatch, skos:exactMatch, skos:broadMatch, skos:narrowMatch and skos:rel
 
 not use http://www.w3.org/TR/skos-reference/#semantic-relations
 
-EnvO entities: 1979 terms
+ENVO entities: 1979 terms
 
 MEO entities: 1352 terms (including synonyms = 2348 terms) 
 
