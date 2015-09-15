@@ -19,6 +19,9 @@ Participants: Hiroshi Mori, Shinya Suzuki, Takatomo Fujisawa, Yoko Okabeppu
 
 Progress: 
 
+ENVO annotation is required to deposit sequence data to the INSDC.
+http://trace.ddbj.nig.ac.jp/biosample/attribute.html?all=all#env_feature
+
 MEO Class → ENVO Class 
 
 We  will describe relations of ontology terms with SKOS mapping properties.
