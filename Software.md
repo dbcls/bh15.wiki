@@ -53,6 +53,7 @@ Development of tools and applications for Linked Open Data
     * Biogems
       * biogem simplification
         * Switch from jeweler to bundler
+    * [ ] bio-keggapi (for REST API, SOAP is deprecated now)
     * Split independent functional components from bioruby core to biogems
       * Components having external dependencies
         * bioruby-phyloxml ?
