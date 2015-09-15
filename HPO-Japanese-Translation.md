@@ -49,4 +49,4 @@ Elements of Morphology: Standard Terminology (EMST) Japanese edition has 397 con
 ```
 
 In addition, we obtained 10,307 HPO words that partially match at least one LSD word.
-An example is that the LSD word "Autosomal dominant" matches the HPO word "Autosomal dominant inheritance".
+An example is that the LSD word "[juxtaglomerular cell](http://lsd.dbcls.jp/pubby/page/term/E218924)" matches the HPO word "[Renal juxtaglomerular cell hypertrophy/hyperplasia](http://purl.obolibrary.org/obo/HP_0000111)".
