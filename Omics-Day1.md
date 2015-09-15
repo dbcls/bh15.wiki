@@ -28,6 +28,9 @@ Participants: Foo Bar, ...
 * Reviewed GlyTouCan RDF (S Kawashima)
 ** give some feedbacks to Shinmachi-san
 
+### PubChem cooperation
+* Discussed data exchange options for PubChem and MonosaccharideDB (Evan, Thomas)
+
 ### Adding WURCS support to MonosaccharideDB
 * Discussed WURCS 2.0 details (Thomas, Issaku)
 * Started implementation of WURCS support (Thomas)
