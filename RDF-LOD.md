@@ -43,7 +43,27 @@ Next steps:
 
 ## Server and Client for Triple Pattern Fragments (Perl) - Mark
 
+Pre-Hackathon:
+
+* implementation of FAIR for non-RDF data sources
+* prototype used the EU Huntington Disease Network exemplar dataset (part of RD Connect project)
+* Constraints:  rare diseases are EXTRREMELY sensitive data - highly identifiable.  Therefore, need to have extremely fine-grained access and control to not only the data, but also the metadata
+* Prototype solution uses Linked Data Platform (W3C)
+  * REST interface - First URL returns repository-level metadata, and a list of URLs representing meta-records
+  * REST interface - meta-record URLs return metadata about individual records, and (maybe) links to the actual records data
+  * everything is 100% under the control of the data owner.  Everything is Linked Data.
+  * FINDABLE:  Everything is identified by a URL, that resolves to RDF
+  * ACESSIBLE:  URLs resolve, and contain information about license and access protocol
+  * INTEROPERABLE:  RDF is nicely formatted Linked Data with rich link-outs to other data following open ontologies.
+  * RE-USABLE:  Metadata is as "maximal" as the data provider can provide; all retrievals have licensing information;
+
+So, prior to the hackathon, we had a FAIR solution for METADATA over any kind of repository (RDF repositories or other!)
+
+But... we still want a FAIR solution for DATA within those repositories.  For this, we think that Triple Pattern Fragments is a good solution.  The idea is that a repository responds to requests for very simple fragments of data that match certain patterns of ?s ?p ?o.  
+
+
 Progress:
+
 * discussions with Ruben Verborgh, Kjetil Kjernsmo, and Patrick Hochstenbach regarding what has already been done, and what needs to be done.
 * Client-side has a reasonably good implementation
 * Server-side depends on pre-existing Triplestore.  My use-case presumes that we start from something other than a triplestore
