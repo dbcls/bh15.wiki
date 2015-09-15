@@ -24,8 +24,8 @@
  * RDF standardization (following the guidelines)
  * R package distribution (for the benefit to the potential users)
 
-# [[Omics-Day1]]
+## [[Omics-Day1]]
 
-# [[Omics-Day2]]
+## [[Omics-Day2]]
 
 
