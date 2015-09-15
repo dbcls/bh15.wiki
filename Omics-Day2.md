@@ -3,6 +3,8 @@
 ## AtMet
 - [ ] pathview integration with PVT (https://github.com/afukushima/pvt)
 - [ ] improvement of PVT (https://github.com/afukushima/pvt)
+- [ ] Data curation of metabolite list of Arabidopsis metabolome data in AtMet Database (T Tokimatsu)
+  - name, IDs (PubChem CID, KEGG, KNApSAcK etc.) (Continuing...) 
 
 ## PIERO
 - [ ] pathview integration with PIEROutil (https://github.com/kozo2/PIEROutil)
