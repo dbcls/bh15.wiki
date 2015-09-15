@@ -22,3 +22,7 @@
 # Day 1
 
 Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://github.com/rvosa))
+
+# Day 2
+
+[[AnatomyOntologyForMetazoan]]
