@@ -1,4 +1,4 @@
-[Back to top page](https://github.com/dbcls/bh15/wiki)
+[Top page](https://github.com/dbcls/bh15/wiki)
 
 [Back to Genomics page](https://github.com/dbcls/bh15/wiki/Genomics)
 
