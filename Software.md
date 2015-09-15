@@ -67,5 +67,5 @@ Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
 
 # Day 2
 ## project
-
+Participants: ...
 
