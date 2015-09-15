@@ -10,3 +10,7 @@ We have been able to transform content (from OrthoXML to RDF) about orthologs be
 ### Dataset used
 * Inparanoid
 * OMA
+
+### Target species
+* _Homo sapiens_
+* _Mus musculus_
