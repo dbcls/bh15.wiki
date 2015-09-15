@@ -44,3 +44,30 @@ SELECT DISTINCT (STR(?id1) AS ?id1) ?label1 (STR(?id2) AS ?id2) ?label2 ?resourc
     FILTER(?cluster_gene1 != ?cluster_gene2 && ?specie1 != ?specie2 && regex(?label1,'Homo sapiens') && regex(?label2,'Mus musculus')).
 }
 ```
+
+```
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX void: <http://rdfs.org/ns/void#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX orthology: <http://miuras.inf.um.es/ontologies/orthology.owl#>
+
+SELECT DISTINCT (STR(?id1) AS ?id1) ?label1 (STR(?id2) AS ?id2) ?label2 ?resource WHERE{
+    ?common_ancestor rdf:type/rdfs:subClassOf* orthology:OrthologsCluster.
+    ?common_ancestor orthology:hasHomologous ?cluster_gene1.
+    ?common_ancestor orthology:hasHomologous ?cluster_gene2.
+    ?common_ancestor void:inDataset ?dataset.
+    ?dataset orthology:hasSource ?resource.
+    ?cluster_gene1 orthology:hasHomologous* ?gene1.
+    ?cluster_gene2 orthology:hasHomologous* ?gene2.
+    ?gene1 rdf:type orthology:OrthologyGene.
+    ?gene2 rdf:type orthology:OrthologyGene.
+    ?gene1 obo:RO_0002162 ?specie1.
+    ?gene2 obo:RO_0002162 ?specie2.
+    ?gene1 orthology:identifier ?id1.
+    ?gene2 orthology:identifier ?id2.
+    ?specie1 rdfs:label ?label1.
+    ?specie2 rdfs:label ?label2.
+    FILTER(?cluster_gene1 != ?cluster_gene2 && ?specie1 != ?specie2 && regex(?label1,'Homo sapiens') && regex(?label2,'Mus musculus') && regex(?id1,'OR2AG1')).
+}
+```
