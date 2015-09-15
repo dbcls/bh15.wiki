@@ -27,6 +27,7 @@ Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://githu
 # Day 2
 ###
 *[[AnatomyOntologyForMetazoan]]
+*[[Linking-fossils-and-bioinformatics]]
 
 ###Liftover HGVD
 Participants: [@misshie](http://github.com/misshie)
