@@ -2,8 +2,6 @@
 
 * Metadata on samples, environments and experimental protocols 
   * Ontology mapping between MIxS and MSV, ENVO and MEO for INSDC submission (Hiroshi Mori, Shinya Suzuki, Takatomo Fujisawa, Okabeppu,  [S Kawashima (interested)])
-* AberOWL
-  * SPARQL interface [Rob H]
 * Question answering over OWL+RDF data (Rob H, Hongyan Wu, Jin-Dong, [S Kawashima (interested)],[G Fu (interested)]) MarkW [interested] S Kumagai[interested] 
   * generate static HTML snapshots, schema.org markup [Rob H, Michel]
   * Integration with Bio2RDF/UniProt/EBI-RDF [Rob H, Jerven interested, Michel]
