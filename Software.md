@@ -88,6 +88,7 @@ Participants: ...
 
 ## SPARQL Builder
 Participants: Atsuko, Kouji, Yasunori ...
-* Re-design for SPARQL Builder Matadata
+* Re-design for SPARQL Builder Matadata(SBM)
+* Setup SPARQL endpoint for SBM, etc. 
 
  
