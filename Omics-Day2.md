@@ -9,4 +9,7 @@
 ## Proteomics
 
 * Discussion about metadata with a wet collaborator.
- * Yoshizawa-san and Tabata-san go to Fukuoka University to interview Prof. Matsumoto. 
+ * Yoshizawa-san and Tabata-san go to Fukuoka University to interview Prof. Matsumoto.
+* Performance test for uploading a large data file from Nagasaki to Niigata and Mishima.
+ * flow.js
+ * HTTP/2
