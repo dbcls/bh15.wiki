@@ -85,3 +85,9 @@ Participants: ...
   * Annotating CWL files with metadata
   * Ways of running Docker when the IT staff doesn't want to run Docker (solution: run Docker inside VM)
   * Rebasing CWL draft 3 on Salad schema to support linked data annotations
+
+## SPARQL Builder
+Participants: Atsuko, Kouji, Yasuhiro, ...
+* Re-design for SPARQL Builder Matadata
+
+ 
