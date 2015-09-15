@@ -25,9 +25,8 @@
 Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://github.com/rvosa))
 
 # Day 2
-[[AnatomyOntologyForMetazoan]]
+###[[AnatomyOntologyForMetazoan]]
 
-## Liftover KyotoU1200
+###Liftover HGVD
 Participants: [@misshie](http://github.com/misshie)
-
 HGVD was converted into a VCF file. See https://github.com/misshie/hgvd2annovar
