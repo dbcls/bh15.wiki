@@ -26,6 +26,8 @@ Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://githu
 
 # Day 2
 ###
+Discuss ideas for the 
+Surveyed the anatomy ontology for invertebrates. 
 * [[AnatomyOntologyForMetazoan]]
 
 ###Liftover HGVD
