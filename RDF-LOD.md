@@ -29,3 +29,13 @@ Next steps:
 * compare to published [FAIR principles](https://www.force11.org/group/fairgroup/fairprinciples)
 * initiate discussion with FAIR principles stewards and Barend Mons
 
+
+# Day 1
+
+## FAIR
+
+Progress: 
+* Prepared a complete first draft of the FAIR principles. see [document](https://docs.google.com/document/d/1XEW76g3cLqOBmgQZGZOxWB0I1rwQrJSixpWL4UallTc/edit?usp=sharing)
+
+Next steps:
+* continue discussions with FAIR principles stewards and Barend Mons
