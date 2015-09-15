@@ -34,9 +34,12 @@ Participants: Foo Bar, ...
    * HPO Pubmed annotations
    * DisGeRel? (diseases + genes)
  * API-level interoperability
-   * PubTator - Phenotype CR - PubAnnotation
- * Todo
-   * PubAnnotation to accomodate document level annotation
+   * PubTator is interoperable with PubAnnotation at API level.
+   * Phenotype CR
+ * Issues
+   * How to represent document level annotation.
+   * How to align concept labels (ontology alignment problem).
+   * How to do the quality assessment.
  * Goals:
   * Naive comparison of text mined concepts - for quality purposes
   * Detection of gaps between mined data and curated domain knowledge with focus on disease - gene - phenotype associations (e.g., inferring new phenotypes for rare disorders)
