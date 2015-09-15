@@ -5,7 +5,7 @@
 This webpage describes the tests performed with the transformed datasets. Some sample queries and the access to the SPARQL endpoint are available at [http://mbgd.genome.ad.jp/sparql/example.php?category=oo](http://mbgd.genome.ad.jp/sparql/example.php?category=oo).
 
 ## Day 2
-We have been able to transform content (from OrthoXML to RDF) about orthologs.
+We have been able to transform content about orthologs from OrthoXML to RDF.
 
 ### Dataset used
 * Inparanoid
