@@ -30,7 +30,7 @@ Next steps:
 * initiate discussion with FAIR principles stewards and Barend Mons
 
 
-# Day 1
+# Day 2
 
 ## FAIR
 
