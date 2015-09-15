@@ -32,6 +32,9 @@
 # Day 1&2
 
 ## Text mining annotation interoperability (Text mining annotation alignment and analysis)
+ * Motivation
+   * Various annotation projects sharing the same target, PubMed and PMC.
+   * They are maintained in silos.
  * Goal
    * To collect annotations to literature and align them
    * To estabilish interoperability between text annotation resources
