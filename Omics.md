@@ -58,12 +58,14 @@ Participants: Foo Bar, ...
 * [jPOST repository](http://jpost.org/repository/)
   * [metadata candidates](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780)
 
-
+[[Omics-Day2]]
 # Day 2 (9/15)
 
 ## Glycomics
 ### Refinement of Glycomics RDF
 * Reviewed WURCS RDF (S Kawashima)
 ** give some feedbacks to Issaku
+
+
 
 
