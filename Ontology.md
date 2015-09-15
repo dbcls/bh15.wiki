@@ -2,7 +2,6 @@
 
 * Metadata on samples, environments and experimental protocols 
   * Ontology mapping between MIxS and MSV, ENVO and MEO for INSDC submission (Hiroshi Mori, Shinya Suzuki, Takatomo Fujisawa, Okabeppu,  [S Kawashima (interested)])
-  * Integration with Bio2RDF/UniProt/EBI-RDF [Rob H, Jerven interested, Michel]
 * Ontology metadata (like VOID, just for ontologies) [Rob H]
   * BioPortal, NBDC RDF portal etc.
 * HPO Japanese translation:  scraping data from papers(Elements of Morphology: Standard Terminology http://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.v149a:1/issuetoc ) and Japansese webpages at http://plaza.umin.ac.jp/p-genet/atlas/ [HiroMishima]
@@ -43,5 +42,6 @@ Others (1552/1979 terms) = Manual mapping...
 # AberOWL and stuff
   * generate static HTML snapshots [done], schema.org markup [done]
   * Test Konklude reasoner on AberOWL: requires update of OWLLink API to OWLAPI 4, so maybe tomorrow
+  * Integration with Bio2RDF/UniProt/EBI-RDF: Links to Bio2RDF now working again
   * Evaluation of AberOWL ontologies: in progress [Jesualdo, Rob]
   * Question answering over OWL+RDF data: queries can be expanded by AberOWL, but eval missing because endpoint is down :(
