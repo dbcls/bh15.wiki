@@ -24,9 +24,7 @@
 
 ## Group name
 
-Participants: Foo Bar, ...
-
-## Text mining annotation alignment and analysis (no group name :D)
+## Text mining annotation interoperability (Text mining annotation alignment and analysis)
  * Participants
    * Wei, Tudor, Núria, Mark T., Jee-Hyub, Kevin, Alex G, Jin-Dong ...
  * Started integration of several text mined data sets:
