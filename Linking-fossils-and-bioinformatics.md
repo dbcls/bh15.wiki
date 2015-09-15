@@ -1,3 +1,7 @@
+_Takeshi Kawashima and Rutger Vos_
+
+(Part of the [genomics track](http://www.ensembl.org/info/genome/compara/index.html))
+
 ## The Problem
 
 Fossils are commonly used to calibrate nodes on phylogenetic trees so that molecular evolutionary events and processes can be projected on a timescale. However, placing fossils on trees frequently yields strange results. A trivially simple case is for the Newick tree `((A,B)fossil1),C)fossil2;`, if fossil1 is estimated to be older than fossil2: in that case the tree topology and the age estimates contradict each other and can only be reconciled by having a negative length for the branch that connects clade `A,B` with the root: time has to go "in reverse" for a bit, which is of course impossible. However, in reality the symptoms are usually not as trivial. 
