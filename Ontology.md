@@ -17,5 +17,10 @@
 
 # Day 1
 
-Participants: Foo Bar, ...
-
+  * Ontology mapping between MIxS and MSV, ENVO and MEO for INSDC submission (Hiroshi Mori, Shinya Suzuki, Takatomo Fujisawa, Okabeppu,  [S Kawashima (interested)])
+MEO Class → EnvO Class 
+We  will describe relations with  SKOS mapping properties.
+http://www.w3.org/TR/skos-reference/#mapping
+skos:closeMatch, skos:exactMatch, skos:broadMatch, skos:narrowMatch and skos:relatedMatch
+not use http://www.w3.org/TR/skos-reference/#semantic-relations
+Doing manual mapping...
