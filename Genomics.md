@@ -18,11 +18,16 @@
   * DBCLS SRA update (Takeru Nakazato, Oishi)
   * AOE update: Inclusion of RNA-seq data in SRA (Bono, Nakazato, Oishi)
 * GGGenome & CRISPRdirect update [Yuki Naito]
+* Liftover Allele Frequencies of Japanese 1200 exome [HGVD](http://www.genome.med.kyoto-u.ac.jp/SnpDB/) from hg19 to hg38 [Hiro Mishima]
 
 # Day 1
 
 Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://github.com/rvosa))
 
 # Day 2
-
 [[AnatomyOntologyForMetazoan]]
+
+## Liftover KyotoU1200
+Participants: [@misshie](http://github.com/misshie)
+
+HGVD was converted into a VCF file. See https://github.com/misshie/hgvd2annovar
