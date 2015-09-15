@@ -39,3 +39,14 @@ Progress:
 
 Next steps:
 * continue discussions with FAIR principles stewards and Barend Mons
+
+
+## Server and Client for Triple Pattern Fragments (Perl) - Mark
+
+Progress:
+* discussions with Ruben Verborgh, Kjetil Kjernsmo, and Patrick Hochstenbach regarding what has already been done, and what needs to be done.
+* Client-side has a reasonably good implementation
+* Server-side depends on pre-existing Triplestore.  My use-case presumes that we start from something other than a triplestore
+* Advised to extend RDF::Trine::Store with a new type (e.g. CSV) and implement the get_statements method to dynamically generate triples.
+* PROBLEM:  the "smart" way to do this would be to use a tool like Tarql, however Tarql currently wont build via maven :-P
+* hacking a custom "solution" for the moment
