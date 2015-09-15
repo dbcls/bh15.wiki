@@ -72,6 +72,7 @@ Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
   * Blazegraph at https://blog.blazegraph.com/
 * Containers are all updated using Momarch Initiative's TTLs. Documents are also updated.
 * A SPARQL endpoint using bio-virtuoso is at http://www6069ui.sakura.ne.jp:8890/sparql . Try to submit "SELECT DISTINCT ?g WHERE { GRAPH ?g {?s ?p ?o .}}"
+* try to make sample web-apps using Bio-virtuoso. 
 
 # Day 2
 ## project
