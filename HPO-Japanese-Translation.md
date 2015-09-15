@@ -27,3 +27,5 @@ HPO has 11,516 unique concepts, and has a conceptually hierarchical structure us
     219 14
      36 15
 ```
+
+Elements of Morphology: Standard Terminology (EMST) Japanese edition has 397 concepts and 119 synonyms, which are based on EMST English edition. The English edition is in [the special issue of American Journal of Medical Genetics Volume 149A, Issue 1 (2009)](http://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.v149a:1/issuetoc).
