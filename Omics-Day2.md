@@ -27,3 +27,6 @@
 * Performance test for uploading a large data file from Nagasaki to Niigata and Mishima.
  * flow.js
  * HTTP/2
+
+### Integration of MonosaccharideDB and GlyTouCan with PubChem
+* Working with XML data from MonosaccharideDB
