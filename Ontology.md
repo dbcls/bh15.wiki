@@ -15,7 +15,7 @@
   * lexical comparison and instance-based comparison
   * structural, functional, and therapeutic annotations
 
-# Day 1
+# Day 1 and 2
 
 * Ontology mapping between MIxS and MSV, ENVO and MEO for INSDC submission (Hiroshi Mori, Shinya Suzuki, Takatomo Fujisawa, Okabeppu,  [S Kawashima (interested)])
 
