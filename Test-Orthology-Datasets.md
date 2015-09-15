@@ -9,6 +9,9 @@ This webpage describes the tests performed with the transformed datasets.
 
 ![hoge](http://mbgd.genome.ad.jp/sparql/docs/tree2.png)
 
+* Y1 and Z1 is orthologous to X1
+* X2 and Y2 is paralogous to X1
+
 ## Day 2
 We have been able to transform orthology content from OrthoXML to RDF.
 
