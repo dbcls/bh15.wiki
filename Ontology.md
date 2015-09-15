@@ -36,6 +36,6 @@ ENVO entities: 1979 terms
 
 MEO entities: 1352 terms (including synonyms = 2348 terms) 
 
-427 terms were automatically mapped.
+427/1979 terms were automatically mapped.
 
-Others = Manual mapping...
+Others (1552/1979 terms) = Manual mapping...
