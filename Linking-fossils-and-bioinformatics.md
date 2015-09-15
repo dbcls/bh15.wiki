@@ -15,3 +15,21 @@ Biologically interesting phenomena can also cause apparent incompatibilities bet
 ## What is to be done?
 
 Since the recent launch of [fossilcalibrations.org](http://fossilcalibrations.org) (and its web service API: [docs.fcdb.apiary.io](http://docs.fcdb.apiary.io)), carefully vetted fossil data have become available and machine readable for the express purpose of calibrating trees. Likewise, automated approaches for orthology prediction, multiple sequence alignment and tree inference have resulted in a number of databases (e.g. see [questfororthologs.org/orthology_databases](http://questfororthologs.org/orthology_databases)) that provide large amounts of re-usable, machine readable data intended to address some of the bad data problems in bioinformatics described above. This has created the opportunity to survey the extent of incompatibilities between fossils and molecules, but also the need to consider how to formally express such incompatibility: which do we believe, the fossil or the molecule? Why? Can we quantify this in a comparable way?
+
+**Proposal:** 
+
+1. Select an orthology database (e.g. [TreeFam](http://www.treefam.org/), [OMA](http://omabrowser.org/oma/home/), [EnsEMBL COMPARA](http://www.ensembl.org/info/genome/compara/index.html)). Ideally this is a database with a web service that hosts an inferred (species) tree for each set of orthologous sequences covering enough different taxa so that at least some fossils fit on each tree.
+
+2. Fetch or iterate over all sets of orthologous sequences. A genome-wide scan would be nice.
+
+3. For each set of orthologous sequences, fetch or infer a tree with molecular branch lengths.
+
+4. Fetch fossils that fit on the tree.
+
+5. Calibrate the tree, e.g. with treePL (penalized likelihood).
+
+6. Invent a way to detect incompatibility. For example, given the "ratogram", we might say that there is a problem if the highest and the lowest rate differ by more than two standard deviations.
+
+7. Invent a way to assign "blame" for the incompatibility. For example, if the same fossil participates in a lot of problematic ratograms, it's probably that fossil's fault. If some particular gene (or category of genes) it's probably the fault of the gene.
+
+8. Deposit the results of the survey somewhere publicly, e.g. for the benefit of fossilcalibrations.org, to refine their quality score for fossils.
