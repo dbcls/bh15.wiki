@@ -27,6 +27,8 @@
 Participants: Foo Bar, ...
 
 ## Text mining annotation alignment and analysis (no group name :D)
+ * Participants
+   * Wei, Tudor, Núria, Mark T., Jee-Hyub, Kevin, Alex G, Jin-Dong ...
  * Started integration of several text mined data sets:
    * DisGeNET (diseases + genes)
    * PubTator (diseases + genes + variants + species)
