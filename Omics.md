@@ -24,6 +24,8 @@
  * RDF standardization (following the guidelines)
  * R package distribution (for the benefit to the potential users)
 
+# [[Omics-Day1]]
+
 # Day 1 (9/14)
 
 ## Group name
