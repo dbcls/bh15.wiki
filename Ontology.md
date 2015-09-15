@@ -28,4 +28,10 @@ skos:closeMatch, skos:exactMatch, skos:broadMatch, skos:narrowMatch and skos:rel
 
 not use http://www.w3.org/TR/skos-reference/#semantic-relations
 
-Doing manual mapping...
+EnvO entities: 1979 terms
+
+MEO entities: 1352 terms
+
+427 terms were automatically mapped.
+
+Others = Manual mapping...
