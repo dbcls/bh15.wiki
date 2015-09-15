@@ -24,7 +24,7 @@
  * RDF standardization (following the guidelines)
  * R package distribution (for the benefit to the potential users)
 
-# Day 1
+# Day 1 (9/14)
 
 ## Group name
 
@@ -49,9 +49,20 @@ Participants: Foo Bar, ...
 ### Refinement of Glycomics RDF
 * Reviewed GlycoNAVI RDF (S Kawashima)
 ** give some feedbacks to Issaku
+* Reviewed GlyTouCan RDF (S Kawashima)
+** give some feedbacks to Shinmachi-san
 
 ## Proteomics
 * [jPOST structure](http://data.dbcls.jp/~kawano/BH15/proteome/jpost.png)
 * [TODO map](http://data.dbcls.jp/~kawano/BH15/proteome/map.pdf)
 * [jPOST repository](http://jpost.org/repository/)
   * [metadata candidates](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780)
+
+
+# Day 2 (9/15)
+
+## Glycomics
+### Refinement of Glycomics RDF
+* Reviewed WURCS RDF (S Kawashima)
+** give some feedbacks to Issaku
+
