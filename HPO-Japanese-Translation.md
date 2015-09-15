@@ -1,4 +1,3 @@
-# HPO Japanese Translation
 Participants: Hiroyuki Mishima, Yasunori Yamamoto
 
 ## Day 1
