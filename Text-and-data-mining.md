@@ -9,12 +9,21 @@
   * Create a X Phenotype Ontology, X \in \{ frog, chicken, mosquito \}
 * Natural language processing, literature annotation and QA system
   * Interoperability of text mining/annotation resources (Tudor, interested: Takatomo, E. Bolton, Takeru Nakazato, Raoul, MarkT)
-    * PubTator REST API to become compatible with PubAnnotation Annotation Server API (Wei)
-    * Phenotype annotation to be registered to PubAnnotation (Tudor)
-    * TextAE to be used in Patient Archive and Orphanet Knowledge Management (Tudor)
-    * DisGeNet annotation to be registered to PubAnnotation (Núria, Tudor)
-    * EuropeanPMC - PubAnnotation Interoperability (Jee-Hyub)
-    * Nanotea (Alex),
+    * Goal
+      * to collect annotations to Biomedical Literature
+      * to align them
+      * to make them publicly accessible
+        * REST API
+        * SPARQL endpoint
+      * to find and develop appliations
+    * Resources
+      * PubTator REST API to become compatible with PubAnnotation Annotation Server API (Wei)
+      * Phenotype annotation to be registered to PubAnnotation (Tudor)
+      * TextAE to be used in Patient Archive and Orphanet Knowledge Management (Tudor)
+      * DisGeNet annotation to be registered to PubAnnotation (Núria, Tudor)
+      * EuropeanPMC - PubAnnotation Interoperability (Jee-Hyub)
+      * Nanotea (Alex)
+      * PubAnnotation - an open repository of literature annotation
   * Knowledge Graph Annotator for human curation (MarkT, Jee-Hyub, interested: E. Bolton)
   * (Graph-based) data analytics on top of integrated text mining data sources (disease - gene - phenotype - chemical entities - species) (Tudor, interested: E. Bolton, Atsuko, Joe Miyamoto)
   * QA over LOD
