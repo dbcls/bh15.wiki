@@ -1,8 +1,8 @@
 # Day 2 (9/15)
 
 ## AtMet metabolimics
-- [ ] pathview integration with PVT (https://github.com/afukushima/pvt)
-- [ ] improvement of PVT (https://github.com/afukushima/pvt)
+- improvement of PVT (https://github.com/afukushima/pvt)
+  - [ ] pathview (http://www.bioconductor.org/packages/release/bioc/html/pathview.html) integration
 - [ ] Data curation of Arabidopsis metabolites list in AtMet Database (Arabidopsis metabolome database) (T Tokimatsu)
   - name, IDs (PubChem CID, KEGG, KNApSAcK etc.) (Continuing...) 
 
