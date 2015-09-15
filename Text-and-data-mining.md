@@ -29,11 +29,14 @@
   * QA over LOD
     * Bio2RDF+UniProt setup for LODQA (Michel, Hongyan, Jin-Dong, Jerven, interested: E. Bolton)
 
-# Day 1
-
-## Group name
+# Day 1&2
 
 ## Text mining annotation interoperability (Text mining annotation alignment and analysis)
+ * Goal
+   * To collect annotations to literature and align them
+   * To estabilish interoperability between text annotation resources
+   * To make them publicly accessible through dereferenceable URIs, REST API, SPARQL endpoint
+   * To find and develop applications
  * Participants
    * Wei, Tudor, Núria, Mark T., Jee-Hyub, Kevin, Alex G, Jin-Dong ...
  * Started integration of several text mined data sets:
@@ -41,6 +44,7 @@
    * PubTator (diseases + genes + variants + species)
    * HPO Pubmed annotations
    * DisGeRel? (diseases + genes)
+ * PubAnnotation to provide alignment and storage of annotation resources
  * API-level interoperability
    * PubTator is interoperable with PubAnnotation at API level.
    * Phenotype CR
