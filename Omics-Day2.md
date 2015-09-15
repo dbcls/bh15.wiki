@@ -3,7 +3,7 @@
 ## AtMet metabolimics
 - [ ] pathview integration with PVT (https://github.com/afukushima/pvt)
 - [ ] improvement of PVT (https://github.com/afukushima/pvt)
-- [ ] Data curation of metabolite list of Arabidopsis metabolome data in AtMet Database (T Tokimatsu)
+- [ ] Data curation of Arabidopsis metabolites list in AtMet Database (Arabidopsis metabolome database) (T Tokimatsu)
   - name, IDs (PubChem CID, KEGG, KNApSAcK etc.) (Continuing...) 
 
 ## PIERO Reaction Ontology
