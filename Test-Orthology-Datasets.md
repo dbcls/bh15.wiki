@@ -7,6 +7,6 @@ This webpage describes the tests performed with the transformed datasets. Some s
 ### Day 2
 We have been able to transform content (from OrthoXML to RDF) about orthologs between _Homo sapiens_ and _Mus musculus_ from Inparanoid and OMA.
 
-Dataset used
+### Dataset used
 * Inparanoid
 * OMA
