@@ -7,6 +7,7 @@ Development of tools and applications for Linked Open Data
 * SPARQL Builder (Kouji, Yasunori, Atsuko) (see also YASGUI, yasgui.org)
   * Improvement of current version (see http://sparqlbuilder.org/) collaborating with other groups (such as Automation of ulitization, Quality assesment, Federated query)
   * target endpoints
+    - [ ] http://identifiers.org/services/sparql
     - [ ] https://www.ebi.ac.uk/rdf/services/biomodels/sparql
     - [ ] http://www.genome.jp/sparql/reactionontology/
 * [Schema Salad](https://github.com/common-workflow-language/schema_salad) (Peter)
