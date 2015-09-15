@@ -6,8 +6,8 @@ Development of tools and applications for Linked Open Data
   * Automation of utilization, documentation and visualization of RDF data [Atsuko(interested), Kouji(Interested), Yas]
 * SPARQL Builder (Kouji, Yasunori, Atsuko) (see also YASGUI, yasgui.org)
   * Improvement of current version (see http://sparqlbuilder.org/) collaborating with other groups (such as Automation of ulitization, Quality assesment, Federated query)
-     * Discussion on relationships between SPARQL Builder metadata, ServiceDescription and VoID
-　　　* How to describe relationships of metadata between datasets in the same SPARQL endpoint
+    * Discussion on relationships between SPARQL Builder metadata, ServiceDescription and VoID
+    * How to describe relationships of metadata between datasets in the same SPARQL endpoint
   * target endpoints (requests)
     - [ ] http://identifiers.org/services/sparql
     - [ ] https://www.ebi.ac.uk/rdf/services/biomodels/sparql
