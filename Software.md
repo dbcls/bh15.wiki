@@ -6,6 +6,9 @@ Development of tools and applications for Linked Open Data
   * Automation of utilization, documentation and visualization of RDF data [Atsuko(interested), Kouji(Interested), Yas]
 * SPARQL Builder (Kouji, Yasunori, Atsuko) (see also YASGUI, yasgui.org)
   * Improvement of current version (see http://sparqlbuilder.org/) collaborating with other groups (such as Automation of ulitization, Quality assesment, Federated query)
+  * target endpoints
+    - [ ] https://www.ebi.ac.uk/rdf/services/biomodels/sparql
+    - [ ] http://www.genome.jp/sparql/reactionontology/
 * [Schema Salad](https://github.com/common-workflow-language/schema_salad) (Peter)
 * Federated query via SPARQL endpoints(Hongyan, Atsuko, Jin-Dong, Kouji) (Kieron for Ensembl + PubMed)
 * Text search with triple store
@@ -71,4 +74,3 @@ Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
 # Day 2
 ## project
 Participants: ...
-
