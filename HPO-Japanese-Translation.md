@@ -1,4 +1,4 @@
-Participants: Hiroyuki Mishima, Yasunori Yamamoto
+Participants: Hiroyuki Mishima, Terue Takatsuki, Yasunori Yamamoto
 
 ## Day 1
 
