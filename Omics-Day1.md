@@ -27,6 +27,12 @@ Participants: Foo Bar, ...
 ** give some feedbacks to Issaku
 * Reviewed GlyTouCan RDF (S Kawashima)
 ** give some feedbacks to Shinmachi-san
+### Adding WURCS support to MonosaccharideDB
+* Discussed WURCS 2.0 details (Thomas, Issaku)
+* Started implementation of WURCS support (Thomas)
+### Monosaccharide Ontology
+* Discussed options of using SIO terms with Michel (Thomas)
+* Added epimer relation to SIO (Michel, Thomas)
 
 ## Proteomics
 * [jPOST structure](http://data.dbcls.jp/~kawano/BH15/proteome/jpost.png)
