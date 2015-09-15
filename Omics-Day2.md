@@ -17,6 +17,9 @@
 * Reviewed WURCS RDF (S Kawashima)
  * give some feedbacks to Issaku
 
+### WURCS support in MonosaccharideDB
+* Continued implementation of WURCS parser (Thomas)
+
 ## Proteomics
 
 * Discussion about metadata with a wet collaborator.
