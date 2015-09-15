@@ -1,6 +1,6 @@
 # Day 2 (9/15)
 
-## AtMet
+## AtMet metabolimics
 - [ ] pathview integration with PVT (https://github.com/afukushima/pvt)
 - [ ] improvement of PVT (https://github.com/afukushima/pvt)
 - [ ] Data curation of metabolite list of Arabidopsis metabolome data in AtMet Database (T Tokimatsu)
