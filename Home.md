@@ -28,6 +28,7 @@ The room-wide chat channel on Freenode IRC is #biohack15.
 * [Semantic Wet Lab: Publishing Protocols and Workflow](https://speakerdeck.com/inutano/semantic-wet-lab-publishing-protocols-and-workflow) by [@inutano](https://twitter.com/inutano)
 * [Dydra at BioHackathon 2015](https://speakerdeck.com/bendiken/dydra-at-biohackathon-2015) by [@bendiken](https://twitter.com/bendiken)
 * [￼AOE: All of publicly available gene expression data](http://figshare.com/articles/_AOE_All_of_publicly_available_gene_expression_data/1540820) by [@drbonohu](https://twitter.com/drbonohu)
+* [D2RQ mapper that gives RDF powers to RDB](http://yayamamo.github.io/BH15/D2RQmapper@bh15) by [@yayamamo](https://twitter.com/yayamamo)
 
 ## Publication
 
