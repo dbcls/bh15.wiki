@@ -10,7 +10,7 @@
   * [Link](https://docs.google.com/document/d/1adyaUfjeVr9FFWg2UijLNvei7Bd0ul1zKVJkGKf8H10/edit?usp=sharing)
   * Documentation of the ontology
   * Policy for identifiers
-  * Tests on the transformation of multiple datasets
+  * [Tests on the transformation of multiple datasets] (https://github.com/dbcls/bh15/wiki/Test-Orthology-Datasets)
   * Evaluation of performance: single repository vs multiple repositories, datasets
   * Orthology and Uniprot
   * KEGG OC RDF application
