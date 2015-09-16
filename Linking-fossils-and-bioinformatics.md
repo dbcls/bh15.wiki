@@ -45,7 +45,7 @@ _As a scientifically interesting application of the pipeline that is described a
 **Usecase:** 
 
 Sea Urchin is a possible good example for testing the above case.
-All of Modern Urchins are descendants of the ancestor which was remaining survivor after the great extinction at P-T boundary.
+All of Modern Urchins are descendants of the ancestor which was remaining survivor after the great extinction at P-T boundary. There are a series of fossils of urchins after the Mesozoic. They change the basic shape several times and the offsprings still keep the shape of ancestors.
 
 
 ![Example-phylogeny_of_urchins_and_fossils](https://a2179e62-a-62cb3a1a-s-sites.googlegroups.com/site/kawashima38/home/writingtable/uni-leiwo-lini-yongita-xi-tong-guan-xi-jie-xishisutemuno-kai-fa/urchinexamplefig1/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88%202015-09-16%2017.08.58.png?attachauth=ANoY7cruucFVUzuYdswypsSpRjAXIYeu41tn10n_P-Lwy_adxc20QCoEqRGAL3SPKXijOqNv5C04aejsoI8vmpBhUlO6uuQYwUB8EEdSoBwtIDuU1qWM6pD_RXnPdNrglw0iD9yGn6AyvRdEjgPu0limWGd_5CAciSzZ2bW0uDHvkr2Vhh6CAk6KeGVFFYSxMwJl2KQK7YyAtQD4vi1ACfFCPjuNyvObStLzfrDplM8i5JqYu20w1Jsx-vY1yhbbb8Xh47iTUeXNVDGAcjjanw_ILbomWEs5P6V6M_Yopz0Hc_uGLdUiNBKY_-rOOAXi70iBTJWajgmb81q-cPyT5cyKgipebsix-FTqKvUdMRZl-YVrk9wCl4zUTObtH1Piz_YRjhEg9Jq7_YAY_hMBl_uHMmsSnXq8Cyx8fziJcT94UhSF-wecpiYVBFPBqwRX5gkYbA39PH0O9ieOG_DB0Vnw5BLAkEypQg%3D%3D&attredirects=0)
