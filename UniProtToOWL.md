@@ -11,7 +11,7 @@ We also generate the following axioms:
 * `XYZ_isoform SubClassOf: XYZ`
 * `XYZ_isoform SubClassOf: isoform-of some XYZ`
 * `XYZ SubClassOf: member-of some XYZ_all`
-
+* `XYZ_all SubClassOf: { xyz }` [XYZ_all is a singleton class]
 
 Then, we can do the following:
 * Every isoform of XYZ has function GO:123: `isoformOf some XYZ SubClassOf: has-function some GO:123`
