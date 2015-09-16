@@ -22,7 +22,7 @@ Participants: Foo Bar, ...
 - [x] PIEROutil R package installation with devutil
 
 ## Glycomics
-* [move to github-glycoinfo ] (https://github.com/glycoinfo/bh/wiki/day1)
+* [move to github-glycoinfo-day1 ] (https://github.com/glycoinfo/bh/wiki/day1)
 
 ## Proteomics
 * [jPOST structure](http://data.dbcls.jp/~kawano/BH15/proteome/jpost.png)
