@@ -13,6 +13,7 @@ IBM Watson software (DeepQA) is a system to answer a "word" matching the natural
 
 Below is the architecture of DeepQA.
 ![DeepQA Architecture](http://researcher.watson.ibm.com/researcher/files/us-mike.barborak/DeepQA-Arch.PNG)
+
 Crick-chan mimics the architecture, and works as follows:
 
 1. Question text first undergoes morphological analysis using [Enju](http://www.nactem.ac.uk/enju/index.ja.html) to extract objective nouns, key verbs. Using dictionary search, proper nouns are identified. 
@@ -29,7 +30,9 @@ Crick-chan mimics the architecture, and works as follows:
 
 7. Resulting "answer" is presented in a UI suited for such an intelligible process.
 
- 
+ ### Crick-chan software
+
+THE URL IS DISCLOSED ON THE LAST DAY OF THE HACKATHON. PLEASE BE PATIENT!
 
 
 ### Acknowledgements
