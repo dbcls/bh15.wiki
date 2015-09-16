@@ -45,3 +45,7 @@ Others (1552/1979 terms) = Manual mapping...
   * Integration with Bio2RDF/UniProt/EBI-RDF: Links to Bio2RDF now working again
   * Evaluation of AberOWL ontologies: in progress [Jesualdo, Rob]
   * Question answering over OWL+RDF data: queries can be expanded by AberOWL, but eval missing because endpoint is down :(
+
+# Day 3
+
+* [UniProtToOWL]
