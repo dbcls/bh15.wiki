@@ -15,15 +15,15 @@ Options:
 * http://purl.org/net/orth#OD
 * http://purl.org/net/orth#00001
 
-### NamingFormat for Classes
-Options:
+### Naming Format for Classes
+Options (selected in bold):
 * **FirstFirst**
 * First_First
 * c_FirstFirst
 * cFirstFirst
 
-### NamingFormat for Properties
-Options:
+### Naming Format for Properties
+Options (selected in bold):
 * **firstFirst**
 * dp_FirstFirst
 * op_FirstFirst
