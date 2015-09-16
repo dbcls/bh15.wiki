@@ -24,7 +24,8 @@
       * EuropeanPMC - PubAnnotation Interoperability (Jee-Hyub)
       * Nanotea (Alex)
       * PubAnnotation - an open repository of literature annotation
-  * Knowledge Graph Annotator for human curation (MarkT, Jee-Hyub, interested: E. Bolton)
+  * Knowledge Graph [Annotator](semlab1.liacs.nl:8081/annotator-demo/) for human curation (MarkT, Jee-Hyub, interested: E. Bolton)
+    * Finished: bug fixes and working nanopub store [interface](http://semlab1.liacs.nl:8081/nanopub-store-api/#!/nanopubs)
   * (Graph-based) data analytics on top of integrated text mining data sources (disease - gene - phenotype - chemical entities - species) (Tudor, interested: E. Bolton, Atsuko, Joe Miyamoto)
   * QA over LOD
     * Bio2RDF+UniProt setup for LODQA (Michel, Hongyan, Jin-Dong, Jerven, interested: E. Bolton)
