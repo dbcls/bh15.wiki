@@ -66,3 +66,27 @@ Other than LSD, [Mammalian phenotype (MP)](http://www.obofoundry.org/cgi-bin/det
       7 11
       2 12
 ```
+
+## Day 3
+To improve partial match of LSD words to HPO, a perl script has been developed.
+It matches LSD words as much as possible to cover each HPO word if no LSD word exactly matches it.
+For example, HPO has "Abnormality of body height" (HP:0000002), but LSD doesn't have it.
+LSD has "Abnormality" and "body height", and the script looks for them.
+Another example is "Abnormal delayed hypersensitivity skin test" (HP:0002963), which LSD doesn't have, either.
+It looks for LSD words and partially matches them to it in order of the word count.
+LSD has the following words:
+* Abnormal
+* delayed
+* delayed hypersensitivity
+* hypersensitivity
+* skin
+* skin test
+* test
+
+As a result, the script matches the following words.
+* [Abnormal](http://purl.jp/bio/10/lsd/term/E000264)
+* [delayed hypersensitivity](http://purl.jp/bio/10/lsd/term/E153253)
+* [skin test](http://purl.jp/bio/10/lsd/mesh/D012882)
+
+Each word has its Japanese translation as follows:
+"異常", "遅延型過敏症", "皮膚テスト".
