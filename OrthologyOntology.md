@@ -9,7 +9,7 @@
 http://purl.org/net/orth  ==> http://miuras.inf.um.es/ontologies/oo.owl
 
 ### Structure of URIs in the ontology
-Options:
+Options (selected in bold):
 * **http://purl.org/net/orth#OrthologyDataset**
 * http://purl.org/net/orth#Orthology_Dataset
 * http://purl.org/net/orth#OD
