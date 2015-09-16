@@ -70,3 +70,19 @@ Progress:
 * Advised to extend RDF::Trine::Store with a new type (e.g. CSV) and implement the get_statements method to dynamically generate triples.
 * PROBLEM:  the "smart" way to do this would be to use a tool like Tarql, however Tarql currently wont build via maven :-P
 * hacking a custom "solution" for the moment
+
+
+# Day 3
+
+## Server and Client for Triple Pattern Fragments (Perl) - Mark
+
+* Solved the problem with maven --> now have a functional Tarql.   Tarql (https://github.com/tarql) is "SPARQL for Tables" - a way to convert tabular data into rdf using SPARQL CONSTRUCT.  It works nicely on my CSV files!
+  * for csv entries with spaces, you need to use the SPARQL 'ENCODE_FOR_URI' string function to get the %20 (and same for any other unuusal characters)
+* I want to use Plack::App::RDF::LinkedData to serve my newly transformed CVS data
+  * This library requires a RDF::Trine::Store object, but I want to dynamically transform my data, so none of the existing Trine::Stores are useful to me (they all require a pre-existing datastore)
+  * I created a new RDF::Trine::Store::CSV object. 
+    * I originally created this in Moose, but that was a waste of time because (for some odd reason) RDF::Trine::Store Child objects are not created by calling ->new on the specific object, but rather by calling ->new on the RDF::Trine::Store::CHILD.  Therefore my Moose object's constructor was never called, and all of the lovely Mooseyness was lost.  So... now it just re-implements the required subroutines from RDF::Trine::Store.
+  * RDF::Trine::Store::CSV implements the two methods that are required by RDF::LinkedData - "get_statements" and "count_statements".   These both have output that is dynamically generated from an IPC call to Tarql
+  * According to the Triple Pattern Fragments spec, the incoming URL has three parameters - subject, predicate,and object (thing?subject=this;predicate=that)
+  * Problem:  It appears that RDF::LinkedData (or the Plack App) isn't correctly parsing the incoming URL - everythign is passed to the subroutine in a single parameter - $subject
+    * I have contacted the authors to ask for their advice. 
