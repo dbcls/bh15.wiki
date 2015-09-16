@@ -1,5 +1,7 @@
 # UniProtToOWL
 
+This is *scratch* buffer dump, ignore...
+
 Patterns to remember:
 
 protein
