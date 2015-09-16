@@ -68,6 +68,8 @@ Other than LSD, [Mammalian phenotype (MP)](http://www.obofoundry.org/cgi-bin/det
 ```
 
 ## Day 3
+
+### Developing a perl script for dictionary match
 To improve partial match of LSD words to HPO, a perl script has been developed.
 It matches LSD words as much as possible to cover each HPO word if no LSD word exactly matches it.
 For example, HPO has "Abnormality of body height" (HP:0000002), but LSD doesn't have it.
@@ -90,3 +92,7 @@ As a result, the script matches the following words.
 
 Each word has its Japanese translation as follows:
 "異常", "遅延型過敏症", "皮膚テスト".
+
+**Issues**
+* We need to lemmatize words, but Yasunori failed to install [a module](http://search.cpan.org/~varisd/Treex-EN-0.13095/lib/Treex/Tool/EnglishMorpho/Lemmatizer.pm).  
+Due to this issue, the script cannot match "infections" to "infection".
