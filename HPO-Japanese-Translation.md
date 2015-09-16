@@ -93,6 +93,10 @@ As a result, the script matches the following words.
 Each word has its Japanese translation as follows:
 "異常", "遅延型過敏症", "皮膚テスト".
 
+Using this script, we got 2,034 exactly matches and 9,181 partial/compositional matches.
+Since HPO has 11,516 words, 97.3% ( (2,034 + 9,181)/11,516 ) of them are matched anyway.
+
 **Issues**
 * We need to lemmatize words, but Yasunori failed to install [a module](http://search.cpan.org/~varisd/Treex-EN-0.13095/lib/Treex/Tool/EnglishMorpho/Lemmatizer.pm).  
 Due to this issue, the script cannot match "infections" to "infection". -> fixed! by obtaining a portion of the source code of the module.
+* We have to ask domain experts to see if the compositionally translated words are appropriate.
