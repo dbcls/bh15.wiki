@@ -30,7 +30,7 @@ Crick-chan mimics the architecture, and works as follows:
 
 7. Resulting "answer" is presented in a UI suited for such an intelligible process.
 
- ### Crick-chan software
+### Crick-chan software
 
 THE URL IS DISCLOSED ON THE LAST DAY OF THE HACKATHON. PLEASE BE PATIENT!
 
