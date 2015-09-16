@@ -12,21 +12,16 @@ We also generate the following axioms:
 * `XYZ_isoform SubClassOf: isoform-of some XYZ`
 * `XYZ SubClassOf: member-of some XYZ_all`
 * `XYZ_all SubClassOf: { xyz }` [XYZ_all is a singleton class]
+* `XYZ_all SubClassOf: has-member only XYZ` [XYZ_all is homogenic; **not in EL!**]
 
-Then, we can do the following:
+Then, we can distinguish the following:
 * Every isoform of XYZ has function GO:123: `isoformOf some XYZ SubClassOf: has-function some GO:123`
-
 * Some isoform of XYZ has function GO:123: `XYZ SubClassOf: has-isoform some (has-function some GO:123)`
+* All generic XYZ proteins have function GO:123: `XYZ_generic SubClassOf: has-function some GO:123`
 
-Transform possibility:
-XYZ SubClassOf: has-function some (realized-by only (located-in some GO:321))
-=> At least one member of the set is located in membrane
-SetOfXYZ SubClassOf: has-member some (located-in some GO:321)
+How to talk about possibilities:
+* Current/standard approach: `XYZ SubClassOf: has-function some (realized-by only (located-in some GO:321))`, or, for processes: `XYZ SubClassOf: has-function some (realized-by only GO:321)`
+* The **problem**: not in OWL-EL, will never, ever, scale to size of UniProt!
+* Suggested solution: Transform statement in: at least one member of XYZ_all is located in membrane (or participates in process, etc.): `XYZ_all SubClassOf: has-member some (located-in some GO:321)`, or for processes: `XYZ_all SubClassOf: has-member some (participates-in some GO:321)`
+* This is in OWL-EL!
 
-
-Non-EL closure axioms of SetOfXYZ:
-SetofXYZ SubClassOf: has-member only XYZ
-
-
-SetofXYZ EquivalentTo: { setofxyz }
-XYZ SubClassOf: part-of some SetOfXYZ
