@@ -22,15 +22,15 @@ Since the recent launch of [fossilcalibrations.org](http://fossilcalibrations.or
 
 **Proposal:** 
 
-1. Select an orthology database (e.g. [TreeFam](http://www.treefam.org/), [OMA](http://omabrowser.org/oma/home/), [EnsEMBL COMPARA](http://www.ensembl.org/info/genome/compara/index.html)). Ideally this is a database with a web service that hosts an inferred (species) tree for each set of orthologous sequences covering enough different taxa so that at least some fossils fit on each tree.
+1. Select an orthology database (e.g. [TreeFam](http://www.treefam.org/), [OMA](http://omabrowser.org/oma/home/), [EnsEMBL COMPARA](http://www.ensembl.org/info/genome/compara/index.html)). **Ideally this is a database with a web service that hosts either an inferred (species) tree for each set of orthologous sequences covering enough different taxa so that at least some fossils fit on each tree, or a gene tree with nodes that clearly distinguish by their annotation whether they result from a speciation or a gene duplication. As a proof of principle, we use a dump from TreeFam, which provides annotated gene trees as "New Hampshire Extended" (nhx), which is a syntax for parenthetical tree description with semantic comments. An alternative solution would be PhyloXML (also developed by Christian Zmasek), which is easier to parse but makes the data dump much larger. Ideal would be if SPARQL queries on ortholog databases could return trees if the underlying database used a tree-based method for orthology prediction. The [orthology ontology](https://github.com/dbcls/bh15/wiki/OrthologyOntology) includes terms from the [CDAO](http://bioportal.bioontology.org/ontologies/CDAO). The latter was originally developed to represent phylogenetic data, so trees could be expressed in it.**
 
-2. Fetch or iterate over all sets of orthologous sequences. A genome-wide scan would be nice.
+2. Fetch or iterate over all sets of orthologous sequences. A genome-wide scan would be nice. **For now we iterate over a subsample from TreeFAM.**
 
-3. For each set of orthologous sequences, fetch or infer a tree with molecular branch lengths.
+3. For each set of orthologous sequences, fetch or infer a tree with molecular branch lengths. **For now we use the nhx trees provided by TreeFAM.**
 
-4. Fetch fossils that fit on the tree.
+4. Fetch fossils that fit on the tree. **For now we do this on the basis of internal node labels (names of higher taxa) in the nhx trees. Better would be to discover fossils by ingroup sets, but this requires a mapping between sequence identifiers in the gene trees and taxon names. TreeFAM sequence identifiers are a messy mix of EnsEMBL identifiers (easy) and things like genome assemblies (hard).**
 
-5. Calibrate the tree, e.g. with treePL (penalized likelihood).
+5. Calibrate the tree, e.g. with treePL (penalized likelihood). **We use [r8s](http://loco.biosci.arizona.edu/r8s/r8s1.7.manual.pdf), which emits ratograms directly. It is less efficient than treePL, however, so might be a problem for large clusters of orthologs.**
 
 6. Invent a way to detect incompatibility. For example, given the "ratogram", we might say that there is a problem if the highest and the lowest rate differ by more than two standard deviations. Negative branch lengths is another obvious symptom.
 
