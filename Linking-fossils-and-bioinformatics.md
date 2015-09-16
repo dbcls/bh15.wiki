@@ -1,6 +1,6 @@
 _Takeshi Kawashima and Rutger Vos_
 
-(Part of the [genomics track](http://www.ensembl.org/info/genome/compara/index.html))
+(Part of the [genomics track](https://github.com/dbcls/bh15/wiki/Genomics) - [repo](https://github.com/rvosa/bh15))
 
 ## The Problem
 
