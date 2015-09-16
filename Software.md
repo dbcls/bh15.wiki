@@ -109,3 +109,6 @@ Participants: Atsuko, Kouji, Yasunori ...
 * Started installing CWL with Guix (Bruno, Pjotr)
 * CWL Streaming interface (Peter, Bruno)
 * Started playing with Bionode JavaScript and CWL streaming (Bruno)
+
+## RDF::VCF
+* https://github.com/ruby-rdf/rdf-vcf
