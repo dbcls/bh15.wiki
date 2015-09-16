@@ -99,6 +99,7 @@ Participants: Atsuko, Kouji, Yasunori ...
 Participants: Atsuko, Kouji, Yasunori ...
 * new version of SPARQL Builder Matadata(SBM)
 * crawling for LSDB archive rdf 
+
 ## CWL
 * Docker with Guix package manager (Bruno, Pjotr, Raul)
   * https://hub.docker.com/r/bmpvieira/guix/
