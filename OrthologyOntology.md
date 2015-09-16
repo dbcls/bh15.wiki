@@ -4,5 +4,31 @@
 
 ## Documentation
 
+### Permanent URL
+
+http://purl.org/net/orth  ==> http://miuras.inf.um.es/ontologies/oo.owl
+
+### Structure of URIs in the ontology
+Options:
+* **http://purl.org/net/orth#OrthologyDataset**
+* http://purl.org/net/orth#Orthology_Dataset
+* http://purl.org/net/orth#OD
+* http://purl.org/net/orth#00001
+
+### NamingFormat for Classes
+Options:
+* **FirstFirst**
+* First_First
+* c_FirstFirst
+* cFirstFirst
+
+### NamingFormat for Properties
+Options:
+* **firstFirst**
+* dp_FirstFirst
+* op_FirstFirst
+* dpFirstFirst
+* opFirstFirst
+
 
 ## Issues
