@@ -29,6 +29,7 @@ Then, we can distinguish the following:
 * Suggested solution: Transform statement in: at least one member of XYZ_all is located in membrane (or participates in process, etc.): `XYZ_all SubClassOf: has-member some (located-in some GO:321)`, or for processes: `XYZ_all SubClassOf: has-member some (participates-in some GO:321)`
 * This is in OWL-EL!
 
-## Example
+## Example and code
 
-Small example conversion of two protein entries in UniProt is at [http://aber-owl.net/aber-owl/diseasephenotypes/drugs/uniprot-test.owl](http://aber-owl.net/aber-owl/diseasephenotypes/drugs/uniprot-test.owl) [Warning: hacky, buggy]
+* Small example conversion of two protein entries in UniProt is at [http://aber-owl.net/aber-owl/diseasephenotypes/drugs/uniprot-test.owl](http://aber-owl.net/aber-owl/diseasephenotypes/drugs/uniprot-test.owl) 
+* [Github repo](https://github.com/bio-ontology-research-group/uniprot2owl) [Warning: hacky, buggy]
