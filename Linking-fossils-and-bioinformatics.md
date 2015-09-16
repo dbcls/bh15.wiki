@@ -39,3 +39,9 @@ Since the recent launch of [fossilcalibrations.org](http://fossilcalibrations.or
 8. Deposit the results of the survey somewhere publicly, e.g. for the benefit of fossilcalibrations.org, to refine their quality score for fossils.
 
 _As a scientifically interesting application of the pipeline that is described above (and which is under development [here](https://github.com/rvosa/bh15/blob/master/pipeline.sh)) we could do the following. TreeFAM gives us gene family trees. By calibrating them and extracting "ratograms" we can look for rate shifts following gene duplications (for example as a result of selective pressure imposed during neo- or subfunctionalization). We might be able to detect higher rates immediately following duplications, which might subsequently taper off, such that "the figure" would show substitution rate as a function of distance (in time) from duplication event._
+
+
+
+**Usecase:** 
+
+
