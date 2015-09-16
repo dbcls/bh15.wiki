@@ -33,3 +33,11 @@ Then, we can distinguish the following:
 
 * Small example conversion of two protein entries in UniProt is at [http://aber-owl.net/aber-owl/diseasephenotypes/drugs/uniprot-test.owl](http://aber-owl.net/aber-owl/diseasephenotypes/drugs/uniprot-test.owl) 
 * [Github repo](https://github.com/bio-ontology-research-group/uniprot2owl) [Warning: hacky, buggy]
+
+## Todo
+
+* complete conversion:
+  * build a complete data model, able to capture all of UniProt
+  * decide on annotation properties vs. object properties
+  * test conversion of SwissProt and measure reasoner performance
+  * convert all of UniProt and test reasoner performance [maybe in the next 10 years]
