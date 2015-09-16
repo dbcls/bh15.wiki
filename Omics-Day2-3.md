@@ -19,9 +19,11 @@
 * https://github.com/glycoinfo/bh/wiki/day3
 
 ## Proteomics
-
+### day 2
 * Discussion about metadata with a wet collaborator.
  * Yoshizawa-san and Tabata-san go to Kyushu University to interview Prof. Matsumoto.
 * Performance test for uploading a large data file from Nagasaki to Niigata and Mishima.
  * flow.js
  * HTTP/2
+### day 3
+* Developing jPOST [RDF schema](https://drive.google.com/file/d/0BwK2V_eTQIUNNDdyV0VQTnZmckk/view?usp=sharing) and ontology
