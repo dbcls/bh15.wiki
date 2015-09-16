@@ -36,5 +36,4 @@ Plan for the review manuscript will be put here.
 
 ## Tweets
 
-The meeting hashtag is #biohack15
-
+The meeting hashtag is [#biohack15](https://twitter.com/search?q=%23biohack15)
