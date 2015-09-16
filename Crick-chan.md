@@ -7,9 +7,31 @@ Success of the [IBM Watson](https://en.wikipedia.org/wiki/Watson_(computer)) in 
 
 * [Ferrucci et al. (2010) AI Magazine](https://laplacian.files.wordpress.com/2011/02/aimagzine-deepqa.pdf)
 
-IBM Watson software (DeepQA) is a system to answer a "word" matching the natural language quiz, searching through millions of pages of documents, including the entire text of Wikipedia. A scientific fact or knowledge is almost always written in natural language text in the form of manuscript, use of which is relatively less explored in the semantic web context. Therefore, here we aimed to develop a software system resembling DeepQA that finds a most relevant "sentence" (as opposed to a "word" in Watson) from millions of scientific documents. Since the software deals with the biological knowledge as a counterpart of "Watson", we named the software "Crick-chan". "-chan" is a postfix added when calling kids' names in Japanese, since our software is still quite immature compared to Watson.
+IBM Watson software (DeepQA) is a system to answer a "word" matching the natural language quiz, searching through millions of pages of documents, including the entire text of Wikipedia. A scientific fact or knowledge is almost always written in natural language text in the form of manuscript, use of which is relatively less explored in the semantic web context. Therefore, here we aimed to develop a software system mimicking DeepQA that finds a most relevant "sentence" (as opposed to a "word" in Watson) from millions of scientific documents. Since the software deals with the biological knowledge as a counterpart of "Watson", we named the software "Crick-chan". "-chan" is a postfix added when calling kids' names in Japanese, since our software is still quite immature compared to Watson.
 
 ## Architecture
 
+Below is the architecture of DeepQA.
+![DeepQA Architecture](http://researcher.watson.ibm.com/researcher/files/us-mike.barborak/DeepQA-Arch.PNG)
+Crick-chan mimics the architecture, and works as follows:
+
+1. Question text first undergoes morphological analysis using [Enju](http://www.nactem.ac.uk/enju/index.ja.html) to extract objective nouns, key verbs. Using dictionary search, proper nouns are identified. 
+
+2. Queries are extended using Bing search. At the same time, the question is checked if it belongs to biology domain.
+
+3. Full text searches are performed for the entire OMIM, PubMed, PubMedCentral, NCBI Bookshelf, Wikipedia, and the entire WWW, via queries to NCBI EUtils and Bing searches. 
+
+4. Relevant sentences are extracted to most relevant articles.
+
+5. Extracted sentences (these are the answer hypothesis) are check for grammatical completeness and are scored according to the key words.
+
+6. Answer confidence is scored according to the data sources and the completeness of the possession of key terms.
+
+7. Resulting "answer" is presented in a UI suited for such an intelligible process.
+
+ 
 
 
+### Acknowledgements
+
+This software uses or is derived from Enju 2.4.2 for CentOS 5.5 for x86_64 software, Enju 2.4.2 for CentOS 5.5 for x86_64 modules, and/or Enju 2.4.2 for CentOS 5.5 for x86_64 itineraries, developed at the Tsujii Laboratory, the University of Tokyo. (c) Copyright 2011 the University of Tokyo
