@@ -97,7 +97,8 @@ Participants: Atsuko, Kouji, Yasunori ...
 # Day 3
 ## SPARQL Builder
 Participants: Atsuko, Kouji, Yasunori ...
-* new version of SPARQL Builder Matadata(SBM)
+* new version of specification of SPARQL Builder Matadata(SBM) was released http://www.sparqlbuilder.org/doc/sbm_2015sep/
+ * Thank to Arto, Dydra can automatically generate the metadata.
 * crawling for LSDB archive rdf 
 
 ## CWL
