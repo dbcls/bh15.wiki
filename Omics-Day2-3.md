@@ -1,7 +1,7 @@
 # Day 2 (9/15)
 
 ## AtMet metabolomics
-- improvement of PVT (https://github.com/afukushima/pvt) metabolome visualization webapp
+- improvement of PVT (https://github.com/afukushima/pvt) metabolome visualization webapp (http://atmetexpress.riken.jp/analysis/)
   - [ ] pathview (http://www.bioconductor.org/packages/release/bioc/html/pathview.html) integration
 - Pathway data curation of Arabidopsis metabolites list in AtMet Database (Arabidopsis metabolome database)
   - [x] R package for linkdb RDF client (https://github.com/kozo2/linkdbRDF)
