@@ -12,13 +12,7 @@
 - [ ] Data curation of terminology
 
 ## Glycomics
-### Refinement of Glycomics RDF
-
-* Reviewed WURCS RDF (S Kawashima)
- * give some feedbacks to Issaku
-
-### WURCS support in MonosaccharideDB
-* Continued implementation of WURCS parser (Thomas)
+* https://github.com/glycoinfo/bh/wiki/day2
 
 ## Proteomics
 
@@ -27,6 +21,3 @@
 * Performance test for uploading a large data file from Nagasaki to Niigata and Mishima.
  * flow.js
  * HTTP/2
-
-### Integration of MonosaccharideDB and GlyTouCan with PubChem
-* Working with XML data from MonosaccharideDB
