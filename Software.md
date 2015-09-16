@@ -64,6 +64,7 @@ Development of tools and applications for Linked Open Data
           * Adding support for Nokogiri (XML parser) based on https://github.com/csw/bioruby/tree/phyloxml-nokogiri
         * bioruby-biosql ?
 * Crick-chan - a question answering system (Kazuharu Arakawa, Kotone Itaya)
+   * [[Crick-chan]]
 
 # Day 1
 ## Bio-virtuoso
