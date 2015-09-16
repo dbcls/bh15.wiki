@@ -100,12 +100,12 @@ Participants: Atsuko, Kouji, Yasunori ...
 * new version of specification of SPARQL Builder Matadata(SBM) was released http://www.sparqlbuilder.org/doc/sbm_2015sep/
  * Thank to Arto, Dydra can automatically generate the metadata.
 * crawling for LSDB archive rdf 
+ * Since problems are found, we asked the provider to fix them.
 
 ## CWL
 * Docker with Guix package manager (Bruno, Pjotr, Raoul)
   * https://hub.docker.com/r/bmpvieira/guix/
   * https://github.com/bmpvieira/Dockerfiles/blob/master/guix/Dockerfile
 * Started installing CWL with Guix (Bruno, Pjotr)
-* Started wrapping some tools with CWL (Bruno, Peter)
 * CWL Streaming interface (Peter, Bruno)
 * Started playing with Bionode JavaScript and CWL streaming (Bruno)
