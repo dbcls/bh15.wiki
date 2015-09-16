@@ -32,3 +32,13 @@ Options (selected in bold):
 
 
 ## Issues
+
+**TaxRange**
+
+Currently, some resources provide the taxonomic range using a generic tag in OrthoXMl which allows to create additional properties:
+<property name="TaxRange" value="Chiroptera"/>
+
+OMA is one of the resources providing this information in this way, but as a string. We suggest to add another property to include the taxRangeID, when available:
+<property name="TaxRangeID" value="9397"/>
+
+Then, the tax range in the ontology is a class with one datatype property containing the name and an optional object property which would link to the taxon
