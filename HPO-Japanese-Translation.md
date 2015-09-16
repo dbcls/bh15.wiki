@@ -95,4 +95,4 @@ Each word has its Japanese translation as follows:
 
 **Issues**
 * We need to lemmatize words, but Yasunori failed to install [a module](http://search.cpan.org/~varisd/Treex-EN-0.13095/lib/Treex/Tool/EnglishMorpho/Lemmatizer.pm).  
-Due to this issue, the script cannot match "infections" to "infection".
+Due to this issue, the script cannot match "infections" to "infection". -> fixed! by obtaining a portion of the source code of the module.
