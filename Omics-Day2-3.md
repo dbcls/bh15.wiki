@@ -3,8 +3,9 @@
 ## AtMet metabolomics
 - improvement of PVT (https://github.com/afukushima/pvt) metabolome visualization webapp
   - [ ] pathview (http://www.bioconductor.org/packages/release/bioc/html/pathview.html) integration
-- [ ] Data curation of Arabidopsis metabolites list in AtMet Database (Arabidopsis metabolome database) (T Tokimatsu)
-  - name, IDs (PubChem CID, KEGG, KNApSAcK etc.) (Continuing...) 
+- Pathway data curation of Arabidopsis metabolites list in AtMet Database (Arabidopsis metabolome database) (T Tokimatsu)
+  - [x] linkdb RDF client R package (https://github.com/kozo2/linkdbRDF)
+  - maually curate name, IDs (PubChem CID, KEGG, KNApSAcK etc.) (Continuing...) 
 
 ## PIERO Reaction Ontology
 - [ ] pathview integration with PIEROutil (https://github.com/kozo2/PIEROutil)
