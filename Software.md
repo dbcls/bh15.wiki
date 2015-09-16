@@ -106,5 +106,6 @@ Participants: Atsuko, Kouji, Yasunori ...
   * https://hub.docker.com/r/bmpvieira/guix/
   * https://github.com/bmpvieira/Dockerfiles/blob/master/guix/Dockerfile
 * Started installing CWL with Guix (Bruno, Pjotr)
+* Started wrapping some tools with CWL (Bruno, Peter)
 * CWL Streaming interface (Peter, Bruno)
 * Started playing with Bionode JavaScript and CWL streaming (Bruno)
