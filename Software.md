@@ -94,4 +94,8 @@ Participants: Atsuko, Kouji, Yasunori ...
 * Re-design for SPARQL Builder Matadata(SBM)
 * Setup SPARQL endpoint for SBM, etc. 
 
- 
+# Day 3
+## SPARQL Builder
+Participants: Atsuko, Kouji, Yasunori ...
+* new version of SPARQL Builder Matadata(SBM)
+* crawling for LSDB archive rdf 
