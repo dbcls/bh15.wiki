@@ -48,4 +48,4 @@ Others (1552/1979 terms) = Manual mapping...
 
 # Day 3
 
-* [UniProtToOWL]
+* [UniProtToOWL](UniProtToOWL)
