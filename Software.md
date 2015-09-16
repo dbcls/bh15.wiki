@@ -101,7 +101,7 @@ Participants: Atsuko, Kouji, Yasunori ...
 * crawling for LSDB archive rdf 
 
 ## CWL
-* Docker with Guix package manager (Bruno, Pjotr, Raul)
+* Docker with Guix package manager (Bruno, Pjotr, Raoul)
   * https://hub.docker.com/r/bmpvieira/guix/
   * https://github.com/bmpvieira/Dockerfiles/blob/master/guix/Dockerfile
 * Started installing CWL with Guix (Bruno, Pjotr)
