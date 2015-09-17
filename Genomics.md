@@ -43,6 +43,9 @@ http://www.researchgate.net/publication/262936829_A_geologic_timescale_ontology_
 2. through a SPARQL endpoint at http://resource.geosciml.org/sparql/isc{year}
 3. at a SISSvoc service at http://auscope‐services.arrc.csiro.au/sissvoc/isc{year}/collection
 
+ Example Pipeline 
+
+ Fossil Sample with Geologic Time  + endpoint( resource.geosciml.org/sparql )
 
 ###Liftover HGVD
 * see [[HGVDinHg38]]
