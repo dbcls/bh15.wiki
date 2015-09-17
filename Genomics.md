@@ -47,5 +47,7 @@ http://www.researchgate.net/publication/262936829_A_geologic_timescale_ontology_
 
  "Fossil Sample with Layer"  + "endpoint( resource.geosciml.org/sparql )" =>  "Time Range"
 
+  ( 250,000 fossils from Florida Museum, etc.)
+
 ###Liftover HGVD
 * see [[HGVDinHg38]]
