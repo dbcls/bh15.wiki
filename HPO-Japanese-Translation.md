@@ -100,3 +100,13 @@ Since HPO has 11,516 words, 97.3% ( =(2,034 + 9,181)/11,516 ) of them are matche
 * We need to lemmatize words, but Yasunori failed to install [a module](http://search.cpan.org/~varisd/Treex-EN-0.13095/lib/Treex/Tool/EnglishMorpho/Lemmatizer.pm).  
 Due to this issue, the script cannot match "infections" to "infection". -> fixed! by obtaining a portion of the source code of the module.
 * We have to ask domain experts to see if the compositionally translated words are appropriate.
+
+## Day 4
+
+### Generated a matching result using LSD
+The following files are put on a github repository.
+* A script to match LSD words to HPO terms
+* A script to print a matching result
+* A resultant file
+
+https://github.com/yayamamo/BH15
