@@ -1,7 +1,44 @@
 Assume using [VG](https://github.com/ekg/vg) as an input source.
 
-One can generate a test json file in the following manner.
+One can generate a test json file using this bash script
+```
+#!/bin/bash
+((
+jq " .path[]|{(\"\(.name)\"):{\"rdf:type\":[{\"value\":\"Path\",\"type\":\"uri\"}]}} " $1|sed '$d';
+jq ".edge[]|{(\"\(.from | tostring)\"):{\"before\":[ {\"value\":(\"\(.to |tostring)\"), \"type\" : \"uri\"}]}}" $1 | sed -e "s_^\}_,_"| sed -e 's_^[\{]__'|sed '1d;$d';
+jq ".node[]|{(\"\(.id | tostring)\"): {\"rdf:value\":[ {\"value\":.sequence, \"type\" : \"literal\"} ] }}" $1|sed -e "s_^\}_,_"| sed -e 's_^[\{]__'|sed '1d;$d';
+echo ',';
+jq  "  .path[] as \$p|\$p.mapping 
+| keys[] as \$k 
+| { (\$k | tostring):{\"node\":[ {\"value\":(.[\$k].position.node_id | tostring) 
+, \"type\":\"uri\"} ]
+, \"step\" : 
+        [{\"value\":(\$k | tostring)
+        , \"type\":\"literal\"}]
+,\"path\":
+        [{\"value\":(\$p.name),
+        \"type\":\"uri\" } ]}} 
+" $1 |sed -e "s_^\}_,_"| sed -e 's_^[\{]__';)|sed '$d';echo '}')
+```
 
+Then convert this to n-triples
+```
+riot --syntax="RDF/JSON" --output="N-Triples" > x.nt
+```
+
+Then one can query this with
+```
+sparql --data x.nt 
+"SELECT ?path (group_concat(?sequence; separator='') as ?pathSeq)
+ WHERE {?step <http://base/path> ?path; 
+              <http://base/node> ?node ;
+              <http://base/step> ?order.
+        ?node <rdf:value> ?sequence} 
+ GROUP BY ?path 
+ ORDER BY ?order"
+```
+
+#Draft stuff
 In your git checkout of VG
 
 ```
