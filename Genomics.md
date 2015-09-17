@@ -33,11 +33,11 @@ Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://githu
 # Day 4
 
 * Discuss ideas for the Linking fossils and bioinformatics.
-** Frequently, fossil records on the website of museums give no information about absolute time. Instead, they shows the geologic Era/Stage in which the fossil was occurred.
-*** The geologic time range of layers are decided by International Commission on Stratigraphy. And the data is open by their web-site.
-*** http://stratigraphy.org/index.php/ics-gssps 
-*** But the data format is by Books/PDF/HTML or other classic styles only.
-*** If these data has opened by other usable styles, it would be more convenient.
+　* In a lot of case, Fossil records on the website of museums give no information about absolute time. Instead, they shows the geologic Era/Stage in which the fossil was occurred.
+　　* The geologic time range of layers are decided by International Commission on Stratigraphy. And the data is open by their web-site.
+　　* http://stratigraphy.org/index.php/ics-gssps 
+　　* But the data format is by Books/PDF/HTML or other classic styles only.
+　　　* If these data has opened by other usable styles, it would be more convenient.
 
  
 
