@@ -20,5 +20,8 @@
 * Organism (positive/negative)[optional]
 
 ## Glycomics
+* Perl parser made to convert monosaccharideDB XML into SMILES (Bolton)
+* Discussions with GlyTouCan and MonosaccharideDB on what is a glycan
+* Carbohydrates defined by ChEBI and all of ChEBI downloaded from PubChem for purposes to validate glycan detection algorithms 
 
 ## Proteomics
