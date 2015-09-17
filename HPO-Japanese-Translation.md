@@ -1,4 +1,4 @@
-Participants: Hiroyuki Mishima, Terue Takatsuki, Yasunori Yamamoto
+Participants: Hiroyuki Mishima, Terue Takatsuki, Yasunori Yamamoto, Soichi Ogishima
 
 ## Day 1
 
@@ -113,3 +113,6 @@ https://github.com/yayamamo/BH15
 
 **Issues**
 * Some words match inappropriately such as matching of "or" to "オッズ比" ("Odds Ratio" in English).
+
+### [The Japanese Association of Medical Sciences Medical Term Dictionary](http://jams.med.or.jp/dic/mdic.html) (Soichi) 
+The Japanese Association of Medical Sciences Medical Term Dictionary is an authorized Japanese terminology. This dictionary and [Elements of Morphology: Standard Terminology](http://plaza.umin.ac.jp/p-genet/atlas/) should be used for translated terms. 
