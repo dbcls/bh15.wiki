@@ -122,3 +122,9 @@ Participants: Atsuko, Kouji, Yasunori ...
 * alpha version of SPARQL Builder for LSDB archive
   * http://www.sparqlbuilder.org/dba/
 
+# Day 5
+
+## BioRuby
+* Bio::PhyloXML is moved to https://github.com/bioruby/bioruby-phyloxml (Naohisa)
+  * Bio::PhyloXML with test data and sample code is removed from BioRuby core
+  * bio-phyloxml gem will soon be released (stopping because of gem name conflict)
