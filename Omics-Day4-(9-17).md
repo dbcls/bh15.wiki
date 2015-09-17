@@ -9,7 +9,7 @@
 * Name [required]
 * Namae (Japanese name)[required]
 * Molfile [required]
-* DB links [optional] (KEGG COMPOUND, KEGG DRUG, KNApSAcK, Nikkaji, PubChem, ChEBI, ChEMBL, and others)
+* DB links (KEGG COMPOUND, KEGG DRUG, KNApSAcK, Nikkaji, PubChem, ChEBI, ChEMBL, and others)[optional] 
 * Organism (positive/negative)[optional]
 
 ## Glycomics
