@@ -13,11 +13,21 @@ jq . ./test/x.json > ./test/nx.json
 
 #Idea1: Use jq to format output as [RDF/JSON](http://jena.apache.org/documentation/io/rdf-json.html)
 
+Convert the "Nodes" into simple triples where the nodid is related to the sequence
 ```
-jq ".node[]|{(\"<\"+(.id | tostring)+\">\"):{\"rdf:value\":.sequence, \"type\" : \"literal\"}}" xn.json 
+jq ".node[]| \ 
+   {(\"<\"+(.id | tostring)+\">\"):{\"rdf:value\":.sequence, \"type\" : \"literal\"}}" \ 
+   xn.json 
 ```
 
-Then we can use the [jena RIOT](https://jena.apache.org/documentation/io/) to translate this further into any other RDF or pipe it into a database.
+Convert the existing edges into a more triples just stating a node is before another node.
+```
+jq ".edge[]| \
+  {(\"<\"+(.from | tostring)+\">\"):{\":before\":(\"<\"+(.to |tostring)+\">\"), \"type\" : \"uri\"}}" \
+  xn.json 
+```
+
+Then we should be able to use the [jena RIOT](https://jena.apache.org/documentation/io/) to translate this further into any other RDF or pipe it into a database.
 
 
 
