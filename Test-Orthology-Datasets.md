@@ -15,16 +15,21 @@ Hierarchical ortholog grouping considered:
 * Y1 and Z1 is orthologous to X1
 * X2 and Y2 is paralogous to X1
 
-## Day 2
-We have been able to transform orthology content from OrthoXML to RDF.
+### Datasets used
+* Inparanoid: This database offers flat, pairwise clusters of orthologs as a set of OrthoXML files (tens of GB). Each file provides the orthologs for two species. 
+* OMA: This database offers the content as a single OrthoXML file (around 870MB). 
+* TreeFam: This database offers hierarchical clusters as a single OrthoXML file (around 640MB)
 
-### Dataset used
-* Inparanoid
-* OMA
 
-### Target species
-* _Homo sapiens_
-* _Mus musculus_
+### How we are transforming the data
+* The transforming process is driven by the [mapping OrthoXML2OrthologyOntologt](http://miuras.inf.um.es/ontologies/mappingsOrthoXMLOrthologyOntology.xml) that we have defined.
+* The transformation is executed using [SWIT](http://sele.inf.um.es/swit). We are not using the SWIT web interface, but [a command line version](command-line-swit)
+* After the transformation, the RDF content is made available in the MBGD servers(see Results section)
+
+### Status
+* Inparanoid: The H.sapiens-M.Musculus file has been transformed
+* OMA: The complete database has been transformed.
+* TreeFAM: The transformation script is running now.....
 
 ### Results
 * [Queries and results](http://mbgd.genome.ad.jp/sparql/example.php?category=oo)
