@@ -17,14 +17,14 @@ Convert the "Nodes" into simple triples where the nodid is related to the sequen
 ```
 jq ".node[]| \ 
    {(\"<\"+(.id | tostring)+\">\"):{\"rdf:value\":.sequence, \"type\" : \"literal\"}}" \ 
-   xn.json 
+   xn.json > x.rdfjson
 ```
 
 Convert the existing edges into a more triples just stating a node is before another node.
 ```
 jq ".edge[]| \
   {(\"<\"+(.from | tostring)+\">\"):{\":before\":(\"<\"+(.to |tostring)+\">\"), \"type\" : \"uri\"}}" \
-  xn.json 
+  xn.json >> x.rdfjson
 ```
 
 Then we should be able to use the [jena RIOT](https://jena.apache.org/documentation/io/) to translate this further into any other RDF or pipe it into a database.
@@ -36,11 +36,11 @@ For basic reconstruction of fasta sequence from such a path we should store the 
 
 ```
 jq ".path[]|{(\"<\"+.name + \">\"):{\"rdf:type\":{\"type\":\"uri\"}}}" \ 
-   xn.json 
+   xn.json  >> x.rdfjson
 ```
 
 ```
- jq ".path[].mapping | keys[] as \$k | {(\$k | tostring):{\":node\":(.[\$k].position.node_id | tostring), "step" : \$k }}"   xn.json 
+jq ".path[].mapping | keys[] as \$k | {\"<\(\$k | tostring)>\":{\":node\":{\"value\":\"<\(.[\$k].position.node_id | tostring)>\", \"type\":\"iri\"}, \":step\" : {\"value\":\$k, \"type\":\"literal\"} }}"   xn.json >> x.rdfjson
 
 ```
 
