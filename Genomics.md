@@ -35,7 +35,13 @@ Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://githu
 * Discuss ideas for the Linking fossils and bioinformatics.
 In a lot of case, Fossil records on the website of museums give no information about absolute time. Instead, they shows the geologic Era/Stage in which the fossil was occurred. The geologic time range of layers are decided by International Commission on Stratigraphy. And the data is open by their web-site. http://stratigraphy.org/index.php/ics-gssps. But the data format is by Books/PDF/HTML or other classic styles only. If these data has opened by other usable styles, it would be more convenient.
 
- 
+* => We found a possible database/endpoint for this. A geologic timescale ontology and service
+SJD Cox & SM Richard [2014]. This group create an endpoint for access to the above data.
+
+1. ￼ as a static file at http://resource.geosciml.org/vocabulary/timescale/isc{year}
+2. through a SPARQL endpoint at http://resource.geosciml.org/sparql/isc{year}
+3. at a SISSvoc service at http://auscope‐services.arrc.csiro.au/sissvoc/isc{year}/collection
+
 
 ###Liftover HGVD
 * see [[HGVDinHg38]]
