@@ -84,5 +84,21 @@ Progress:
     * I originally created this in Moose, but that was a waste of time because (for some odd reason) RDF::Trine::Store Child objects are not created by calling ->new on the RDF::Trine::Store::CHILD, but rather by calling ->new on the RDF::Trine::Store("CHILD").  Therefore my CHILD Moose object's constructor was never called, and all of the lovely Mooseyness was lost.  So... now it just re-implements the required subroutines from RDF::Trine::Store.
   * RDF::Trine::Store::CSV implements the two methods that are required by RDF::LinkedData - "get_statements" and "count_statements".   These both have output that is dynamically generated from an IPC call to Tarql
   * According to the Triple Pattern Fragments spec, the incoming URL has three parameters - subject, predicate,and object (thing?subject=this;predicate=that)
-  * Problem:  It appears that RDF::LinkedData (or the Plack App) isn't correctly parsing the incoming URL - everythign is passed to the subroutine in a single parameter - $subject
+  * Problem:  It appears that RDF::LinkedData (or the Plack App) isn't correctly parsing the incoming URL - everythign is passed to my subroutine in a single parameter - $subject
     * I have contacted the authors to ask for their advice. 
+
+# Day 4
+
+## Server for Triple Pattern Fragments (Perl) - Mark
+
+* For the moment I am parsing the URL parameters in my own code, so that I can move forward.
+* the triple-pattern matching is working, and I return an iterator to the RDF::LinkedData code.  It seems that the triple-counting and the iterating over them (without redundancy) is working properly.
+* when I compare my output to the output from dbpedia's TPF server, it is very different!  :-(   Mine lacks the various control elements and metadata elements that I had expected to be added by the Plack TPF server. 
+* I have contacted the authors for advice.
+
+## Revising the OpenLifeData2SADI Services
+
+* Michel has combined all Bio2RDF data into a single endpoint.  To compensate for this, I need to revise all of the (32,000+) OpenLifeData SADI services.
+  * I am re-querying the endpoints now - one of the consequences of having the data in the same endpoint is that it is easier to discover the precise-type-relations between one endpoint and another (they used to be e.g. 'uniprot:Resource' but now will be something more specific like 'uniprot:Gene')
+  * work in-progress...
+
