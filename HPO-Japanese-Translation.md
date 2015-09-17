@@ -110,3 +110,6 @@ The following files are put on a github repository.
 * A resultant file
 
 https://github.com/yayamamo/BH15
+
+**Issues**
+* Some words match inappropriately such as matching of "or" to "オッズ比" ("Odds Ratio" in English).
