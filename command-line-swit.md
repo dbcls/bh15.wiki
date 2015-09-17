@@ -14,15 +14,22 @@ The command line version of SWIT enables the remote invokation of transformation
 
 In case of selecting "-mode v" the following parameters must be provided:
 
-* -schema schema -host host -port port -user user -pass password
-* -schema schema <-- name of the graph in Virtuoso
-* -host <-- server
-* -port <-- port (1111 usually)
-* -user <-- user name
-* -pass <-- password
+-schema schema <-- name of the graph in Virtuoso
+
+-host <-- server
+
+-port <-- port (1111 usually)
+
+-user <-- user name
+
+-pass <-- password
+
 
 **## Other options**
 
-**-path ResultPath <--  Folder for sorting the output files (by default the current folder)**
-**-uri URI <-- URI for the instances of the ontology (by default the ontology URI)**
-**-complete <-- to create the AllDifferentFrom axioms for the individuals, which are not created by default**
+
+-path ResultPath <--  Folder for sorting the output files (by default the current folder)
+
+-uri URI <-- URI for the instances of the ontology (by default the ontology URI)
+
+-complete <-- to create the AllDifferentFrom axioms for the individuals, which are not created by default
