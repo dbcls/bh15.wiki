@@ -100,7 +100,7 @@ Participants: Atsuko, Kouji, Yasunori ...
 * new version of specification of SPARQL Builder Matadata(SBM) was released http://www.sparqlbuilder.org/doc/sbm_2015sep/
  * Thank to Arto, Dydra can automatically generate the metadata.
 * crawling for LSDB archive rdf 
- * Since problems are found, we asked the provider to fix them.
+ * Since problems are found, we asked the author of the crawler to fix them.
 
 ## CWL
 * Docker with Guix package manager (Bruno, Pjotr, Raoul)
@@ -115,4 +115,7 @@ Participants: Atsuko, Kouji, Yasunori ...
 
 # Day 4
 * Federated query service: http://fsearch.dbcls.jp/bio2RDF/
-  
+## SPARQL Builder
+Participants: Atsuko, Kouji, Yasunori ...
+* SPARQL Builder for LSDB archive
+  * http://  
