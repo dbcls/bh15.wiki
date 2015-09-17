@@ -6,10 +6,11 @@
 ###  Data format for incorporating more (partially known) reactions into PIERO
 ####  Compound table
 * PIERO compound ID [required]
-* Name 
-* Namae (Japanese name)
-* Molfile
-* DB links (KEGG COMPOUND, KEGG DRUG, KNApSAcK, Nikkaji, PubChem, ChEBI, ChEMBL, and others)
+* Name [required]
+* Namae (Japanese name)[required]
+* Molfile [required]
+* DB links [optional](KEGG COMPOUND, KEGG DRUG, KNApSAcK, Nikkaji, PubChem, ChEBI, ChEMBL, and others)
+* Organism (positive/negative)[optional]
 
 ## Glycomics
 
