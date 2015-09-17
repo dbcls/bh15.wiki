@@ -3,7 +3,7 @@
 ## AtMet metabolomics
 
 ## PIERO Reaction Ontology
-###  Data format for incorporating more (partially known) reactions into PIERO
+###  Incorporating more (partially known) reactions into PIERO
 ####  Compound table
 * PIERO compound ID [required]
 * Name [required]
