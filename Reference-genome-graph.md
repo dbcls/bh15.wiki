@@ -30,6 +30,9 @@ jq ".edge[]| \
 Then we should be able to use the [jena RIOT](https://jena.apache.org/documentation/io/) to translate this further into any other RDF or pipe it into a database.
 
 
+Next step is the path, this is slightly more annoying due to RDF natively having only linked lists.
+For basic reconstruction of fasta sequence from such a path we should store the order in the path explicitly (allows for loops/repeats in the future as well without introducing potential infinite loops).
+
 
 
 
