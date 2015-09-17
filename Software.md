@@ -115,7 +115,10 @@ Participants: Atsuko, Kouji, Yasunori ...
 
 # Day 4
 * Federated query service: http://fsearch.dbcls.jp/bio2RDF/
+
 ## SPARQL Builder
 Participants: Atsuko, Kouji, Yasunori ...
+* Because anyone who are users of Dydra can generate SB metadata for their DB, we started to develop an interface for uploading SB metadata.
 * SPARQL Builder for LSDB archive
-  * http://  
+  * http://www.sparqlbuilder.org/
+
