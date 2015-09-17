@@ -117,7 +117,7 @@ https://github.com/yayamamo/BH15
 ### [The Japanese Association of Medical Sciences Medical Term Dictionary](http://jams.med.or.jp/dic/mdic.html) (Soichi) 
 The Japanese Association of Medical Sciences Medical Term Dictionary is an authorized medical terminology in Japanese. This dictionary and the [Elements of Morphology: Standard Terminology](http://plaza.umin.ac.jp/p-genet/atlas/) should be used for HPO-Japanese. 
 
-### 
+### Current situation of Japanese translation
 *  [The Japanese Association of Medical Sciences Medical Term Dictionary](http://jams.med.or.jp/dic/mdic.html) (Soichi) : 1807 terms
 * [Elements of Morphology: Standard Terminology](http://plaza.umin.ac.jp/p-genet/atlas/) (Hiroyuki) source ed: http://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.v149a:1/issuetoc : ~400 terms
- * [Life Science Dictionary (LSD)](http://lsd.pharm.kyoto-u.ac.jp/ja/) and other resources (Yasunori)
+ * [Life Science Dictionary (LSD)](http://lsd.pharm.kyoto-u.ac.jp/ja/) and other resources (Yasunori) :
