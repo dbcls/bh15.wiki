@@ -39,6 +39,10 @@ sparql --data x.nt
  ORDER BY ?order"
 ```
 
+Longest sequence fragment 
+```
+sparql --data x.nt "SELECT (max(?len) as ?maxlen) WHERE  { ?x  <rdf:value> ?s . BIND (strlen(?s) as ?len)}"
+```
 #Draft stuff
 In your git checkout of VG
 
