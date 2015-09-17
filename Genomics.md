@@ -31,6 +31,4 @@ Participants: Foo Bar, ... (please add github handle, e.g. [@rvosa](http://githu
     [[AnatomyOntologyForMetazoan]]
 
 ###Liftover HGVD
-Participants: [@misshie](http://github.com/misshie)
-* HGVD was converted into a VCF file. See https://github.com/misshie/hgvd2annovar
-* Trying to use CrossMap at http://crossmap.sourceforge.net/ - worked well. 1000 in 478k entries were unmapped. Try to remap using BLAT.
+* see [[HGVDinHg38]]
