@@ -6,6 +6,8 @@
 * http://aber-owl.net/ontology/PIERO Many thanks, Robert :)
 
 ###  More (partially known) reactions into PIERO
+* There are still so many partially known reactions that are not in databases :(
+
 ####  Compound table
 * PIERO compound ID [required]
 * Name [required]
