@@ -58,3 +58,16 @@ WHERE
   ?node rdf:value ?sequence .
 ORDER BY ?stepOrder
 ```
+
+
+#Starting to put it together
+
+```
+#!/bin/bash
+#jq ".node[]|{(\"\(.id | tostring)\"): {\"rdf:value\":[ {\"value\":.sequence, \"type\" : \"literal\"} ] }}" $1
+#jq ".edge[]|{(\"\(.from | tostring)\"):{\"before\":[ {\"value\":(\"\(.to |tostring)\"), \"type\" : \"uri\"}]}}" $1
+#jq "[ .path[]|{(\"\(.name)\"):{\"rdf:type\":[{\"value\":\"Path\",\"type\":\"uri\"}]}} ]" $1
+jq " [ .path[].mapping | keys[] as \$k | { (\$k | tostring):{\"node\":[ {\"value\":(.[\$k].position.node_id | tostring) , \"type\":\"uri\"} ], \"step\" : [{\"value\":(\$k | tostring), \"type\":\"literal\"} ]} }]" $1
+```
+
+This is not valid rdf/json yet. It misses comma's in the right place and gives an array instead of a list.
