@@ -3,6 +3,7 @@
 ## AtMet metabolomics
 
 ## PIERO Reaction Ontology
+* http://aber-owl.net/ontology/PIERO
 ###  More (partially known) reactions into PIERO
 ####  Compound table
 * PIERO compound ID [required]
