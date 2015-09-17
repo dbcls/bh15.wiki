@@ -22,7 +22,7 @@ Hierarchical ortholog grouping considered:
 
 
 ### How we are transforming the data
-* The transforming process is driven by the [mapping OrthoXML2OrthologyOntology](http://miuras.inf.um.es/ontologies/mappingsOrthoXMLOrthologyOntology.xml) that we have defined.
+* The transforming process is driven by the [mapping OrthoXML2OrthologyOntology](http://miuras.inf.um.es/ontologies/mappingsOrthoXMLOO.xml) that we have defined between OrthoXML and the [Ontology Orthology] (http://purl.org/net/orth).
 * The transformation is executed using [SWIT](http://sele.inf.um.es/swit). We are not using the SWIT web interface, but [a command line version](command-line-swit)
 * After the transformation, the RDF content is made available in the MBGD servers(see Results section)
 
