@@ -2,11 +2,15 @@ The command line version of SWIT enables the remote invokation of transformation
 
 
 ## Parameters
-* -host host:port <- where the SWIT service is available
-* -mode value <- the possible values are "of" to generate OWL or "v" to send the data to Virtuoso 
-* -m mappingFile <- name of the mapping file
-* -f xmlFiles <- name of a single XML data file; in case of multiple XML files, they must be provided as a zip file
-* -o owlFile <- name of the file of the OWL ontology
+-host host:port <- where the SWIT service is available
+
+-mode value <- the possible values are "of" to generate OWL or "v" to send the data to Virtuoso
+-m mappingFile <- name of the mapping file
+
+-f xmlFiles <- name of a single XML data file; in case of multiple XML files, they must be provided as a zip file
+
+-o owlFile <- name of the file of the OWL ontology
+
 
 In case of selecting "-mode v" the following parameters must be provided:
 
