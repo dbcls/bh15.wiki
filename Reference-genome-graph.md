@@ -40,3 +40,17 @@ jq ".path[]|{(\"<\"+.name + \">\"):{\"rdf:type\":{\"type\":\"uri\"}}}" \
 ```
 
 
+
+# Reconstructing a "FASTA" from a PATH using SPARQL
+
+Rough idea of what the query would look like.
+```
+SELECT ?pathId GROUP_CONCAT(?sequence)
+WHERE
+  ?pathId a :Path .
+  ?pathId :step ?step .
+  ?step :node ?node .
+  ?step :step ?stepOrder .
+  ?node rdf:value ?sequence .
+ORDER BY ?stepOrder
+```
