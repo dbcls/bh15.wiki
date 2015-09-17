@@ -37,6 +37,7 @@ In a lot of case, Fossil records on the website of museums give no information a
 
 * => We found a possible database/endpoint for this. A geologic timescale ontology and service
 SJD Cox & SM Richard [2014]. This group create an endpoint for access to the above data.
+http://www.researchgate.net/publication/262936829_A_geologic_timescale_ontology_and_service
 
 1. ￼ as a static file at http://resource.geosciml.org/vocabulary/timescale/isc{year}
 2. through a SPARQL endpoint at http://resource.geosciml.org/sparql/isc{year}
