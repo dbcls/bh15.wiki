@@ -45,7 +45,7 @@ http://www.researchgate.net/publication/262936829_A_geologic_timescale_ontology_
 
  Example Pipeline 
 
- "Fossil Sample with Geologic Time"  + "endpoint( resource.geosciml.org/sparql )" + ""
+ "Fossil Sample with Layer"  + "endpoint( resource.geosciml.org/sparql )" =>  "Time Range"
 
 ###Liftover HGVD
 * see [[HGVDinHg38]]
