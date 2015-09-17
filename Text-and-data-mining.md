@@ -72,7 +72,7 @@
 ## Text mining annotation interoperability
 
 * API-level interoperability (con.)
-   * Integrated the MeSH-pmid manual curated annotation in PubAnnotation. 
+   * Integrated the MeSH-PMIDs manual curated annotation in PubAnnotation. 
      Ex. http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/Test_MeSH/docs/sourcedb/PubMed/sourceid/9916105/annotations.json
        * Disease/Chemical are recognized as two individual concepts, otherwise are represented by "MESH".
        * Gang Fu help to use SPARQL to access MeSH synonyms.
