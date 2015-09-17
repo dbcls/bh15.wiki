@@ -74,8 +74,8 @@
 * API-level interoperability (con.)
    * Integrated the MeSH-pmid manual curated annotation into PubAnnotation. 
      Ex. http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/Test_MeSH/docs/sourcedb/PubMed/sourceid/9916105/annotations.json
-      * Gang Fu help to use SPARQL to access MeSH synonyms.
- 
+       * Disease/Chemical are recognized as two individual concepts, otherwise are represented by "MESH".
+       * Gang Fu help to use SPARQL to access MeSH synonyms.
 
 ## Textmining phenotypes
 * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
