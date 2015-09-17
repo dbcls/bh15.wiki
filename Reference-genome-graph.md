@@ -26,7 +26,8 @@ Then convert this to n-triples
 riot --syntax="RDF/JSON" --output="N-Triples" > x.nt
 ```
 
-Then one can query this with
+Then one can query this with the command line sparql tool from jena.
+In the example we rebuild the linear sequence from the paths in the data.
 ```
 sparql --data x.nt 
 "SELECT ?path (group_concat(?sequence; separator='') as ?pathSeq)
