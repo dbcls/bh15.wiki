@@ -29,7 +29,11 @@ Hierarchical ortholog grouping considered:
 ### Status
 * Inparanoid: The H.sapiens-M.Musculus file has been transformed
 * OMA: The complete database has been transformed.
-* TreeFAM: The transformation script is running now.....
+* TreeFAM: The complete database has been transformed
+
+### Findings
+The basic mapping file has demonstrated to be able to transform the content of the three databases, but .... to be continued.
+
 
 ### Results
 * [Queries and results](http://mbgd.genome.ad.jp/sparql/example.php?category=oo)
