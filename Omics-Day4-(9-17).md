@@ -27,3 +27,5 @@
 * Carbohydrates defined by ChEBI and all of ChEBI downloaded from PubChem for purposes to validate glycan detection algorithms 
 
 ## Proteomics
+
+* Continuing development of jPOST RDF schema and ontology
