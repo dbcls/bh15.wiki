@@ -3,7 +3,7 @@
 ## AtMet metabolomics
 
 ## PIERO Reaction Ontology
-* More reaction data
+* Data format for incorporating more (partially known) reactions into PIERO:
 
 ## Glycomics
 
