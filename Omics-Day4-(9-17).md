@@ -11,6 +11,7 @@
 * Molfile [required]
 * DB links (KEGG COMPOUND, KEGG DRUG, KNApSAcK, Nikkaji, PubChem, ChEBI, ChEMBL, and others)[optional] 
 * Organism (positive/negative)[optional]
+
 ####  Reactant pair table
 * PIERO pair ID [required]
 * PIERO compound ID 1 [required]
