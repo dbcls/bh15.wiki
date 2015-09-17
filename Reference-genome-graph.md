@@ -34,6 +34,9 @@ Next step is the path, this is slightly more annoying due to RDF natively having
 For basic reconstruction of fasta sequence from such a path we should store the order in the path explicitly (allows for loops/repeats in the future as well without introducing potential infinite loops).
 
 
-
+```
+jq ".path[]|{(\"<\"+.name + \">\"):{\"rdf:type\":{\"type\":\"uri\"}}}" \ 
+   xn.json 
+```
 
 
