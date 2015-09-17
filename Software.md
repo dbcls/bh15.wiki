@@ -112,3 +112,7 @@ Participants: Atsuko, Kouji, Yasunori ...
 
 ## RDF::VCF
 * https://github.com/ruby-rdf/rdf-vcf
+
+# Day 4
+* Federated query service: http://fsearch.dbcls.jp/bio2RDF/
+  
