@@ -76,6 +76,7 @@
      Ex. http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/Test_MeSH/docs/sourcedb/PubMed/sourceid/9916105/annotations.json
        * Disease/Chemical are recognized as two individual concepts, otherwise are represented by "MESH".
        * Gang Fu help to use SPARQL to access MeSH synonyms.
+       * To-Do: separates genes, species as two individual categories from the general category.
 
 ## Textmining phenotypes
 * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
