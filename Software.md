@@ -120,5 +120,5 @@ Participants: Atsuko, Kouji, Yasunori ...
 Participants: Atsuko, Kouji, Yasunori ...
 * Because anyone who are users of Dydra can generate SB metadata for their DB, we started to develop an interface for uploading SB metadata.
 * SPARQL Builder for LSDB archive
-  * http://www.sparqlbuilder.org/
+  * http://www.sparqlbuilder.org/dba/
 
