@@ -75,7 +75,7 @@
    * Integrated the MeSH-PMIDs manual curated annotation in PubAnnotation. 
      Ex. http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/Test_MeSH/docs/sourcedb/PubMed/sourceid/9916105/annotations.json
        * Disease/Chemical are recognized as two individual categories, otherwise are represented by the general category: "MESH".
-       * Gang Fu help to use SPARQL to access MeSH synonyms.
+       * Gang Fu help to use SPARQL to extract MeSH synonyms.
        * To-Do: separates genes, species as two individual categories from the general category.
 
 ## Textmining phenotypes
