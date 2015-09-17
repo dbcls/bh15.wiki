@@ -127,4 +127,4 @@ Participants: Atsuko, Kouji, Yasunori ...
 ## BioRuby
 * Bio::PhyloXML is moved to https://github.com/bioruby/bioruby-phyloxml (Naohisa)
   * Bio::PhyloXML is now removed from BioRuby core (https://github.com/bioruby/bioruby)
-  * bio-phyloxml gem will soon be released (stopping because of gem name conflict)
+  * bio-phyloxml gem will soon be released (stopping because of gem upload privilege)
