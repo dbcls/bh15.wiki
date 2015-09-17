@@ -93,7 +93,9 @@ Progress:
 
 * For the moment I am parsing the URL parameters in my own code, so that I can move forward.
 * the triple-pattern matching is working, and I return an iterator to the RDF::LinkedData code.  It seems that the triple-counting and the iterating over them (without redundancy) is working properly.
-* when I compare my output to the output from dbpedia's TPF server, it is very different!  :-(   Mine lacks the various control elements and metadata elements that I had expected to be added by the Plack TPF server. 
+* moved the Triple Pattern Fragments server from localhost to my public server so that I could test it using Ruben's node.js-based client.
+  * My output is rejected by the TPF client as invalid. :-P  So... I got a bit more granular, using the s/p/o patterned URLs to query my server, and compare the output to that from DBPedia.
+* when I compare my output to the output from dbpedia's TPF server, it is very different!  :-(   Mine lacks the various control elements and metadata elements that I had expected to be added by the Plack TPF server.  
 * I have contacted the authors for advice.
 
 ## Revising the OpenLifeData2SADI Services
@@ -101,4 +103,3 @@ Progress:
 * Michel has combined all Bio2RDF data into a single endpoint.  To compensate for this, I need to revise all of the (32,000+) OpenLifeData SADI services.
   * I am re-querying the endpoints now - one of the consequences of having the data in the same endpoint is that it is easier to discover the precise-type-relations between one endpoint and another (they used to be e.g. 'uniprot:Resource' but now will be something more specific like 'uniprot:Gene')
   * work in-progress...
-
