@@ -39,6 +39,10 @@ jq ".path[]|{(\"<\"+.name + \">\"):{\"rdf:type\":{\"type\":\"uri\"}}}" \
    xn.json 
 ```
 
+```
+ jq ".path[].mapping | keys[] as \$k | {(\$k | tostring):{\":node\":(.[\$k].position.node_id | tostring), "step" : \$k }}"   xn.json 
+
+```
 
 
 # Reconstructing a "FASTA" from a PATH using SPARQL
