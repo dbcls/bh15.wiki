@@ -2,8 +2,6 @@
 
 [Back to Genomics page](https://github.com/dbcls/bh15/wiki/Genomics)
 
-## Documentation
-
 ### Permanent URL
 
 http://purl.org/net/orth  ==> http://miuras.inf.um.es/ontologies/oo.owl
@@ -29,9 +27,6 @@ Options (selected in bold):
 * op_FirstFirst
 * dpFirstFirst
 * opFirstFirst
-
-
-## Issues
 
 **TaxRange**
 
