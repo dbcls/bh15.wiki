@@ -28,4 +28,4 @@
 
 ## Proteomics
 
-* Continuing development of jPOST RDF schema and ontology
+* Continuing development of jPOST metadata RDF schema and ontology
