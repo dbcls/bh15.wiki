@@ -1,5 +1,7 @@
 The command line version of SWIT enables the remote invokation of transformation services.
 
+***
+
 
 ## Parameters
 -host host:port <- where the SWIT service is available
@@ -10,6 +12,8 @@ The command line version of SWIT enables the remote invokation of transformation
 -f xmlFiles <- name of a single XML data file; in case of multiple XML files, they must be provided as a zip file
 
 -o owlFile <- name of the file of the OWL ontology
+
+***
 
 
 In case of selecting "-mode v" the following parameters must be provided:
@@ -23,6 +27,8 @@ In case of selecting "-mode v" the following parameters must be provided:
 -user <-- user name
 
 -pass <-- password
+
+***
 
 
 **## Other options**
