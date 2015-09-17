@@ -2,7 +2,7 @@
 
 * Human genome variation and biomedical information
   * VCF as SPARQL (Jerven; see RDF/LOD section) 
-  * Reference genome graph (Colin, Benedict, Toshiaki, Suzuki, [MarkW (interested)], Tudor [interested], Atsuko[interested], Raoul [interested])
+  * [Reference genome graph](https://github.com/dbcls/bh15/wiki/Reference-genome-graph) (Colin, Benedict, Toshiaki, Suzuki, [MarkW (interested)], Tudor [interested], Atsuko[interested], Raoul [interested])
 
 * Other animal, plant and microbial genomics with phenotypes and orthology[erick: interested in the plant applications]
   * [Linking fossils and bioinformatics](https://github.com/dbcls/bh15/wiki/Linking-fossils-and-bioinformatics)
