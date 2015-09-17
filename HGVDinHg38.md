@@ -3,7 +3,7 @@
 * Human Genetic Variation Database of the Japanese 1200 exome dataset at http://www.genome.med.kyoto-u.ac.jp/SnpDB/
 * Original data uses the hg19 coordination
 
-# Protocol
+## Protocol
 1. HGVD was converted into a VCF file. See https://github.com/misshie/hgvd2annovar
 2. Use CrossMap at http://crossmap.sourceforge.net/ to perform automatic liftover
   1. worked well. 1000 in 478k entries were unmapped.
