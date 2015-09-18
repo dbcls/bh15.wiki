@@ -54,6 +54,13 @@ Others (1552/1979 terms) = Manual mapping...
 
 ## AberOWL
 
+### Improvements
+
+* Lots of bugfixes
+* Lots of new issues
+* Improved statistics (number of unsatisfiable classes, axioms)
+  * OQuare stats coming [Jesualdo]
+
 ### Ontologies with unsatisfiable classes in AberOWL
 
 * PTS: 1350
