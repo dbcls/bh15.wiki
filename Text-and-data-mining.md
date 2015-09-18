@@ -126,7 +126,7 @@
  * Gene & GO BP annotations for 4,722 diseases
  * HPO TF-IDF annotations for 4,691 diseases
  * ~5,000 HPO terms
- * ~8,000 GO BP terms
+ * 10,438 GO BP terms
 * Integrated: a large HP - GO BP association matrix based on additive TF-IDF scores
 
 ## Textmining phenotypes
