@@ -16,6 +16,6 @@
  * We selected 9 datasets for alpha version from the datasets
  * http://sparqlbuilder.org/dba/
 * An instance of SPARQL Builder with function for uploading SPARQL Builder metadata for your DB 
- * cooperation with Arto from Dydra
+ * cooperation with [Arto](https://github.com/bendiken) from [Dydra](https://github.com/dydra)
   * Dydra can now generate SB metadata when uploading your RDF data
  * http://sparqlbuilder.org/mydb/ accepts SB metadata made by external tools such as Dydra
