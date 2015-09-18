@@ -134,7 +134,7 @@
 
 ## Knowledge graph annotation
   * Knowledge Graph [Annotator](http://semlab1.liacs.nl:8081/annotator-demo/)  (MarkT, input from Erick, Nuria, Jee-Hyub, Wei, Gang, …)
-    * purpose: service for human curation (UIs) directly on knowledge graph (machine readable annotations)
+    * purpose: service for human curation (UIs) directly on knowledge graph -> machine readable annotations
     * new name! Open Reusable Knowledge graph Annotator: “**ORKA**”
     * result 1: Partial implementation of Bookmarklet
       * parse page for triple statements
