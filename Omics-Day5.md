@@ -74,7 +74,7 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
  * We made a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780) of metadata candidates.
 
 ### Day 2
-* ACY and ST visited Kyushu University to discuss about it with our wet collaborator.
+* ACY and TT visited Kyushu University to discuss about it with our wet collaborator.
  * We updated a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=1530460384) of metadata candidates.
 
 ### Day 3,4
