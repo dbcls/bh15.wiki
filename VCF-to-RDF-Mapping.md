@@ -4,7 +4,7 @@ The team worked to produce an ontology mapping and supporting software to expose
 
 ## BioHackathon 2015 Team
 * Worked on by [Raoul](https://github.com/helios), [Arto](https://github.com/bendiken), and [Kieron](https://www.ebi.ac.uk/about/people/kieron-taylor), with some support from [Pjotr](github.com/pjotrp) and [Jerven](https://github.com/JervenBolleman).
-* Built on [previous work](https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter) at BioHackathon 2014 by [Raoul](https://github.com/helios), [Francesco](https://github.com/fstrozzi), [James](https://github.com/jamesmalone), [Will](https://github.com/willmclaren) and [Simon](https://github.com/simonjupp).
+* Built on [previous work](https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter) at BioHackathon 2014 and [RDF Summit](https://github.com/dbcls/rdfsummit) by [Raoul](https://github.com/helios), [Francesco](https://github.com/fstrozzi), [Kieron](https://www.ebi.ac.uk/about/people/kieron-taylor), [James](https://github.com/jamesmalone), [Will](https://github.com/willmclaren) and [Simon](https://github.com/simonjupp).
 
 ## Software Produced
 * https://github.com/ruby-rdf/rdf-vcf (RDF::VCF plugin for RDF.rb)
