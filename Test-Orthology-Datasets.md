@@ -16,15 +16,17 @@ Hierarchical ortholog grouping considered:
 * X2 and Y2 is paralogous to X1
 
 ### Datasets used
-* Inparanoid: This database offers flat, pairwise clusters of orthologs as a set of OrthoXML files (tens of GB). Each file provides the orthologs for two species. 
-* OMA: This database offers the content as a single OrthoXML file (around 870MB). 
-* TreeFam: This database offers hierarchical clusters as a single OrthoXML file (around 640MB)
+* Inparanoid: This database offers flat, pairwise clusters of orthologs as a [set of OrthoXML files] (http://inparanoid.sbc.su.se/download/8.0_current/Orthologs_OrthoXML/) (tens of GB). Each file provides the orthologs for two species. 
+* OMA: This database offers the content as a [single OrthoXML file] (http://omabrowser.org/All/oma-groups.orthoXML.xml.gz) (around 870MB). 
+* TreeFam: This database offers hierarchical clusters as a [single OrthoXML file](http://www.treefam.org/static/download/xml/treefam9.protein.alltrees.orthoxml.xml.gz) (around 640MB)
 
 
 ### How we are transforming the data
 * The transforming process is driven by the [mapping OrthoXML2OrthologyOntology](http://miuras.inf.um.es/ontologies/mappingsOrthoXMLOO.xml) that we have defined between OrthoXML and the [Ontology Orthology] (http://purl.org/net/orth).
-* The transformation is executed using [SWIT](http://sele.inf.um.es/swit). We are not using the SWIT web interface, but [a command line version](command-line-swit)
+* The transformation is executed using [SWIT](http://sele.inf.um.es/swit). We are not using the SWIT web interface, but [a command line version](command-line-swit). 
 * After the transformation, the RDF content is made available in the MBGD servers (see Results section)
+
+Note: Although SWIT is able to generate RDF content and to automatically store it in Virtuoso, the tests have been carried out by generating the OWL content
 
 ### Status
 * Inparanoid: The H.sapiens-M.Musculus file has been transformed
