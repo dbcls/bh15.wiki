@@ -129,3 +129,16 @@ Kieron wishes to establish the extent of crossover between the two resources.
 * Made a module to transform Ensembl "xrefs" into LOD URIs
 * Queries still running against PubMed, hopefully more hits to come.
 * Next step to try federated query with Ensembl RDF
+
+## Ensembl Variation data via SPARQL
+
+Raoul, Jerven, Arto, Kieron, others
+
+* Brainstorming of methods to _not_ create RDF dump of entire Ensembl Variation
+* SPARQL over VCF - Functional, but multiple reads on the file per query makes it ultra-slow without indexing. VCF does not contain all information Ensembl provides.
+* SPARQL over SQL - No prototype, SQL schema very complex, needs Ensembl Variation experts.
+* SPARQL over Variation Graph (ga4gh) - No annotation, but this can be fetched from other sources, interesting.
+* Dump subset of RDF - all RSIDs with simple allele information more manageable than full schema. Still useful in conjunction with core Ensembl RDF for location awareness.
+* Dump ALL RDF - Possible, but very very big.
+
+Conclusion? Not sure. Demand high, difficulty also high.
