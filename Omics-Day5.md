@@ -6,6 +6,37 @@
 ### The goal
 Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.riken.jp/).
 
+### Metabolite curation in AtMet metabolome data set and reconstruct pathway from the metabolite (Toshiaki Tokimatsu, Kozo Nishida)
+
+#### Curation of Metabolite name in metabolome data
+##### Dataset (ca. 3,300 entry (redundant))
+* AtMetExpress development
+* Other metabolome data in RIKEN CSRS
+* Arabidopsis thaliana metabolite in KNApSAcK
+* Arabidopsis metabolome data in PlantMetabolomics.org (Annotation is relatively unreliable)
+
+##### Problem
+* Annotation (name) of metabolites are so valid and include mistakes.
+* Include many undefined compounds.
+
+##### Foucused to two metabolite groups
+* Flavonoids (pigment, genral in plants)
+* Glucosinolate (Brassica specific)
+
+##### Curation prosess
+1. Manual curation
+2. Take non-redundant metabolite set
+3. Classify metabolite by data-source
+
+* Lv.1 Metabolite detected by RIKEN CSRS
+* Lv.2 Metabolite from KNApSAcK (Not in Lv.1)
+* Lv.3 Metabolite from PlantMetaolomics.org (Not in Lv.1,2)
+* (All Glucosinolate from litarature)
+
+#### Link the metabolite list to the public databases (KNApSAcK, KEGG, Nikkaji, PubChem, ChEBI, ChEMBL etc.)
+
+#### Reconstruct pathway from the metabolite
+
 ### Developing a webapp with R/shiny (Atushi Fukushima & Kozo Nishida)
 - developed a webapp called PVT (Prime Visualization Tool) with shiny framework and have fixed some bugs. As an example, we constructed a toy app for correlatio network based on d3Network. You will be able to check https://github.com/afukushima/PVT.
 
