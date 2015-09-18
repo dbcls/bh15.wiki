@@ -4,6 +4,10 @@
 * Kouji Kazaki
 
 ## Projects
+* New version of SPARQL Builder metadata
+ * cooperation with Norio Kobayashi from RIKEN
+ * new version enables to deal with named graphs
+ * http://www.sparqlbuilder.org/doc/sbm_2015sep/
 * An instance of SPARQL Builder using data in Life Science DB Archive
  * cooperation with Hideki Hatanaka, Katsuhiko Okubo from NBDC
  * LSDB archive includes more than 300 datasets
