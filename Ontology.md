@@ -1,3 +1,71 @@
+
+# Summary/Wrapup
+
+## AberOWL
+
+### Improvements
+
+* Lots of bugfixes
+* Lots of new issues
+* Improved statistics (number of unsatisfiable classes, axioms)
+  * OQuare stats coming [Jesualdo]
+* Static pages for indexing
+* schema.org markup (classes, using https://schema.org/Class and ontologies using https://schema.org/Dataset)
+
+### Ontologies with unsatisfiable classes in AberOWL
+
+* PTS: 1350
+* IDODEN: 16
+* ONTOMA: 13
+* DIAGONT: 12
+* ONTODM-KDD: 10
+* SOPHARM: 9
+* NONRCTO: 5
+* MFOEM: 4
+* MF: 4
+* NBO: 3
+* SMASH: 2
+* ONTODM-CORE: 2
+* JLVO: 2
+* OGSF: 1
+* NEOMARK3: 1
+* ENM: 1
+* DINTO: 1
+* AURA: 1
+
+### BioHackathon usage
+
+![](http://leechuck.de/aberowl-stats.png)
+
+## Uniprot to OWL
+https://schema.org/Class
+* [UniProtToOWL](UniProtToOWL) is still converting (not enough memory)
+
+## Semantic Haikuthon
+
+* Code: [https://github.com/leechuck/semantichaiku](https://github.com/leechuck/semantichaiku)
+* From DBPedia:
+  * [Nagasaki](http://live.dbpedia.org/page/Nagasaki) [land](http://dbpedia.org/resource/land)
+  * [Japan](http://live.dbpedia.org/page/Japan) [ethnic group](http://live.dbpedia.org/ontology/ethnicGroup) [Chinese](http://live.dbpedia.org/page/Chinese_people_in_Japan)
+  * [people in Japan](http://live.dbpedia.org/page/Chinese_people_in_Japan)
+* From UniProt:
+  * [Amyloid beta](http://www.uniprot.org/uniprot/P05067)
+  * [protein](http://www.uniprot.org/uniprot/P05067) [classified with](http://purl.uniprot.org/core/classifiedWith) [blood](http://purl.obolibrary.org/obo/GO_0007596)
+  * [coagulation](http://purl.obolibrary.org/obo/GO_0007596)
+* A non-semantic Haiku:
+  * BioHackathon
+  * Building the Semantic Web
+  * Each fall in Japan
+
+
+
+
+
+
+
+
+
+
 # Ontology
 
 * Metadata on samples, environments and experimental protocols 
@@ -62,61 +130,3 @@ envo:ENVO_00000000 rdfs:label "geographic feature"@en
 # Day 3
 
 * [UniProtToOWL](UniProtToOWL)
-
-# Summary/Wrapup
-
-## AberOWL
-
-### Improvements
-
-* Lots of bugfixes
-* Lots of new issues
-* Improved statistics (number of unsatisfiable classes, axioms)
-  * OQuare stats coming [Jesualdo]
-* Static pages for indexing
-* schema.org markup (classes, using https://schema.org/Class and ontologies using https://schema.org/Dataset)
-
-### Ontologies with unsatisfiable classes in AberOWL
-
-* PTS: 1350
-* IDODEN: 16
-* ONTOMA: 13
-* DIAGONT: 12
-* ONTODM-KDD: 10
-* SOPHARM: 9
-* NONRCTO: 5
-* MFOEM: 4
-* MF: 4
-* NBO: 3
-* SMASH: 2
-* ONTODM-CORE: 2
-* JLVO: 2
-* OGSF: 1
-* NEOMARK3: 1
-* ENM: 1
-* DINTO: 1
-* AURA: 1
-
-### BioHackathon usage
-
-![](http://leechuck.de/aberowl-stats.png)
-
-## Uniprot to OWL
-
-* [UniProtToOWL](UniProtToOWL) is still converting (not enough memory)
-
-## Semantic Haikuthon
-
-* Code: [https://github.com/leechuck/semantichaiku](https://github.com/leechuck/semantichaiku)
-* From DBPedia:
-  * [Nagasaki](http://live.dbpedia.org/page/Nagasaki) [land](http://dbpedia.org/resource/land)
-  * [Japan](http://live.dbpedia.org/page/Japan) [ethnic group](http://live.dbpedia.org/ontology/ethnicGroup) [Chinese](http://live.dbpedia.org/page/Chinese_people_in_Japan)
-  * [people in Japan](http://live.dbpedia.org/page/Chinese_people_in_Japan)
-* From UniProt:
-  * [Amyloid beta](http://www.uniprot.org/uniprot/P05067)
-  * [protein](http://www.uniprot.org/uniprot/P05067) [classified with](http://purl.uniprot.org/core/classifiedWith) [blood](http://purl.obolibrary.org/obo/GO_0007596)
-  * [coagulation](http://purl.obolibrary.org/obo/GO_0007596)
-* A non-semantic Haiku:
-  * BioHackathon
-  * Building the Semantic Web
-  * Each fall in Japan
