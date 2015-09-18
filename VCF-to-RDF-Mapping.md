@@ -17,20 +17,17 @@ The team worked to produce an ontology mapping and supporting software to expose
 * https://github.com/JervenBolleman/sparql-vcf (Java+Sesame)
   * Implements a proof-of-concept-quality SPARQL backend for VCF files, based on Sesame.
 
-Mapping
-=======
+## Mapping
 
 There are currently two distinct mappings:
 
 * Ensembl/FALDO. This originates from [BioHackathon 2014 work](https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter) and is presently described in the [RDF::VCF source code](https://github.com/ruby-rdf/rdf-vcf/blob/master/lib/rdf/vcf/record.rb#L124).
 
-* GFVO (Genomic Feature and Variation Ontology)
+* GFVO (Genomic Feature and Variation Ontology). This is described at [BioInterchange/Ontologies](https://github.com/BioInterchange/Ontologies).
 
-Examples
-========
+## Examples
 
-Command-Line Interface (CLI)
-----------------------------
+### Command-Line Interface (CLI)
 
 The CLI utility called `vcf2rdf` transforms VCF files into RDF (currently outputting N-Triples):
 
@@ -38,8 +35,7 @@ The CLI utility called `vcf2rdf` transforms VCF files into RDF (currently output
 
 The input files can be either plain-text VCF or compressed by `bgzip` (as in the above example).
 
-Application Programming Interface (API)
----------------------------------------
+### Application Programming Interface (API)
 
 The `RDF::VCF` gem can be used like any other [RDF.rb](https://github.com/ruby-rdf/rdf) reader plugin:
 
@@ -57,8 +53,7 @@ The `RDF::VCF` gem can be used like any other [RDF.rb](https://github.com/ruby-r
       end
     end
 
-SPARQL Query Interface
-----------------------
+### SPARQL Query Interface
 
     SELECT ?s ?quality WHERE {
       ?s faldo:location ?location .
