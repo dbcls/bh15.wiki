@@ -67,7 +67,7 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 ## Glycomics
 * https://docs.google.com/presentation/d/1GNCjlWXGvYpQrX-rbSHRseVQQkkJNiLMGNGJruoUq5w/edit#slide=id.p
 
-## Proteomics (Shin Kawano, Yu-ki Moriya, Shujiro Okuda, Satoshi Tabata, Akiyasu C. Yoshizawa, interested: Shuichi Kawashima)
+## Proteomics (Shin Kawano, Yu-ki Moriya, Shujiro Okuda, Tsuyoshi Tabata, Akiyasu C. Yoshizawa, interested: Shuichi Kawashima)
 
 ### Day 1
 * We discussed about metadata for submitting to jPOST. (SK, YM, SO, ST, ACY)
