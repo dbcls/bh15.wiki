@@ -30,6 +30,9 @@ Crick-chan mimics the architecture, and works as follows:
 
 7. Resulting "answer" is presented in a UI suited for such an intelligible process.
 
+UPDATED (2015.09.18 21:35JST) v.0.3
+ * Crick-chan now embeds ALICE-bot v.1 (ProgramV 0.09) for general chatting, when question has (keyterm < 2 && isBio != 1)
+
 ### Crick-chan software
 
 Crick-chan is accessible at: 
