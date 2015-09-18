@@ -122,4 +122,4 @@ The Japanese Association of Medical Sciences Medical Term Dictionary is an autho
 * [Elements of Morphology: Standard Terminology](http://plaza.umin.ac.jp/p-genet/atlas/) (Hiroyuki) source ed: http://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.v149a:1/issuetoc : ~400 terms (3.5%)
 * [Life Science Dictionary (LSD)](http://lsd.pharm.kyoto-u.ac.jp/ja/) (Yasunori) :
 
-The remaining words is planned to be curated by experts using phenodisquss software (Orphanet).
+The remaining words is planned to be curated by experts using social curation platform; e.g., phenodisquss software (Orphanet).
