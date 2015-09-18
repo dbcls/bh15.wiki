@@ -7,6 +7,7 @@
 * New version of SPARQL Builder metadata
  * cooperation with Norio Kobayashi from RIKEN
  * new version enables to deal with named graphs
+ * backward compatible to the previous version SBM_2014May 
  * http://www.sparqlbuilder.org/doc/sbm_2015sep/
 * An instance of SPARQL Builder using data in Life Science DB Archive
  * cooperation with Hideki Hatanaka, Katsuhiko Okubo from NBDC
