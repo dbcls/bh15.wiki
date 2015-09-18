@@ -142,3 +142,6 @@ Raoul, Jerven, Arto, Kieron, others
 * Dump ALL RDF - Possible, but very very big.
 
 Conclusion? Not sure. Demand high, difficulty also high.
+
+## wwPDB/RDF SPARQL examples (AR Kinjo)
+Making example queries for the NBDC endpoint.
