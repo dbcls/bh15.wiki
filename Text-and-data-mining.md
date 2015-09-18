@@ -97,6 +97,7 @@
   * curl -d text="example text" URL_of_annotation_web_service
   * curl -d sourcedb="PubMed" -d sourceid="123456" URL_of_annotation_web_service
 * PubTator: http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/PubAnnotationByPubTator.cgi
+* MESH: http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/PubAnnotationByMeSH.cgi
 * PhenoCR: http://phenocr.bio-lark.org:5555/pubannotation
 * Demo: http://pubannotation.org/projects/system-maintenance/docs/sourcedb/PubMed/sourceid/1394444
 
