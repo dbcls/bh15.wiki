@@ -81,5 +81,5 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 * Based on the discussion on Day2, we (mainly SK) began to build an ontology for the metadata. (continued)
 
 ### Day 3-5
-* We have developed jPOST RDF [schema](https://github.com/orenogithub/BH15/blob/master/jpost/jpostRDFschema.png) and ontology. But not yet finished.
+* We have developed jPOST RDF [schema](https://drive.draw.io/#G0BwK2V_eTQIUNNDdyV0VQTnZmckk) and ontology. But not yet finished.
  * ![jPOST RDF schema](https://github.com/orenogithub/BH15/blob/master/jpost/jpostRDFschema.png)
