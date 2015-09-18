@@ -6,7 +6,7 @@
 
 * Other animal, plant and microbial genomics with phenotypes and orthology[erick: interested in the plant applications]
   * [Linking fossils and bioinformatics](https://github.com/dbcls/bh15/wiki/Linking-fossils-and-bioinformatics)
-* Orthology: ontology standardization, data conversion, application development (Hirokazu Chiba, Jesualdo Fernandez-Breis, Ikuo Uchiyama, Hiroyo Nishide, Shin Kawano, AC Yoshizawa, Yu-ki Moriya; interested T Kawashima, S Kawashima, Erick)
+* Orthology: ontology standardization, data conversion, application development (Hirokazu Chiba, Jesualdo Fernandez-Breis, Ikuo Uchiyama, Hiroyo Nishide, Shin Kawano, AC Yoshizawa, Yuki Moriya; interested T Kawashima, S Kawashima, Erick)
   * [Orthology databases](https://docs.google.com/spreadsheets/d/1QNBD67P-CUbmz_NNOkikNYsuV2bL9zzauToFDZeLib4/edit#gid=0)
   * [Ontology documents and issues](https://github.com/dbcls/bh15/wiki/OrthologyOntology) [OWLDOC](http://mbgd.genome.ad.jp/ontology/OWLDOC/)
   * [Policy for identifiers](https://docs.google.com/document/d/1adyaUfjeVr9FFWg2UijLNvei7Bd0ul1zKVJkGKf8H10/edit?usp=sharing)
