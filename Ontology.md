@@ -10,6 +10,7 @@
 * Improved statistics (number of unsatisfiable classes, axioms)
   * OQuare stats coming [Jesualdo]
 * schema.org markup (classes, using https://schema.org/Class and ontologies using https://schema.org/Dataset); static pages for indexing
+* Links to Bio2RDF/OpenLifeData
 
 ### Ontologies with unsatisfiable classes in AberOWL
 
