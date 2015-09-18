@@ -81,6 +81,7 @@ Others (1552/1979 terms) = Manual mapping...
 
 ### BioHaikuthon
 
-`Nagasaki land
-Japan ethnic group Chinese
-people in Japan`
+* From DBPedia:
+`Nagasaki land`
+`Japan ethnic group Chinese`
+`people in Japan`
