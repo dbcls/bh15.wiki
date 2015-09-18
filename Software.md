@@ -27,6 +27,7 @@ Development of tools and applications for Linked Open Data
   * tool & workflow registries, workflow metadata ontologies (Dublin core, EDAM, DOAP)
   * visualisation
   * software discovery
+  * [RDF/SPARQL explorer and visualizer](https://github.com/domitry/spaviz) (Naoki)
 * SMART API - semantic annotation of web APIs  http://smartapi.info - (MichelD) [Nick interested]
   * develop documentation 
   * annotate biohack15 APIs 
