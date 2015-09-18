@@ -63,4 +63,8 @@ Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.
 ## Glycomics
 * https://docs.google.com/presentation/d/1GNCjlWXGvYpQrX-rbSHRseVQQkkJNiLMGNGJruoUq5w/edit#slide=id.p
 
-## Proteomics
+## Proteomics (Shin Kawano, Yu-ki Moriya, Shujiro Okuda, Satoshi Tabata, Akiyasu C. Yoshizawa, interested: Shuichi Kawashima)
+
+### Day 1
+* We discussed about metadata for submitting to jPOST. (SK, YM, SO, ST, ACY)
+  ** We made a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit?usp=sharing) of metadata candidates.
