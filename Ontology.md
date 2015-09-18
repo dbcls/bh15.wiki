@@ -49,3 +49,28 @@ Others (1552/1979 terms) = Manual mapping...
 # Day 3
 
 * [UniProtToOWL](UniProtToOWL)
+
+# Summary/Wrapup
+
+## AberOWL
+
+### Ontologies with unsatisfiable classes in AberOWL
+
+* PTS: 1350
+* IDODEN: 16
+* ONTOMA: 13
+* DIAGONT: 12
+* ONTODM-KDD: 10
+* SOPHARM: 9
+* NONRCTO: 5
+* MFOEM: 4
+* MF: 4
+* NBO: 3
+* SMASH: 2
+* ONTODM-CORE: 2
+* JLVO: 2
+* OGSF: 1
+* NEOMARK3: 1
+* ENM: 1
+* DINTO: 1
+* AURA: 1
