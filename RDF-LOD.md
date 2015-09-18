@@ -104,3 +104,28 @@ Progress:
 * Michel has combined all Bio2RDF data into a single endpoint.  To compensate for this, I need to revise all of the (32,000+) OpenLifeData SADI services.
   * I am re-querying the endpoints now - one of the consequences of having the data in the same endpoint is that it is easier to discover the precise-type-relations between one endpoint and another (they used to be e.g. 'uniprot:Resource' but now will be something more specific like 'uniprot:Gene')
   * work in-progress...
+
+
+## Making Connections between Ensembl and PubMedCentral
+
+* Jee-hyub Kim and Kieron Taylor developed queries of the form:
+
+PREFIX obo: <http://purl.obolibrary.org/obo/>
+...
+SELECT ?prefix ?exact ?postfix ?section ?source WHERE {
+  ?annotation oa:hasBody ?xref .
+  ?annotation oa:hasTarget ?target .
+  ?target oa:hasSource ?source .
+  ?target oa:hasSelector ?selector .
+  ?target dcterms:isPartOf ?section .
+  ?selector oa:prefix ?prefix .
+  ?selector oa:exact ?exact .
+  ?selector oa:postfix ?postfix .
+VALUES ?xref {<http://purl.uniprot.org/uniparc/UPI0000DA7DCA> ...}}
+
+Kieron wishes to establish the extent of crossover between the two resources.
+
+* Script running all Ensembl IDs against PubMed discovered 115 matches
+* Made a module to transform Ensembl "xrefs" into LOD URIs
+* Queries still running against PubMed, hopefully more hits to come.
+* Next step to try federated query with Ensembl RDF
