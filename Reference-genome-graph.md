@@ -23,6 +23,7 @@ jq  "  .path[] as \$p|\$p.mapping
 
 Then convert this to n-triples
 ```
+./vgtordf.sh x.json |
 riot --syntax="RDF/JSON" --output="N-Triples" > x.nt
 ```
 
@@ -50,7 +51,7 @@ sparql --data x.nt "SELECT (max(?len) as ?maxlen) WHERE  { ?x  <rdf:value> ?s . 
 * Instead of using multi pass sed/jq bash script actually writeout a RDF serialisation from the C++ code.
 
 
-##Draft stuff while working on the idea
+## Draft stuff while working on the idea
 In your git checkout of VG
 
 ```
@@ -60,7 +61,7 @@ In your git checkout of VG
 jq . ./test/x.json > ./test/nx.json 
 ```
 
-##Idea1: Use jq to format output as [RDF/JSON](http://jena.apache.org/documentation/io/rdf-json.html)
+### Idea1: Use jq to format output as [RDF/JSON](http://jena.apache.org/documentation/io/rdf-json.html)
 
 Convert the "Nodes" into simple triples where the nodid is related to the sequence
 ```
@@ -94,7 +95,7 @@ jq ".path[].mapping | keys[] as \$k | {\"<\(\$k | tostring)>\":{\":node\":{\"val
 ```
 
 
-# Reconstructing a "FASTA" from a PATH using SPARQL
+### Reconstructing a "FASTA" from a PATH using SPARQL
 
 Rough idea of what the query would look like.
 ```
@@ -109,7 +110,7 @@ ORDER BY ?stepOrder
 ```
 
 
-#Starting to put it together
+### Starting to put it together
 
 ```
 #!/bin/bash
