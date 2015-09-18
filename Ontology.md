@@ -39,6 +39,11 @@ MEO entities: 1352 terms (including synonyms = 2348 terms)
 Others (1552/1979 terms) = Manual mapping...
 
 
+MSV(msv:http://purl.jp/bio/11/msv/)	Matching(skos:http://www.w3.org/2004/02/skos/core#) MIxS(mixs:http://gensc.org/ns/mixs/)
+For example
+msv:expAdapterSequence	skos:broadMatch	mixs:adapters
+
+
 # AberOWL and stuff
   * generate static HTML snapshots [done], schema.org markup [done]
   * Test Konklude reasoner on AberOWL: requires update of OWLLink API to OWLAPI 4, so maybe tomorrow
