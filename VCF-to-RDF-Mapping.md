@@ -11,10 +11,10 @@ The team worked to produce an ontology mapping and supporting software to expose
   * Released on RubyGems, installable with `jruby -S gem install rdf-vcf`. _(Note: Requires JRuby 9.0+.)_
   * Includes a `vcf2rdf` program to transform VCF files into RDF as a batch job.
   * Implements an RDF.rb reader for VCF and BCF files, supporting also bgzipped and tabix-indexed files.
-* https://github.com/helios/bio-sparql-otf (OTF)
+* https://github.com/helios/bio-sparql-otf (OTF: On-the-Fly conversion)
   * Implements a proof-of-concept-quality SPARQL backend for VCF files, based on RDF.rb and RDF::VCF.
   * Continued from BioHackathon 2014 work: https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter
-* https://github.com/JervenBolleman/sparql-vcf (Java implementation with Sesame)
+* https://github.com/JervenBolleman/sparql-vcf (Java+Sesame)
   * Implements a proof-of-concept-quality SPARQL backend for VCF files, based on Sesame.
 
 Mapping
@@ -22,7 +22,7 @@ Mapping
 
 There are currently two distinct mappings:
 
-* Ensembl/FALDO
+* Ensembl/FALDO. This originates from [BioHackathon 2014 work](https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter) and is presently described in the [RDF::VCF source code](https://github.com/ruby-rdf/rdf-vcf/blob/master/lib/rdf/vcf/record.rb#L124).
 
 * GFVO (Genomic Feature and Variation Ontology)
 
