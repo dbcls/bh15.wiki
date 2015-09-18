@@ -20,7 +20,19 @@
 * GGGenome & CRISPRdirect update (Yuki Naito)
   * Results:
     * [GGGenome](http://GGGenome.dbcls.jp/) sequence searcher now supports 220+ genomes!
-      *
+      * Newly added:
+        * Xenopus laevis genome, XenBase/JGI 9.1
+        * Xenopus tropicalis genome, XenBase/JGI 9.0
+        * Ciona intestinalis genome, KH (Jul, 2008)
+        * S. purpuratus genome, Spur_v3.1 (Jun, 2011)
+        * Hydra genome, h7 (Aug, 2008)
+        * Hydra genome, Hydra_RP_1.0 (Oct, 2009)
+        * Brassica napus genome, Genoscope v4.1 (Aug, 2014)
+        * Lotus japonicus genome, build 3.0 (Aug, 2015)
+        * Nicotiana benthamiana genome, v1.0.1 (Jul, 2014)
+        * Vigna angularis genome, ver3 (Nov, 2011)
+        * Raphanus sativus genome, RSA_r1.0 (May, 2014)
+        * Populus trichocarpa genome, v3.0
 * Liftover Allele Frequencies of Japanese 1200 exome [HGVD](http://www.genome.med.kyoto-u.ac.jp/SnpDB/) from hg19 to hg38 [Hiro Mishima]
 
 # Day 1
