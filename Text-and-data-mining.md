@@ -81,6 +81,23 @@
        * Exact match with simple pre- and post-processing.
    * To-Do: separates genes, species as two individual categories from the general category.
    * Ex. http://textae.pubannotation.org/editor.html?mode=edit&target=http://pubannotation.org/projects/Test_MeSH/docs/sourcedb/PubMed/sourceid/9916105/annotations.json
-       
+
+# Final Wrap-up
+
+## Literature annotation interoperability
+
+### Data interoperability
+* Annotation data set deposited
+  * PubmedHPO
+  * DisGeNet
+* Large data set interchange API
+
+### API level interoperability
+* PubAnnotation API for annotation interoperability
+  * curl -d text="example text" URL_of_annotation_web_service
+  * curl -d sourcedb="PubMed" -d sourceid="123456" URL_of_annotation_web_service
+* PubTator: http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/PubAnnotationByPubTator.cgi
+* PhenoCR: http://phenocr.bio-lark.org:5555/pubannotation
+
 ## Textmining phenotypes
 * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
