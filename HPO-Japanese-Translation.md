@@ -114,6 +114,8 @@ https://github.com/yayamamo/BH15
 **Issues**
 * Some words match inappropriately such as matching of "or" to "オッズ比" ("Odds Ratio" in English).
 
+## Day 5
+
 ### Use of [The Japanese Association of Medical Sciences Medical Term Dictionary](http://jams.med.or.jp/dic/mdic.html) (Soichi) 
 The Japanese Association of Medical Sciences Medical Term Dictionary is an authorized medical terminology in Japanese. This dictionary and the [Elements of Morphology: Standard Terminology](http://plaza.umin.ac.jp/p-genet/atlas/) should be used for HPO-Japanese. 
 
@@ -122,4 +124,7 @@ The Japanese Association of Medical Sciences Medical Term Dictionary is an autho
 * [Elements of Morphology: Standard Terminology](http://plaza.umin.ac.jp/p-genet/atlas/) (Hiroyuki) source ed: http://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.v149a:1/issuetoc : ~400 terms (3.5%)
 * [Life Science Dictionary (LSD)](http://lsd.pharm.kyoto-u.ac.jp/ja/) (Yasunori) :
 
-The remaining words are planned to be curated by experts using social curation platform; e.g., phenodisquss software (will be developed until the end of this November by Orphanet).
+The remaining words are planned to be curated by experts using social curation platform; e.g., phenodisquss software (will be developed until the end of this November by Orphanet)(Tudor).
+
+### Applications using HPO
+* Patient Archive (Australia UDP)(Tudor)
