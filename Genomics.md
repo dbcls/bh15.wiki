@@ -73,7 +73,7 @@ http://www.researchgate.net/publication/262936829_A_geologic_timescale_ontology_
 
 ![figure](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxrYXdhc2hpbWEzOHxneDo2YzMwODY4YTU0YjVjMWE4)
 
-
+![](https://a2179e62-a-62cb3a1a-s-sites.googlegroups.com/site/kawashima38/home/writingtable/uni-leiwo-lini-yongita-xi-tong-guan-xi-jie-xishisutemuno-kai-fa/fossil_records.key.jpg?attachauth=ANoY7coGhx23W9W2MJf8B6sK7RwZgMHF7302TjT0MaCzoMFle0Dit-cG7OTtWa12nakY50y1xHO3RR3Nrd92RGzzbOM2l7znQwake6ZwbEfx7N00nl5eh5QcjVFhlIoXZvNr4u-IFlvQzzc6-x-PDHSDRVFGcJxGDpM88Nvb7kIHtbATrz_YaFoTqF88m1au7PZtXb9Er4z3aKvY5vpETuqFkrLZ5sHfYllnf9KWd71dAFvFym_bczz50Fb18b6TPWVwzW8OEy-xsjS-j8pBIAz4VLcacxShAybh_KqzB28QMuu9K90GkYY8qmZBRNTQKpryaHV-u_N8K6MK-mhS1XARpflgIJCSxA%3D%3D&attredirects=0)
 
 ###Liftover HGVD
 * see [[HGVDinHg38]]
