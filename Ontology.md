@@ -36,7 +36,6 @@
 ![](http://leechuck.de/aberowl-stats.png)
 
 ## Uniprot to OWL
-https://schema.org/Class
 * [UniProtToOWL](UniProtToOWL) is still converting (not enough memory)
 
 ## Semantic Haikuthon
