@@ -33,7 +33,6 @@ Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.
 
  Definition page for predicates
 
-* R package distribution (for the benefit to the potential users)
 
 ## Glycomics
 * https://docs.google.com/presentation/d/1GNCjlWXGvYpQrX-rbSHRseVQQkkJNiLMGNGJruoUq5w/edit#slide=id.p
