@@ -118,7 +118,8 @@ https://github.com/yayamamo/BH15
 
 ### Summary
 **Progress of development of HPO-Japanese**
-11425 terms
+
+(11425 terms in total)
 *  [The Japanese Association of Medical Sciences Medical Term Dictionary](http://jams.med.or.jp/dic/mdic.html) (Soichi) : 1807 terms (15.8%)
 
 The Japanese Association of Medical Sciences Medical Term Dictionary is an authorized medical terminology in Japanese. This dictionary and the Elements of Morphology: Standard Terminology should be used for HPO-Japanese.
@@ -126,9 +127,11 @@ The Japanese Association of Medical Sciences Medical Term Dictionary is an autho
 * [Life Science Dictionary (LSD)](http://lsd.pharm.kyoto-u.ac.jp/ja/) (Yasunori) : 
 
 **Evidence codes**
+
 Evidence of translation will be distinguished by evidence codes: medical-society approved dictionary, expert curated, general dictionary, no corresponding concept (really exist?), and so on.
 
 **Plan to release HPO-Japanese 1**
+
 The remaining terms are planned to be curated by experts using social curation platform; e.g., phenodisquss software (will be developed until the end of this November by Orphanet)(Tudor). We will plan to hold a small-scale development jamboree for HPO-Japanese focusing on the terms in the targeted field by Japan IRUD project.
 
 HPO-Japanese will be linked to Mammalian Phenotype (MP). Link to MP will contribute to design of experiment using experimental animals. MP will also contribute to translation of the remaining terms.
