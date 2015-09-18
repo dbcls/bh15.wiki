@@ -70,12 +70,12 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 ## Proteomics (Shin Kawano, Yu-ki Moriya, Shujiro Okuda, Tsuyoshi Tabata, Akiyasu C. Yoshizawa, interested: Shuichi Kawashima)
 
 ### Day 1
-* We discussed about metadata for submitting to jPOST. (SK, YM, SO, ST, ACY)
+* We discussed about metadata for submitting to jPOST. (SK, YM, SO, TT, ACY)
  * We made a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780) of metadata candidates.
 
 ### Day 2
 * ACY and TT visited Kyushu University to discuss about it with our wet collaborator.
- * We updated a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=1530460384) of metadata candidates.
+ * We updated the [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=1530460384) of metadata candidates.
 
 ### Day 3,4
 * Based on the discussion on Day2, we (mainly SK) began to build an ontology for the metadata. (continued)
