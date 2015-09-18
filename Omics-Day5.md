@@ -71,4 +71,4 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 
 ### Day 1
 * We discussed about metadata for submitting to jPOST. (SK, YM, SO, ST, ACY)
-  ** We made a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit?usp=sharing) of metadata candidates.
+  ** We made a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=1530460384) of metadata candidates.
