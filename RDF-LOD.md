@@ -3,7 +3,7 @@ Standardization of RDF data, metadata, ontologies and provenance
 
 * Provenance vocabularies (Arto Bendiken, S Kawashima, T Katayama)
 * [Making existing data available from SPARQL](https://github.com/dbcls/bh15/wiki/Making-existing-data-available-from-SPARQL) (Jerven Bolleman, Arto Bendiken, Shin Kawano, Kieron Taylor, Joe Miyamoto, Raoul)
-  * VCF file as SPARQL database
+  * VCF file as SPARQL database ([[VCF to RDF Mapping]])
     * [sample vcf file](http://data.dbcls.jp/~kawano/BH15/vcf/)
   * On the demand/fly conversion into triples - without conversion (look at bgzf & tabix for indexed access to vcf)
   * Gene Expression Analyses/generic datasets
