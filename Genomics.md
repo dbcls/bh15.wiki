@@ -13,7 +13,7 @@
   * [Tests multiple datasets] (https://github.com/dbcls/bh15/wiki/Test-Orthology-Datasets)
   * Evaluation of performance: single repository vs multiple repositories, datasets
   * Orthology and Uniprot
-  * [KEGG OC RDF application]
+  * [KEGG OC RDF application] (https://github.com/dbcls/bh15/wiki/KEGG-OC-RDF-Application)
 * Public NGS data
   * DBCLS SRA update (Takeru Nakazato, Oishi)
   * AOE update: Inclusion of RNA-seq data in SRA (Bono, Nakazato, Oishi)
