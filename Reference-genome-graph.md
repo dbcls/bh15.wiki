@@ -42,7 +42,9 @@ sparql --data x.nt
 
 Longest sequence fragment 
 ```
-sparql --data x.nt "SELECT (max(?len) as ?maxlen) WHERE  { ?x  <rdf:value> ?s . BIND (strlen(?s) as ?len)}"
+sparql --data x.nt "SELECT (max(?len) as ?maxlen) 
+                    WHERE  { ?x  <rdf:value> ?s . 
+                             BIND (strlen(?s) as ?len)}"
 ```
 
 ## Work still to be done
