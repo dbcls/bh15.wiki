@@ -97,4 +97,4 @@ Others (1552/1979 terms) = Manual mapping...
 * A non-semantic Haiku:
   * Biohackathon
   * Hackers in Japan
-  * Coding in the sun
+  * Coding in the rain
