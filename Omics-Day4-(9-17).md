@@ -26,7 +26,8 @@
 ## Glycomics
 * Perl parser made to convert monosaccharideDB XML into SMILES (Bolton)
 * Discussions with GlyTouCan and MonosaccharideDB on what is a glycan
-* Carbohydrates defined by ChEBI and all of ChEBI downloaded from PubChem for purposes to validate glycan detection algorithms 
+* Carbohydrates defined by ChEBI and all of ChEBI downloaded from PubChem for purposes to validate glycan detection algorithms
+* Bugfixes in MonosaccharideDB WURCS parser - the 100 most frequent monosaccharides in GlyTouCan can be parsed now, further residues to be tested
 
 * https://docs.google.com/document/d/1sj8tFa-lRCsxGaQ6r2InQ31IQVUkErWOp1EII7WDazo/edit#heading=h.em4vdc4piwyr
 
