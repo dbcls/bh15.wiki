@@ -35,6 +35,10 @@ Crick-chan mimics the architecture, and works as follows:
 Crick-chan is accessible at: 
 http://link.g-language.org/crick-chan/
 
+Source code for Crick-chan core API is here:
+https://github.com/gaou/crick-chan
+requires G-language Genome Analysis Environment.
+
 ### Examples
 1. What genes are associated with Alzheimer disease?
 2. What is G-language Genome Analysis Environment?
