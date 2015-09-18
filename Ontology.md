@@ -45,9 +45,11 @@ Others (1552/1979 terms) = Manual mapping...
 
 msv:expAdapterSequence	skos:broadMatch	mixs:adapters
 
- * MEO (meo:http://purl.jp/bio/11/meo/)	Property (skos:http://www.w3.org/2004/02/skos/core#)	EnvO (http://purl.obolibrary.org/obo/ENVO)	EnvO-label
+ * MEO (meo:http://purl.jp/bio/11/meo/)	Property (skos:http://www.w3.org/2004/02/skos/core#)	EnvO (envo:http://purl.obolibrary.org/obo/ENVO)	EnvO-label
 
-<http://purl.jp/bio/11/meo/MEO_0000406>	<http://www.w3.org/2004/02/skos/core#exactMatch>	<http://purl.obolibrary.org/obo/ENVO_00000000>	geographic feature@en
+meo:MEO_0000406	skos:exactMatch	envo:ENVO_00000000	
+
+envo:ENVO_00000000 rdfs:label "geographic feature"@en
 
 
 # AberOWL and stuff
