@@ -73,6 +73,8 @@ envo:ENVO_00000000 rdfs:label "geographic feature"@en
 * Lots of new issues
 * Improved statistics (number of unsatisfiable classes, axioms)
   * OQuare stats coming [Jesualdo]
+* Static pages for indexing
+* schema.org markup (classes, using https://schema.org/Class and ontologies using https://schema.org/Dataset)
 
 ### Ontologies with unsatisfiable classes in AberOWL
 
