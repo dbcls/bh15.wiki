@@ -8,5 +8,7 @@ The team worked to produce an ontology mapping from Variant Call Format (VCF) fi
 
 ## Software Produced
 * https://github.com/ruby-rdf/rdf-vcf
-  * 
+  * Installable with `jruby -S gem install rdf-vcf`. (Requires JRuby.)
+  * Includes a CLI tool called `vcf2rdf` to transform VCF files into RDF in batch processes.
+  * Implements an RDF.rb reader for VCF and BCF files, supporting also bgzipped files.
 * https://github.com/helios/bio-sparql-otf
