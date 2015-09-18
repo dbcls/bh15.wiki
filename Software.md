@@ -141,3 +141,5 @@ Experiment setup:
 2) search phrase: "drug treat disease" returned 415 230 records;  "gene mutation cause disease" returned 598 057 records.
 
 3) embed the results into sparql query using 'values' keyword: challenges cannot allow too many records.
+
+## [[VCF to RDF Mapping]]
