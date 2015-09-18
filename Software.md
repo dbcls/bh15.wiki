@@ -124,6 +124,7 @@ Participants: Atsuko, Kouji, Yasunori ...
 
 # Day 6 
 ## Embedding Elasticsearch into SPARQL and Cypher
+Participants: Fu Gang, Jeremy
 Inspired by Aber-owl: embedded DL query into SPARQL (http://aber-owl.net/aber-owl/sparql/)
 Elasticsearch allows synonym search (doc: https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html), spell correction (doc: https://www.elastic.co/guide/en/elasticsearch/reference/current/search-suggesters-term.html), and phrase match (doc: https://www.elastic.co/guide/en/elasticsearch/guide/current/phrase-matching.html).
 
