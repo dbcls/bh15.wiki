@@ -1,6 +1,6 @@
 # VCF to RDF Mapping
 
-The team worked to produce an ontology mapping and supporting software to expose Variant Call Format (VCF) files as linked data, to facilitate offline batch conversion of VCF to various RDF formats as well as to enable online SPARQL querying of VCF files directly.
+The team worked to produce an ontology mapping and supporting software to expose Variant Call Format (VCF) files as linked data, in order to facilitate offline batch conversion of VCF to various RDF formats as well as to enable online SPARQL query access to compressed VCF files directly.
 
 ## BioHackathon 2015 Team
 * Worked on by [Raoul](https://github.com/helios), [Arto](https://github.com/bendiken), and [Kieron](https://www.ebi.ac.uk/about/people/kieron-taylor), with some support from [Pjotr](github.com/pjotrp) and [Jerven](https://github.com/JervenBolleman).
@@ -15,7 +15,16 @@ The team worked to produce an ontology mapping and supporting software to expose
   * Implements a proof-of-concept-quality SPARQL backend for VCF files, based on RDF.rb and RDF::VCF.
   * Continued from BioHackathon 2014 work: https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter
 * https://github.com/JervenBolleman/sparql-vcf (Java implementation with Sesame)
-  * Implements a proof-of-concept-quality SPARQL backend for VCF files, based on Sesame
+  * Implements a proof-of-concept-quality SPARQL backend for VCF files, based on Sesame.
+
+Mapping
+=======
+
+There are currently two distinct mappings:
+
+* Ensembl/FALDO
+
+* GFVO (Genomic Feature and Variation Ontology)
 
 Examples
 ========
