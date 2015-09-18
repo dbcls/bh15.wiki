@@ -94,3 +94,7 @@ Others (1552/1979 terms) = Manual mapping...
   * [Amyloid beta](http://www.uniprot.org/uniprot/P05067)
   * [protein](http://www.uniprot.org/uniprot/P05067) [classified with](http://purl.uniprot.org/core/classifiedWith) [blood](http://purl.obolibrary.org/obo/GO_0007596)
   * [coagulation](http://purl.obolibrary.org/obo/GO_0007596)
+* A non-semantic Haiku (manual):
+  * Biohackathon
+  * Hackers in Japan
+  * Coding in the rain
