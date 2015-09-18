@@ -8,8 +8,7 @@
 * Lots of bugfixes (Lots of new issues, too)
 * Improved statistics (number of unsatisfiable classes, axioms)
   * OQuare stats coming [Jesualdo]
-* Static pages for indexing
-* schema.org markup (classes, using https://schema.org/Class and ontologies using https://schema.org/Dataset)
+* schema.org markup (classes, using https://schema.org/Class and ontologies using https://schema.org/Dataset); static pages for indexing
 
 ### Ontologies with unsatisfiable classes in AberOWL
 
