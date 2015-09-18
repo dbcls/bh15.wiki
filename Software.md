@@ -12,6 +12,7 @@ Development of tools and applications for Linked Open Data
     - [ ] http://identifiers.org/services/sparql
     - [ ] https://www.ebi.ac.uk/rdf/services/biomodels/sparql
     - [ ] http://www.genome.jp/sparql/reactionontology/
+  * For wrap up: https://github.com/dbcls/bh15/wiki/SPARQLBuilder
 * [Schema Salad](https://github.com/common-workflow-language/schema_salad) (Peter)
 * Federated query via SPARQL endpoints(Hongyan, Atsuko, Jin-Dong, Kouji) (Kieron for Ensembl + PubMed)
 * Text search with triple store
