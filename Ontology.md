@@ -41,11 +41,11 @@ Others (1552/1979 terms) = Manual mapping...
 
 ### Between ontology mapping (annotation?) example
 
- * MSV (msv:http://purl.jp/bio/11/msv/)	Matching (skos:http://www.w3.org/2004/02/skos/core#) MIxS (mixs:http://gensc.org/ns/mixs/)
+ * MSV (msv:http://purl.jp/bio/11/msv/)	Property (skos:http://www.w3.org/2004/02/skos/core#) MIxS (mixs:http://gensc.org/ns/mixs/)
 
 msv:expAdapterSequence	skos:broadMatch	mixs:adapters
 
- * MEO (meo:http://purl.jp/bio/11/meo/)	Property	EnvO (http://purl.obolibrary.org/obo/ENVO)	EnvO-label
+ * MEO (meo:http://purl.jp/bio/11/meo/)	Property (skos:http://www.w3.org/2004/02/skos/core#)	EnvO (http://purl.obolibrary.org/obo/ENVO)	EnvO-label
 
 <http://purl.jp/bio/11/meo/MEO_0000406>	<http://www.w3.org/2004/02/skos/core#exactMatch>	<http://purl.obolibrary.org/obo/ENVO_00000000>	geographic feature@en
 
