@@ -69,6 +69,7 @@ Development of tools and applications for Linked Open Data
 # Day 1
 ## Bio-virtuoso
 Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
+
 See [[BioVirtuoso]]
 
 # Day 2
