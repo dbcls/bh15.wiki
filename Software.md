@@ -116,7 +116,7 @@ Participants: Atsuko, Kouji, Yasunori ...
   * http://www.sparqlbuilder.org/dba/
 
 # Day 5
-
+Participants: Naohisa, ...
 ## BioRuby
 * Bio::PhyloXML is moved to https://github.com/bioruby/bioruby-phyloxml (Naohisa)
   * Bio::PhyloXML is now removed from BioRuby core (https://github.com/bioruby/bioruby)
