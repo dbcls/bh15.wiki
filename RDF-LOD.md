@@ -110,18 +110,18 @@ Progress:
 
 * Jee-hyub Kim and Kieron Taylor developed queries of the form:
 
-PREFIX obo: <http://purl.obolibrary.org/obo/>
-...
-SELECT ?prefix ?exact ?postfix ?section ?source WHERE {
-  ?annotation oa:hasBody ?xref .
-  ?annotation oa:hasTarget ?target .
-  ?target oa:hasSource ?source .
-  ?target oa:hasSelector ?selector .
-  ?target dcterms:isPartOf ?section .
-  ?selector oa:prefix ?prefix .
-  ?selector oa:exact ?exact .
-  ?selector oa:postfix ?postfix .
-VALUES ?xref {<http://purl.uniprot.org/uniparc/UPI0000DA7DCA> ...}}
+    PREFIX obo: <http://purl.obolibrary.org/obo/>
+    ...
+    SELECT ?prefix ?exact ?postfix ?section ?source WHERE {
+      ?annotation oa:hasBody ?xref .
+      ?annotation oa:hasTarget ?target .
+      ?target oa:hasSource ?source .
+      ?target oa:hasSelector ?selector .
+      ?target dcterms:isPartOf ?section .
+      ?selector oa:prefix ?prefix .
+      ?selector oa:exact ?exact .
+      ?selector oa:postfix ?postfix .
+    VALUES ?xref {<http://purl.uniprot.org/uniparc/UPI0000DA7DCA> ...}}
 
 Kieron wishes to establish the extent of crossover between the two resources.
 
