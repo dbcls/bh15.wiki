@@ -69,6 +69,10 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 
 ## Proteomics (Shin Kawano, Yuki Moriya, Shujiro Okuda, Tsuyoshi Tabata, Akiyasu C. Yoshizawa, interested: Shuichi Kawashima)
 
+* [jPOST structure](http://data.dbcls.jp/~kawano/BH15/proteome/jpost.png)
+* [TODO map](http://data.dbcls.jp/~kawano/BH15/proteome/map.pdf)
+* [jPOST repository](http://jpost.org/repository/)
+
 ### Day 1
 * We discussed about metadata for submitting to jPOST. (SK, YM, SO, TT, ACY)
  * We made a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780) of metadata candidates.
