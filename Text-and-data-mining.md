@@ -102,7 +102,7 @@
 * Demo: http://pubannotation.org/projects/system-maintenance/docs/sourcedb/PubMed/sourceid/1394444
 
 ### PubDictionaries - PubAnnotation application
-* BioPortal dictionary is generated from BioPortal endpoint.
+* BioPortal dictionary is generated from BioPortal endpoint. ([[labing_properties_in_bioportal]])
   * Dictionary URL: http://pubdictionaries.org/dictionaries/BioPortal
   * Lookup API: http://pubdictionaries.org/mapping/term_to_id?dictionaries=BioPortal&output_format=simple&threshold=0.6&top_n=0
   * Text annotation API: http://pubdictionaries.org/mapping/text_annotation?dictionaries=BioPortal&matching_method=approximate&max_tokens=6&min_tokens=1&threshold=0.6&top_n=0
