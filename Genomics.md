@@ -11,7 +11,7 @@
   * [Ontology documents and issues](https://github.com/dbcls/bh15/wiki/OrthologyOntology) [OWLDOC](http://mbgd.genome.ad.jp/ontology/OWLDOC/)
   * [Policy for identifiers](https://docs.google.com/document/d/1adyaUfjeVr9FFWg2UijLNvei7Bd0ul1zKVJkGKf8H10/edit?usp=sharing)
   * [Tests multiple datasets] (https://github.com/dbcls/bh15/wiki/Test-Orthology-Datasets)
-  * http://mbgd.genome.ad.jp/sparql/docs/incl_taxon.png.
+  * [Application](http://mbgd.genome.ad.jp/sparql/docs/incl_taxon.png).
   * Evaluation of performance: single repository vs multiple repositories, datasets (not addressed)
   * Orthology and Uniprot (not addressed)
   * [KEGG OC RDF application] (https://github.com/dbcls/bh15/wiki/KEGG-OC-RDF-Application)
