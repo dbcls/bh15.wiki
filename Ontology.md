@@ -8,7 +8,7 @@
 
 * Lots of bugfixes (Lots of new issues, too)
 * Improved statistics (number of unsatisfiable classes, axioms)
-  * OQuare stats coming [Jesualdo]
+  * OQuare stats coming [Some sample statistics](http://miuras.inf.um.es/ontologies/oquare-aberowl.zip)
 * schema.org markup (classes, using https://schema.org/Class and ontologies using https://schema.org/Dataset); static pages for indexing
 * Links to Bio2RDF/OpenLifeData
 
@@ -38,7 +38,7 @@
 ![](http://leechuck.de/aberowl-stats.png)
 
 ## Uniprot to OWL
-* [UniProtToOWL](UniProtToOWL) is still converting (not enough memory)
+* [UniProtToOWL](UniProtToOWL) is still converting (not enough memory). Joint work with the orthology group will permit to link the orthology related content.
 
 ## Semantic Haikuthon
 
