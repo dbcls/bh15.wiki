@@ -1,4 +1,4 @@
-Participants: Hiroyuki Mishima, Terue Takatsuki, Yasunori Yamamoto, Soichi Ogishima
+Participants: Hiroyuki Mishima, Terue Takatsuki, Yasunori Yamamoto, Soichi Ogishima, Toshiaki Katayama
 
 ## Day 1
 
