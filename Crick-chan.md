@@ -32,7 +32,8 @@ Crick-chan mimics the architecture, and works as follows:
 
 ### Crick-chan software
 
-THE URL IS DISCLOSED ON THE LAST DAY OF THE HACKATHON. PLEASE BE PATIENT!
+Crick-chan is accessible at: 
+http://link.g-language.org/crick-chan/
 
 ### Examples
 1. What genes are associated with Alzheimer disease?
@@ -42,6 +43,7 @@ THE URL IS DISCLOSED ON THE LAST DAY OF THE HACKATHON. PLEASE BE PATIENT!
 
 ### Presentation
 https://www.dropbox.com/s/152blkr7yhwythl/biohackathon2015.pdf?dl=0
+
 
 ### Acknowledgements
 
