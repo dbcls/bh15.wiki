@@ -19,7 +19,7 @@
   * AOE update: Inclusion of RNA-seq data in SRA (Bono, Nakazato, Oishi)
 * GGGenome & CRISPRdirect update (Yuki Naito)
   * Results:
-    * (GGGenome)[http://GGGenome.dbcls.jp/] sequence searcher now supports 220+ genomes!
+    * [GGGenome](http://GGGenome.dbcls.jp/) sequence searcher now supports 220+ genomes!
       *
 * Liftover Allele Frequencies of Japanese 1200 exome [HGVD](http://www.genome.med.kyoto-u.ac.jp/SnpDB/) from hg19 to hg38 [Hiro Mishima]
 
