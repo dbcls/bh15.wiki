@@ -13,3 +13,28 @@ The team worked to produce an ontology mapping from Variant Call Format (VCF) fi
   * Implements an RDF.rb reader for VCF and BCF files, supporting also bgzipped and indexed files.
 * https://github.com/helios/bio-sparql-otf
   * Implements 
+
+Examples
+========
+
+Command-Line Interface (CLI)
+----------------------------
+
+The CLI utility called `vcf2rdf` transforms VCF files into RDF (currently outputting N-Triples):
+
+    vcf2rdf Homo_sapiens.1.vcf.gz Homo_sapiens.2.vcf.gz ...
+
+The input files can be either plain text VCF or compressed by `bgzip` (as in the above example).
+
+Application Programming Interface (API)
+---------------------------------------
+
+The `RDF::VCF` gem can be used like any other [RDF.rb](https://github.com/ruby-rdf/rdf) reader plugin:
+
+    require 'rdf/vcf'
+
+    RDF::VCF::Reader.open('Homo_sapiens.vcf.gz') do |reader|
+      reader.each_statement do |statement|
+        p statement
+      end
+    end
