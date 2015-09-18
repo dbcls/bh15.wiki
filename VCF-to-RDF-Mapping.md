@@ -14,6 +14,8 @@ The team worked to produce an ontology mapping and supporting software to expose
 * https://github.com/helios/bio-sparql-otf (OTF)
   * Implements a proof-of-concept-quality SPARQL backend for VCF files, based on RDF.rb and RDF::VCF.
   * Continued from BioHackathon 2014 work: https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter
+* https://github.com/JervenBolleman/sparql-vcf (Java implementation with Sesame)
+  * Implements a proof-of-concept-quality SPARQL backend for VCF files, based on Sesame
 
 Examples
 ========
