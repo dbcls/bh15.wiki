@@ -13,6 +13,8 @@ meo:MEO_0000406	skos:exactMatch	envo:ENVO_00000000
 
 envo:ENVO_00000000 rdfs:label "geographic feature"@en
 
+still continuing between Ontology–mapping manually...
+
 
 ## AberOWL
 
