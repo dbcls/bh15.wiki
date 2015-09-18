@@ -21,7 +21,7 @@
 * GGGenome & CRISPRdirect update (Yuki Naito)
   * Results:
     * [GGGenome](http://GGGenome.dbcls.jp/) sequence searcher now supports [220+ genomes](http://GGGenome.dbcls.jp/en/help.html#genomelist)!
-      * Newly added: Xenopus laevis genome XenBase/JGI 9.1, Xenopus tropicalis genome XenBase/JGI 9.0, Ciona intestinalis genome KH (Jul, 2008), S. purpuratus genome Spur_v3.1 (Jun, 2011), Hydra genome h7 (Aug, 2008), Hydra genome Hydra_RP_1.0 (Oct, 2009), Brassica napus genome Genoscope v4.1 (Aug, 2014), Lotus japonicus genome build 3.0 (Aug, 2015), Nicotiana benthamiana genome v1.0.1 (Jul, 2014), Vigna angularis genome ver3 (Nov, 2011), Raphanus sativus genome RSA_r1.0 (May, 2014), Populus trichocarpa genome v3.0
+      * Newly added: Xenopus laevis XenBase/JGI 9.1, Xenopus tropicalis XenBase/JGI 9.0, Ciona intestinalis KH (Jul, 2008), S. purpuratus Spur_v3.1 (Jun, 2011), Hydra h7 (Aug, 2008), Hydra Hydra_RP_1.0 (Oct, 2009), Brassica napus Genoscope v4.1 (Aug, 2014), Lotus japonicus build 3.0 (Aug, 2015), Nicotiana benthamiana v1.0.1 (Jul, 2014), Vigna angularis ver3 (Nov, 2011), Raphanus sativus RSA_r1.0 (May, 2014), Populus trichocarpa v3.0
     * [CRSIRPdirect](http://crispr.dbcls.jp/), target-specific guide RNA design for CRISPR
       * Incorporating 220+ genomes (CRISPRdirect uses GGGenome API & Jellyfish k-mer counter)
         * GGGenome API (done)
