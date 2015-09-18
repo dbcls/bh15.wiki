@@ -144,4 +144,4 @@ Raoul, Jerven, Arto, Kieron, others
 Conclusion? Not sure. Demand high, difficulty also high.
 
 ## wwPDB/RDF SPARQL examples (AR Kinjo)
-Making example queries for the NBDC endpoint.
+Making [example queries](https://drive.google.com/file/d/0B0qMbPTiD-w2YkdzSEcwR0JuQ3c/view?usp=sharing) for the NBDC endpoint.
