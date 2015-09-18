@@ -99,7 +99,7 @@
 * PubTator: http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/PubAnnotationByPubTator.cgi
 * MESH: http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/PubAnnotationByMeSH.cgi
 * PhenoCR: http://phenocr.bio-lark.org:5555/pubannotation
-* Demo: http://pubannotation.org/projects/system-maintenance/docs/sourcedb/PubMed/sourceid/1394444
+* Demo: http://pubannotation.org/projects/Test_MeSH/docs/sourcedb/PubMed/sourceid/17175308
 * Others
   * Enju dependency parser
   * Sentence segmentator
