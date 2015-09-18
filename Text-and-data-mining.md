@@ -139,10 +139,9 @@
       * machine readable annotations
     * new name! Open Reusable Knowledge graph Annotator: “**ORKA**”
     * result 1: UI integration: partial implementation of Bookmarklet
-      * parse page for triple statements
-      * display on selection page
-      * need better human readable labels
-      * todo: connect to ORKA API
+      * extract RDFa triple statements (e.g. Virtuoso Facet Viewer)
+      * display for user selection -> send to ORKA API
+      * todo: better human readable labels
       * todo: look at alternative content representation
     * result 2: better back-end accessibility: [nanopub store interface](http://semlab1.liacs.nl:8081/nanopub-store-api/#!/nanopubs)
     * result 3: bug fixes, but..
