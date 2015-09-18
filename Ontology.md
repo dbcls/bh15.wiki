@@ -8,7 +8,7 @@
 
 * Lots of bugfixes (Lots of new issues, too)
 * Improved statistics (number of unsatisfiable classes, axioms)
-  * OQuare stats coming [Some sample statistics](http://miuras.inf.um.es/ontologies/oquare-aberowl.zip)
+  * [OQuaRE](http://miuras.inf.um.es/oquarewiki) stats coming [Some sample statistics](http://miuras.inf.um.es/ontologies/oquare-aberowl.zip)
 * schema.org markup (classes, using https://schema.org/Class and ontologies using https://schema.org/Dataset); static pages for indexing
 * Links to Bio2RDF/OpenLifeData
 
