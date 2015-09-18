@@ -81,6 +81,7 @@ Others (1552/1979 terms) = Manual mapping...
 
 ### BioHaikuthon
 
+* Code: [https://github.com/leechuck/semantichaiku](https://github.com/leechuck/semantichaiku)
 * From DBPedia:
   * [Nagasaki](http://live.dbpedia.org/page/Nagasaki) [land](http://dbpedia.org/resource/land)
   * [Japan](http://live.dbpedia.org/page/Japan) [ethnic group](http://live.dbpedia.org/ontology/ethnicGroup) [Chinese](http://live.dbpedia.org/page/Chinese_people_in_Japan)
