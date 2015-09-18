@@ -3,6 +3,9 @@
 ## Group name
 
 ## AtMet metabolomics
+### The goal
+Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.riken.jp/).
+
 
 ## PIERO Reaction Ontology
 
