@@ -45,7 +45,7 @@ https://www.dropbox.com/s/152blkr7yhwythl/biohackathon2015.pdf?dl=0
 
 ### Acknowledgements
 
-This software uses or is derived from Enju 2.4.2 for CentOS 5.5 for x86_64 software, Enju 2.4.2 for CentOS 5.5 for x86_64 modules, and/or Enju 2.4.2 for CentOS 5.5 for x86_64 itineraries, developed at the Tsujii Laboratory, the University of Tokyo. (c) Copyright 2011 the University of Tokyo \\
-The character "Crick-chan" is created and owned by artist [Paperu (ぱぺる)](http://www.pixiv.net/member.php?id=2432677). \\
-Image courtesy to: [freepictureweb](http://www.freepicturesweb.com/pictures/2010-05/3537.html) (server room image) and [Gfycat](http://gfycat.com/EquatorialEmbellishedIrishwaterspaniel) (background animation). \\
+This software uses or is derived from Enju 2.4.2 for CentOS 5.5 for x86_64 software, Enju 2.4.2 for CentOS 5.5 for x86_64 modules, and/or Enju 2.4.2 for CentOS 5.5 for x86_64 itineraries, developed at the Tsujii Laboratory, the University of Tokyo. (c) Copyright 2011 the University of Tokyo \\ 
+The character "Crick-chan" is created and owned by artist [Paperu (ぱぺる)](http://www.pixiv.net/member.php?id=2432677). \\ 
+Image courtesy to: [freepictureweb](http://www.freepicturesweb.com/pictures/2010-05/3537.html) (server room image) and [Gfycat](http://gfycat.com/EquatorialEmbellishedIrishwaterspaniel) (background animation). \\ 
 Music used in background is "Poppin' Shower" by [P*Light](http://http://pichnopop.net/).
