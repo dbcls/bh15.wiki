@@ -8,35 +8,9 @@ Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.
 
 ### Metabolite curation in AtMet metabolome data set and reconstruct pathway from the metabolite (Toshiaki Tokimatsu, Kozo Nishida)
 
-#### Curation of Metabolite name in metabolome data
-##### Dataset (ca. 3,300 entry (redundant))
-* AtMetExpress development
-* Other metabolome data in RIKEN CSRS
-* Arabidopsis thaliana metabolite in KNApSAcK
-* Arabidopsis metabolome data in PlantMetabolomics.org (Annotation is relatively unreliable)
+1.          We have a plan to publish our inhouse plant secondary pathway maps to wikipathways. We needed pathway information about flavonoid modifications in Arabidopsis, because existing pathway databases like KEGG and PlantCyc contained information on general flavonoid pathways. Here, we partially achieved the curation of flavonoid biosynthesis pathway in Arabidopsis. The curated flavonoids include ~100 different compounds from AtMetExpress, KNApSAcK (http://kanaya.naist.jp/KNApSAcK/), and PlantMetabolomics.org (http://plantmetabolomics.vrac.iastate.edu/ver2/). See http://www.wikipathways.com/index.php/Pathway:WP3411. We will continue to expand this pathway, especially flavonoid modification steps. THen our pathway information will be reviewd by curator in Wikipathways. We hope that Wikipathways will convert them into RDF format (http://rdf.wikipathways.org/).
 
-##### Problem
-* Annotation (name) of metabolites are so valid and include mistakes.
-* Include many undefined compounds.
-
-##### Foucused to two metabolite groups
-* Flavonoids (pigment, genral in plants)
-* Glucosinolate (Brassica specific)
-
-##### Curation prosess
-1. Manual curation
-2. Take non-redundant metabolite set
-3. Classify metabolite by data-source
-
-* Lv.1 Metabolite detected by RIKEN CSRS
-* Lv.2 Metabolite from KNApSAcK (Not in Lv.1)
-* Lv.3 Metabolite from PlantMetaolomics.org (Not in Lv.1,2)
-* (All Glucosinolate from litarature)
-
-##### Result and future work
-- Finsish manual curation of 108 flavonoids and 38 glucosinolates
-- Link the metabolite list to the public databases (KNApSAcK, KEGG, Nikkaji, PubChem, ChEBI, ChEMBL etc.)
-- Reconstructing pathway from the metabolite
+2.          We had tried to create cross reference table for the compounds in these maps using linkdbRDF package created by Nishida-san. Finally we got PubChem, Nikkaji, ChEBI, ChEMBL, and KNApSAcK IDs from KEGG IDs with linkdbRDF. This helped pathway curation of glucosinolates in Arabidopsis. Tokimatsu san classified this compound class using multiple metabolome datasets from different research groups as well as compound databases.
 
 ### Developing a webapp with R/shiny (Atushi Fukushima & Kozo Nishida)
 - developed a webapp called PVT (Prime Visualization Tool) with shiny framework and have fixed some bugs. As an example, we constructed a toy app for correlation network based on d3Network. You will be able to check https://github.com/afukushima/PVT.
