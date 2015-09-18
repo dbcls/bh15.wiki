@@ -1,7 +1,7 @@
 # SPARQLBuilder
 ## Members
 * Atsuko Yamaguchi
-* Kouji Kazaki
+* Kouji Kozaki
 
 ## Projects
 * New version of SPARQL Builder metadata
