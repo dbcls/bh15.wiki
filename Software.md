@@ -133,4 +133,9 @@ Participants: Atsuko, Kouji, Yasunori ...
 # Day 6 
 ## Embedding Elasticsearch into SPARQL and Cypher
 Inspired by Aber-owl: embedded DL query into SPARQL (http://aber-owl.net/aber-owl/sparql/)
-Elasticsearch allows [synonym search]
+Elasticsearch allows synonym search (doc: https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html), spell correction (doc: https://www.elastic.co/guide/en/elasticsearch/reference/current/search-suggesters-term.html), and phrase match (doc: https://www.elastic.co/guide/en/elasticsearch/guide/current/phrase-matching.html).
+
+Experiment setup: 
+1) Elasticsearch index of PubMed title (data file 2.4G, index file 1.7G)
+2) search phrase: "drug treat disease" returned 415 230 records;  "gene mutation cause disease" returned 598 057 records.
+3) embed the results into sparql query using 'values' keyword: challenges cannot allow too many records.
