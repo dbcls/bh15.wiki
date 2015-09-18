@@ -1,6 +1,6 @@
 # VCF to RDF Mapping
 
-The team worked to produce an ontology mapping from Variant Call Format (VCF) files to RDF, to facilitate offline batch conversion of VCF to RDF formats as well as to enable online SPARQL querying of VCF files directly.
+The team worked to produce an ontology mapping and supporting software to expose Variant Call Format (VCF) files as linked data, to facilitate offline batch conversion of VCF to various RDF formats as well as to enable online SPARQL querying of VCF files directly.
 
 ## BioHackathon 2015 Team
 * Worked on by [Raoul](https://github.com/helios), [Arto](https://github.com/bendiken), [Kieron](https://www.ebi.ac.uk/about/people/kieron-taylor), with support by [Pjotr](github.com/pjotrp) and [Jerven](https://github.com/JervenBolleman).
