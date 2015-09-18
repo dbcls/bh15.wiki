@@ -7,7 +7,7 @@
 Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.riken.jp/).
 
 ### Metabolite curation in AtMet metabolome data set and reconstruct pathway from the metabolite (Toshiaki Tokimatsu, Kozo Nishida)
-[Summary PDF](https://drive.google.com/file/d/0B3PBRoJuYfobQlZIeXBNWkh5Q1k/view?usp=sharing)
+[Summary PDF](https://drive.google.com/file/d/0B3PBRoJuYfobUFBhRWZBSjBBSnM/view?usp=sharing)
 
 #### Compound curation
 We have a plan to publish our inhouse plant secondary pathway maps to wikipathways. We needed pathway information about flavonoid modifications in Arabidopsis, because existing pathway databases like KEGG and PlantCyc contained information on general flavonoid pathways. Here, we partially achieved the curation of flavonoid biosynthesis pathway in Arabidopsis. The curated flavonoids include ~100 different compounds from AtMetExpress, KNApSAcK (http://kanaya.naist.jp/KNApSAcK/), and PlantMetabolomics.org (http://plantmetabolomics.vrac.iastate.edu/ver2/). See http://www.wikipathways.com/index.php/Pathway:WP3411. We will continue to expand this pathway, especially flavonoid modification steps. THen our pathway information will be reviewd by curator in Wikipathways. We hope that Wikipathways will convert them into RDF format (http://rdf.wikipathways.org/).
