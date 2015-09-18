@@ -6,6 +6,15 @@
 
 http://purl.org/net/orth  ==> http://miuras.inf.um.es/ontologies/oo.owl
 
+
+### Most relevant changes to the ontology
+* The new permanent URI of the ontology is used
+* Labels and descriptions have been added to all the entities
+* Change in the representation of taxonomic range to enable to store both the name and the id.
+* We have added a new class SequenceUnit, which is a subclass of TaxonomicUnit and becomes the superclass of Gene, Protein and Subgenes. 
+* The class OrthologyGene is removed from the ontology, since we can use sio:Gene.
+* The datatypeproperty identifier is replaced by dct:identifier.
+
 ### Structure of URIs in the ontology
 Options (selected in bold):
 * **http://purl.org/net/orth#OrthologyDataset**
@@ -28,12 +37,3 @@ Options (selected in bold):
 * dpFirstFirst
 * opFirstFirst
 
-**TaxRange**
-
-Currently, some resources provide the taxonomic range using a generic tag in OrthoXMl which allows to create additional properties:
-<property name="TaxRange" value="Chiroptera"/>
-
-OMA is one of the resources providing this information in this way, but as a string. We suggest to add another property to include the taxRangeID, when available:
-<property name="TaxRangeID" value="9397"/>
-
-Then, the tax range in the ontology is a class with one datatype property containing the name and an optional object property which would link to the taxon
