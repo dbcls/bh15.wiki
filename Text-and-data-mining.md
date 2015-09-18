@@ -113,6 +113,8 @@
   * Text annotation API: http://pubdictionaries.org/mapping/text_annotation?dictionaries=BioPortal&matching_method=approximate&max_tokens=6&min_tokens=1&threshold=0.6&top_n=0
 * A sample text is annotated using the dictionary
   * http://pubannotation.org/projects/system-maintenance/docs/sourcedb/PMC/sourceid/13914/divs
+* 10,000 PubMed articles are under annotation
+  * http://pubannotation.org/projects/BioPortalExp (Tudor)
 
 ## Question-Answering
 * New version of LODQA released: http://lodqa.org
