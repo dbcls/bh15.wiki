@@ -43,8 +43,8 @@ We had tried to create cross reference table for the compounds in these maps usi
 ## Proteomics (Shin Kawano, Yuki Moriya, Shujiro Okuda, Tsuyoshi Tabata, Akiyasu C. Yoshizawa, interested: Shuichi Kawashima)
 
 ### Objective
-* list up required metadata for jPOST submission
-* develop RDF schema and ontology
+* listing required metadata for jPOST submission
+* developing RDF schema and ontology
  * [jPOST structure](http://data.dbcls.jp/~kawano/BH15/proteome/jpost.png)
  * [TODO map](http://data.dbcls.jp/~kawano/BH15/proteome/map.pdf)
  * [jPOST repository](http://bioinfo.med.niigata-u.ac.jp/jpost_repository/)
