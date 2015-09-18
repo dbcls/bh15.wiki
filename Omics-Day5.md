@@ -78,5 +78,5 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
  * We updated a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=1530460384) of metadata candidates.
 
 ### Day 3,4
-* Based on the discussion on Day2, we began to build an ontology for the metadata. (continued)
+* Based on the discussion on Day2, we (mainly SK) began to build an ontology for the metadata. (continued)
 
