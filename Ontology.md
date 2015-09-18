@@ -74,3 +74,13 @@ Others (1552/1979 terms) = Manual mapping...
 * ENM: 1
 * DINTO: 1
 * AURA: 1
+
+### Uniprot to OWL
+
+* [UniProtToOWL](UniProtToOWL) is still converting (not enough memory)
+
+### BioHaikuthon
+
+`Nagasaki land
+Japan ethnic group Chinese
+people in Japan`
