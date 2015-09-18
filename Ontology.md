@@ -103,5 +103,5 @@ Others (1552/1979 terms) = Manual mapping...
   * [coagulation](http://purl.obolibrary.org/obo/GO_0007596)
 * A non-semantic Haiku:
   * Biohackathon
-  * Hackers in Japan
+  * Hacking semantics in Japan
   * Coding in the rain
