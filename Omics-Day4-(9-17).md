@@ -28,7 +28,7 @@
 * Discussions with GlyTouCan and MonosaccharideDB on what is a glycan
 * Carbohydrates defined by ChEBI and all of ChEBI downloaded from PubChem for purposes to validate glycan detection algorithms 
 
-* https://docs.google.com/document/d/1sj8tFa-lRCsxGaQ6r2InQ31IQVUkErWOp1EII7WDazo/edit#
+* https://docs.google.com/document/d/1sj8tFa-lRCsxGaQ6r2InQ31IQVUkErWOp1EII7WDazo/edit#heading=h.em4vdc4piwyr
 
 ## Proteomics
 
