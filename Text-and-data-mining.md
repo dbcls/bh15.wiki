@@ -90,7 +90,7 @@
 * Annotation data set deposited
   * PubmedHPO
   * DisGeNet
-* Large data set interchange API
+* Large data set interchange API to be developed.
 
 ### API level interoperability
 * PubAnnotation API for annotation interoperability
