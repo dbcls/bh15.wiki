@@ -135,4 +135,18 @@ Experiment setup:
 
 3) embed the results into sparql query using 'values' keyword: challenges cannot allow too many records.
 
+### Improve performance of a query
+Typical query performed in our group:
+START disease = node:node_auto_index(iri={disease_id})
+MATCH path = **(disease)<-[:subClassOf*0..]-(diseaseSubclass)**-[:hasPhenotype]->(phenotype)
+RETURN distinct phenotype
+
+Expensive to run in big/deep ontologies.
+
+Idea: Index in ElasticSearch the subclasses and superclasses of all the nodes, and delegate the expensive part of the query to ElasticSearch instead of performing it all in Cypher.
+
+Experiment setup:
+* Subset of ontologies used in the Monarch Initiative (2.1G, 74k nodes)
+* Query runtime was divided by half.
+
 ## [[VCF to RDF Mapping]]
