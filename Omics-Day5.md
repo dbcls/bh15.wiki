@@ -71,7 +71,7 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 
 * [jPOST structure](http://data.dbcls.jp/~kawano/BH15/proteome/jpost.png)
 * [TODO map](http://data.dbcls.jp/~kawano/BH15/proteome/map.pdf)
-* [jPOST repository](http://jpost.org/repository/)
+* [jPOST repository](http://bioinfo.med.niigata-u.ac.jp/jpost_repository/)
 
 ### Day 1
 * We discussed about metadata for submitting to jPOST. (SK, YM, SO, TT, ACY)
