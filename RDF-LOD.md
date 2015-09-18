@@ -109,8 +109,8 @@ Progress:
 ## Making Connections between Ensembl and PubMedCentral
 
 * Jee-hyub Kim and Kieron Taylor developed queries of the form:
-`
-    PREFIX obo: <http://purl.obolibrary.org/obo/>
+
+    `PREFIX obo: <http://purl.obolibrary.org/obo/>
     ...
     SELECT ?prefix ?exact ?postfix ?section ?source WHERE {
       ?annotation oa:hasBody ?xref .
@@ -121,8 +121,8 @@ Progress:
       ?selector oa:prefix ?prefix .
       ?selector oa:exact ?exact .
       ?selector oa:postfix ?postfix .
-    VALUES ?xref {<http://purl.uniprot.org/uniparc/UPI0000DA7DCA> ...}}
-`
+    VALUES ?xref {<http://purl.uniprot.org/uniparc/UPI0000DA7DCA> ...}}`
+
 Kieron wishes to establish the extent of crossover between the two resources.
 
 * Script running all Ensembl IDs against PubMed discovered 115 matches
