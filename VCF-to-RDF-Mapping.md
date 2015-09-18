@@ -45,3 +45,16 @@ The `RDF::VCF` gem can be used like any other [RDF.rb](https://github.com/ruby-r
         $stdout.puts statement.inspect
       end
     end
+
+SPARQL Query Interface
+----------------------
+
+    SELECT ?s ?quality WHERE {
+      ?s faldo:location ?location .
+      ?location faldo:reference [ dc:identifier "Y" ] .
+      ?location faldo:begin [ faldo:position ?begin ] .
+      ?location faldo:end [ faldo:position ?end ] .
+      ?s vcf:quality ?quality .
+      FILTER(?begin >= 2749180)
+      FILTER(?end <= 2755180)
+    }
