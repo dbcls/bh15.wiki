@@ -85,3 +85,7 @@ Others (1552/1979 terms) = Manual mapping...
   * [Nagasaki](http://live.dbpedia.org/page/Nagasaki) [land](http://dbpedia.org/resource/land)
   * [Japan](http://live.dbpedia.org/page/Japan) [ethnic group](http://live.dbpedia.org/ontology/ethnicGroup) [Chinese](http://live.dbpedia.org/page/Chinese_people_in_Japan)
   * [people in Japan](http://live.dbpedia.org/page/Chinese_people_in_Japan)
+* From UniProt:
+  * [Amyloid beta](http://www.uniprot.org/uniprot/P05067)
+  * [protein](http://www.uniprot.org/uniprot/P05067) [classified with](http://purl.uniprot.org/core/classifiedWith) [blood](http://purl.obolibrary.org/obo/GO_0007596)
+  * [coagulation](http://purl.obolibrary.org/obo/GO_0007596)
