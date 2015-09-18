@@ -82,5 +82,6 @@ Others (1552/1979 terms) = Manual mapping...
 ### BioHaikuthon
 
 * From DBPedia:
-[Nagasaki](http://live.dbpedia.org/page/Nagasaki) [land](http://dbpedia.org/resource/land)
-[Japan](http://live.dbpedia.org/page/Japan) [Chinese people in Japan](http://live.dbpedia.org/page/Chinese_people_in_Japan)
+** [Nagasaki](http://live.dbpedia.org/page/Nagasaki) [land](http://dbpedia.org/resource/land)
+** [Japan](http://live.dbpedia.org/page/Japan) [ethnic group](http://live.dbpedia.org/ontology/ethnicGroup) [Chinese](http://live.dbpedia.org/page/Chinese_people_in_Japan)
+** [people in Japan](http://live.dbpedia.org/page/Chinese_people_in_Japan)
