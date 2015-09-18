@@ -106,7 +106,7 @@
   * PubDictionaries
 * Respository of PubAannotation-compatible tools to be developed
 
-### PubDictionaries - PubAnnotation application
+### [PubDictionaries](http://pubdictionaries.org) - [PubAnnotation](http://pubannotation.org) application
 * BioPortal dictionary is generated from BioPortal endpoint. ([[labing_properties_in_bioportal]])
   * Dictionary URL: http://pubdictionaries.org/dictionaries/BioPortal
   * Lookup API: http://pubdictionaries.org/mapping/term_to_id?dictionaries=BioPortal&output_format=simple&threshold=0.6&top_n=0
