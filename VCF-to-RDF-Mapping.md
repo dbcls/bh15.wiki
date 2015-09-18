@@ -19,11 +19,11 @@ The team worked to produce an ontology mapping and supporting software to expose
 
 ## Mapping
 
-There are currently two distinct mappings:
+There are currently two distinct mappings, both which are planned to be supported in the RDF::VCF software:
 
 * Ensembl/FALDO. This originates from [BioHackathon 2014 work](https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter) and is presently described in the [RDF::VCF source code](https://github.com/ruby-rdf/rdf-vcf/blob/master/lib/rdf/vcf/record.rb#L124).
 
-* GFVO (Genomic Feature and Variation Ontology). This is described at [BioInterchange/Ontologies](https://github.com/BioInterchange/Ontologies).
+* GFVO (Genomic Feature and Variation Ontology). This is described at [BioInterchange/Ontologies](https://github.com/BioInterchange/Ontologies). Supports GFF3, GTF, GVF, and VCF files.
 
 ## Examples
 
