@@ -3,11 +3,11 @@
 ## Metadata on samples, environments and experimental protocols
 ### Between ontology mapping (annotation?) example
 
- * MSV (msv:http://purl.jp/bio/11/msv/)	Property (skos:http://www.w3.org/2004/02/skos/core#) MIxS (mixs:http://gensc.org/ns/mixs/)
+ * MSV (msv:http://purl.jp/bio/11/msv)	Property (skos:http://www.w3.org/2004/02/skos/core#) MIxS (mixs:http://gensc.org/ns/mixs/)
 
 msv:expAdapterSequence	skos:broadMatch	mixs:adapters
 
- * MEO (meo:http://purl.jp/bio/11/meo/)	Property (skos:http://www.w3.org/2004/02/skos/core#)	EnvO (envo:http://purl.obolibrary.org/obo/ENVO)	EnvO-label
+ * MEO (meo:http://purl.jp/bio/11/meo)	Property (skos:http://www.w3.org/2004/02/skos/core#)	EnvO (envo:http://purl.obolibrary.org/obo/ENVO)	EnvO-label
 
 meo:MEO_0000406	skos:exactMatch	envo:ENVO_00000000	
 
