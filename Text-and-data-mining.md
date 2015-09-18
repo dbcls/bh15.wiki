@@ -109,6 +109,11 @@
 * A sample text is annotated using the dictionary
   * http://pubannotation.org/projects/system-maintenance/docs/sourcedb/PMC/sourceid/13914/divs
 
+## Question-Answering
+* New version of LODQA released: http://lodqa.org
+  * unstable at the moment but will be improved.
+* Setting up for Bio2RDF and UniProt's begun.
+  * not yet finished.
 
 ## Textmining phenotypes
 * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
