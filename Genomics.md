@@ -33,7 +33,10 @@
         * Vigna angularis genome, ver3 (Nov, 2011)
         * Raphanus sativus genome, RSA_r1.0 (May, 2014)
         * Populus trichocarpa genome, v3.0
-    * CRSIRPdirect
+    * [CRSIRPdirect](http://crispr.dbcls.jp/), target-specific design of CRISPR
+      * Incorporating 220+ genomes (CRISPRdirect uses GGGenome API & Jellyfish k-mer counter)
+        * GGGenome API (done)
+        * Creating Jellyfish hash tables (in progress...)
 * Liftover Allele Frequencies of Japanese 1200 exome [HGVD](http://www.genome.med.kyoto-u.ac.jp/SnpDB/) from hg19 to hg38 [Hiro Mishima]
 
 # Day 1
