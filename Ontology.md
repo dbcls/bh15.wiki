@@ -79,7 +79,7 @@ Others (1552/1979 terms) = Manual mapping...
 
 * [UniProtToOWL](UniProtToOWL) is still converting (not enough memory)
 
-## A semantic Haikuthon
+## Semantic Haikuthon
 
 * Code: [https://github.com/leechuck/semantichaiku](https://github.com/leechuck/semantichaiku)
 * From DBPedia:
