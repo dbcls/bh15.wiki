@@ -13,6 +13,11 @@ Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.
 
 - discussed possibility of use of SummarizedExperiment into RDF format. When combining ISAtab (http://www.isa-tools.org/) with SummarizedExperiment, it is partially possible to convert metadata into LinkedISA (http://isa-tools.github.io/linkedISA/) - a conversion tool from ISA-Tab to the RDF. It would be of great help to us.
 
+- integrated "pathview" (http://www.bioconductor.org/packages/release/bioc/html/pathview.html) bioconductor package with PVT. pathview can visualize metabolome profiles based on KEGG pathway-IDs.
+
+- created R package for linkdb RDF client (https://github.com/kozo2/linkdbRDF) to integrate multiple identifiers of major compound databases like PubChem CID, KEGG, and KNApSAcK. This helped our curation of metabolite information, especially plant secondary metabolites like flavonoids and glucosinolates.
+
+
 ## PIERO Reaction Ontology
 
 ## Glycomics
