@@ -145,3 +145,17 @@ Conclusion? Not sure. Demand high, difficulty also high.
 
 ## wwPDB/RDF SPARQL examples (AR Kinjo)
 Making [example queries](https://drive.google.com/file/d/0B0qMbPTiD-w2YkdzSEcwR0JuQ3c/view?usp=sharing) for the NBDC endpoint.
+
+
+# Day 5
+
+## Server for Triple Pattern Fragments (Perl) - Mark
+
+* no significant progress from yesterday.  Discussions with authors of the Triple Pattern Fragments/Plack LDF server code is ongoing.
+
+##  OpenLifeData2SADI  (Mark & Michel)
+
+* new OLD endpoint indexed and config file for SADI written.
+  * just waiting for sparql endpoint to come-up and I will re-register these SADI services.
+
+
