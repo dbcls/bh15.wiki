@@ -31,7 +31,7 @@ Note: Although SWIT is able to generate RDF content and to automatically store i
 ### Status
 * Inparanoid: The H.sapiens-M.Musculus file has been transformed
 * OMA: The complete database has been transformed.
-* TreeFAM: The complete database has been transformed
+* TreeFam: The complete database has been transformed
 
 ### Findings
 The basic mapping file has demonstrated to be able to transform the content of the three databases, but a few interesting issues have arisen. Most of the content has been transformed using the base OrthoXML2OO mapping file, but some resource-specific rules have been necessary.
