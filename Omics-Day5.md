@@ -46,7 +46,7 @@ We had tried to create cross reference table for the compounds in these maps usi
 * listing required metadata for jPOST submission
 * developing RDF schema and ontology of them
  * [jPOST structure](http://data.dbcls.jp/~kawano/BH15/proteome/jpost.png)
- * [TODO map](http://data.dbcls.jp/~kawano/BH15/proteome/map.pdf)
+ * [TODO graph](http://data.dbcls.jp/~kawano/BH15/proteome/map.pdf)
  * [jPOST repository](http://bioinfo.med.niigata-u.ac.jp/jpost_repository/)
 
 ### Day 1
