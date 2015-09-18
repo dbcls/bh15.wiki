@@ -100,6 +100,11 @@
 * MESH: http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/PubAnnotationByMeSH.cgi
 * PhenoCR: http://phenocr.bio-lark.org:5555/pubannotation
 * Demo: http://pubannotation.org/projects/system-maintenance/docs/sourcedb/PubMed/sourceid/1394444
+* Others
+  * Enju dependency parser
+  * Sentence segmentator
+  * PubDictionaries
+* Respository of PubAannotation-compatible tools to be developed
 
 ### PubDictionaries - PubAnnotation application
 * BioPortal dictionary is generated from BioPortal endpoint. ([[labing_properties_in_bioportal]])
