@@ -131,3 +131,21 @@
 
 ## Textmining phenotypes
 * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
+
+## Knowledge graph annotation
+  * Knowledge Graph [Annotator](http://semlab1.liacs.nl:8081/annotator-demo/)  (MarkT, input from Erick, Nuria, Jee-Hyub, Wei, Gang, …)
+    * purpose: service for human curation (-> UIs)
+    * new name! Open Reusable Knowledge graph Annotator: “ORKA”
+    * result 1: Partial implementation of Bookmarklet
+      * parse page for triple statements
+      * display on selection page
+      * need better human readable labels
+      * todo: connect to ORKA API
+      * todo: look at alternative content representation
+    * result 2: better back-end accessibility: [nanopub store interface](http://semlab1.liacs.nl:8081/nanopub-store-api/#!/nanopubs)
+    * result 3: bug fixes, but..
+    * future work
+      * evidence to point to PubAnnotation span (identifier)
+      * query PubAnnotation for evidence suggestions
+      * previous text-mining results in PubAnnotation
+      * train our text-mining algorithms
