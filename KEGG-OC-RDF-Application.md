@@ -1,3 +1,5 @@
+(Akiyasu C. Yoshizawa, Yuki Moriya, Shin Kawano)
+
 * Concept
 
 * KEGG OC RDF
