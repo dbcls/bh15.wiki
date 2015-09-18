@@ -23,7 +23,7 @@ There are currently two distinct mappings, both which are planned to be supporte
 
 * Ensembl/FALDO. This originates from [BioHackathon 2014 work](https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter) and is presently described in the [RDF::VCF source code](https://github.com/ruby-rdf/rdf-vcf/blob/master/lib/rdf/vcf/record.rb#L124).
 
-* GFVO (Genomic Feature and Variation Ontology). This is described at [BioInterchange/Ontologies](https://github.com/BioInterchange/Ontologies). Supports GFF3, GTF, GVF, and VCF files.
+* GFVO (Genomic Feature and Variation Ontology) by Erick, Robert, Michel, et al. This is described in [the paper](https://peerj.com/articles/933/) and at [BioInterchange/Ontologies](https://github.com/BioInterchange/Ontologies). Supports GFF3, GTF, GVF, and VCF files.
 
 ## Examples
 
