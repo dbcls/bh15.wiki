@@ -134,7 +134,7 @@ Evidence of translation will be distinguished by evidence codes: medical-society
 
 The remaining terms are planned to be curated by experts using social curation platform; e.g., phenodisquss software (will be developed until the end of this November by Orphanet)(Tudor). We will plan to hold a small-scale development jamboree for HPO-Japanese focusing on the terms in the targeted field by Japan IRUD project.
 
-HPO-Japanese will be linked to Mammalian Phenotype (MP). Link to MP will contribute to design of experiment using experimental animals. MP will also contribute to translation of the remaining terms.
+HPO-Japanese will be linked to Mammalian Phenotype (MP). Link to MP will contribute to design of experiment using experimental animals. MP will also contribute to translation of the remaining terms (Terue).
 
 We are plan to publish the first release of HPO-Japanese in March 2016. At the same time, we will publish the paper about release of HPO-Japanese.
 
