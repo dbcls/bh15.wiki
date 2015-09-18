@@ -127,7 +127,7 @@ The Japanese Association of Medical Sciences Medical Term Dictionary is an autho
 
 The remaining terms are planned to be curated by experts using social curation platform; e.g., phenodisquss software (will be developed until the end of this November by Orphanet)(Tudor). We will plan to hold a small-scale development jamboree for HPO-Japanese focusing on the terms in the targeted field by Japan IRUD project.
 
-HPO-Japanese will be linked to Mammalian Phenotype (MP). Link to MP is important for conducting experiment using experimental animals. MP will help the remaining terms translation.
+HPO-Japanese will be linked to Mammalian Phenotype (MP). Link to MP will contribute to design of experiment using experimental animals. MP will also contribute to translation of the remaining terms.
 
 We are plan to publish the first draft of HPO-Japanese in March 2016. 
 
