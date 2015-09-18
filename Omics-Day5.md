@@ -33,6 +33,10 @@ Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.
 * Lv.3 Metabolite from PlantMetaolomics.org (Not in Lv.1,2)
 * (All Glucosinolate from litarature)
 
+##### Result
+Finsish manual curation of 108 flavonoids and 38 glucosinolates
+
+
 #### Link the metabolite list to the public databases (KNApSAcK, KEGG, Nikkaji, PubChem, ChEBI, ChEMBL etc.)
 
 #### Reconstruct pathway from the metabolite
