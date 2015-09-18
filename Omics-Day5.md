@@ -80,3 +80,5 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 ### Day 3,4
 * Based on the discussion on Day2, we (mainly SK) began to build an ontology for the metadata. (continued)
 
+### Day 3-5
+* We have developed jPOST RDF scheme and ontology. But not yet finished.
