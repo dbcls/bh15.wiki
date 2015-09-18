@@ -24,7 +24,7 @@ Hierarchical ortholog grouping considered:
 ### How we are transforming the data
 * The transforming process is driven by the [mapping OrthoXML2OrthologyOntology](http://miuras.inf.um.es/ontologies/mappingsOrthoXMLOO.xml) that we have defined between OrthoXML and the [Ontology Orthology] (http://purl.org/net/orth).
 * The transformation is executed using [SWIT](http://sele.inf.um.es/swit). We are not using the SWIT web interface, but [a command line version](command-line-swit)
-* After the transformation, the RDF content is made available in the MBGD servers(see Results section)
+* After the transformation, the RDF content is made available in the MBGD servers (see Results section)
 
 ### Status
 * Inparanoid: The H.sapiens-M.Musculus file has been transformed
@@ -32,7 +32,9 @@ Hierarchical ortholog grouping considered:
 * TreeFAM: The complete database has been transformed
 
 ### Findings
-The basic mapping file has demonstrated to be able to transform the content of the three databases, but .... to be continued.
+The basic mapping file has demonstrated to be able to transform the content of the three databases, but a few interesting issues have arisen. Most of the content has been transformed using the base OrthoXML2OO mapping file, but some resource-specific rules have been necessary.
+
+* Taxonomic range: The taxonomic range provides information of interest for analyzing orthology relations, because they define at which taxon the relation holds. Unfortunately, the OrthoXML format does not provide any specific tag for this purpose, but a generic "property" tag, which enables to define any additional property by providing the pair (name,value). OMA and TreeFam use this "property" for storing the taxonomic range, but in different ways. OMA use "taxRange" as the name of the "property", which stores the name of the taxon. TreeFam uses "taxon_id" and "taxon_name" for the NCBI ID and the name of the taxon.  This lack of standardization has made us to define specific mapping rules for these properties. An extension to OrthoXML to provide standard tags would permit to unify the mapping rules.
 
 
 ### Results
