@@ -15,6 +15,9 @@ http://purl.org/net/orth  ==> http://miuras.inf.um.es/ontologies/oo.owl
 * The class OrthologyGene is removed from the ontology, since we can use sio:Gene.
 * The datatypeproperty identifier is replaced by dct:identifier.
 
+### Pending relevant decision
+* Do we need to represent the flat/hierarchical nature of a cluster? If so, different classes, property?
+
 ### Structure of URIs in the ontology
 Options (selected in bold):
 * **http://purl.org/net/orth#OrthologyDataset**
