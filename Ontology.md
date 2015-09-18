@@ -5,8 +5,7 @@
 
 ### Improvements
 
-* Lots of bugfixes
-* Lots of new issues
+* Lots of bugfixes (Lots of new issues, too)
 * Improved statistics (number of unsatisfiable classes, axioms)
   * OQuare stats coming [Jesualdo]
 * Static pages for indexing
