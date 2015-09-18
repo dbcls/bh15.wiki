@@ -128,3 +128,9 @@ Participants: Atsuko, Kouji, Yasunori ...
 * Bio::PhyloXML is moved to https://github.com/bioruby/bioruby-phyloxml (Naohisa)
   * Bio::PhyloXML is now removed from BioRuby core (https://github.com/bioruby/bioruby)
   * bio-phyloxml gem will soon be released (stopping because of gem upload privilege)
+
+
+# Day 6 
+## Embedding Elasticsearch into SPARQL and Cypher
+Inspired by Aber-owl: embedded DL query into SPARQL (http://aber-owl.net/aber-owl/sparql/)
+Elasticsearch allows [synonym search]
