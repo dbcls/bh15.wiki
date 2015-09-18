@@ -67,10 +67,10 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 ## Glycomics
 * https://docs.google.com/presentation/d/1GNCjlWXGvYpQrX-rbSHRseVQQkkJNiLMGNGJruoUq5w/edit#slide=id.p
 
-## Proteomics (Shin Kawano, Yuki Moriya, Shujiro Okuda, Tsuyoshi Tabata, Akiyasu C. Yoshizawa, interested: Shuichi Kawashima)
+## Proteomics (Shin Kawano, Yu-ki Moriya, Shujiro Okuda, Tsuyoshi Tabata, Akiyasu C. Yoshizawa, interested: Shuichi Kawashima)
 
 ### Day 1
-* We discussed about metadata for submitting to jPOST. (SK, YM, SO, TT, ACY)
+* We discussed about metadata for submitting to jPOST. (SK, YM, SO, ST, ACY)
  * We made a [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=501851780) of metadata candidates.
 
 ### Day 2
@@ -82,3 +82,4 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 
 ### Day 3-5
 * We have developed jPOST RDF [schema](https://github.com/orenogithub/BH15/blob/master/jpost/jpostRDFschema.png) and ontology. But not yet finished.
+ * ![jPOST RDF schema](https://github.com/orenogithub/BH15/blob/master/jpost/jpostRDFschema.png)
