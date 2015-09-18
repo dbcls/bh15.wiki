@@ -133,10 +133,12 @@
 * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
 
 ## Knowledge graph annotation
-  * Knowledge Graph [Annotator](http://semlab1.liacs.nl:8081/annotator-demo/)  (MarkT, input from Erick, Nuria, Jee-Hyub, Wei, Gang, …)
-    * purpose: service for human curation (UIs) directly on knowledge graph -> machine readable annotations
+  * Knowledge Graph [Annotator](http://semlab1.liacs.nl:8081/annotator-demo/)  (MarkT, input from Erick, Nuria, Jee-Hyub, Wei, Gang, MarkW, Michel, …, thank you!)
+    * purpose: service for human curation directly on knowledge graph
+      * UI
+      * machine readable annotations
     * new name! Open Reusable Knowledge graph Annotator: “**ORKA**”
-    * result 1: Partial implementation of Bookmarklet
+    * result 1: UI integration: partial implementation of Bookmarklet
       * parse page for triple statements
       * display on selection page
       * need better human readable labels
