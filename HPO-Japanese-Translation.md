@@ -116,9 +116,6 @@ https://github.com/yayamamo/BH15
 
 ## Day 5
 
-### Use of [The Japanese Association of Medical Sciences Medical Term Dictionary](http://jams.med.or.jp/dic/mdic.html) (Soichi) 
-The Japanese Association of Medical Sciences Medical Term Dictionary is an authorized medical terminology in Japanese. This dictionary and the [Elements of Morphology: Standard Terminology](http://plaza.umin.ac.jp/p-genet/atlas/) should be used for HPO-Japanese. 
-
 ### Progress of Japanese translation 
 11425 terms
 *  [The Japanese Association of Medical Sciences Medical Term Dictionary](http://jams.med.or.jp/dic/mdic.html) (Soichi) : 1807 terms (15.8%)
@@ -131,7 +128,7 @@ The remaining terms are planned to be curated by experts using social curation p
 
 HPO-Japanese will be linked to Mammalian Phenotype (MP). Link to MP will contribute to design of experiment using experimental animals. MP will also contribute to translation of the remaining terms.
 
-We are plan to publish the first draft of HPO-Japanese in March 2016. 
+We are plan to publish the first release of HPO-Japanese called "HPO-Japanese 1" in March 2016. At the same time, we will publish the paper about release of HPO-Japanese 1.
 
 ### Applications using HPO
 * Patient Archive (Australia UDP)(Tudor)
