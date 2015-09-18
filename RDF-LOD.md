@@ -13,7 +13,7 @@ Standardization of RDF data, metadata, ontologies and provenance
   * FAIR Principles - revisited (http://datafairport.org ; https://www.force11.org/group/fairgroup/fairprinciples)  (MarkW, MarkT, MichelD, interested: Erick, Nick) (potential new document describing the principles https://docs.google.com/document/d/1XEW76g3cLqOBmgQZGZOxWB0I1rwQrJSixpWL4UallTc/edit)
   * Server and Client for Triple Pattern Fragments (in Perl + other languages)  (MarkW) (http://www.hydra-cg.com/spec/latest/triple-pattern-fragments/) - a way to expose non-RDF data sources as triples; a way to push SPARQL query resolution to the client, rather than the server. (Client-side algorithm here:  http://ceur-ws.org/Vol-1272/paper_10.pdf)
 * NBDC RDF portal [Akio, Shuichi, Toshiaki]
-* NBDC NikkajiRDF [Issaku Yamada (Glycomics), Toshiaki Tokimatsu (KNApSAcK), Akira Kinjo(PDBj), Gang Fu, Evan Bolton(PubChem), Kouji Kozaki (Hozo), and Tatsuya Kushida (Nikkaji) 
+* [NBDC NikkajiRDF](https://docs.google.com/document/d/1PFNwsXZlK0t6TQaL-X2n1HYL1ClE180Xzu73X5y-fR4/edit) [Issaku Yamada (Glycomics), Toshiaki Tokimatsu (KNApSAcK), Akira Kinjo(PDBj), Gang Fu, Evan Bolton(PubChem), Kouji Kozaki (Hozo), and Tatsuya Kushida (Nikkaji) 
 ]
 
 # Day 1
