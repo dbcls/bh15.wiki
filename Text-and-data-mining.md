@@ -135,7 +135,7 @@
 * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
 
 ## Knowledge graph annotation
-  * Knowledge Graph [Annotator](http://semlab1.liacs.nl:8081/annotator-demo/)  (contact [MarkT](mailto:m.thompson@lumc.nl); input from Erick, Nuria, Jee-Hyub, Wei, Gang, MarkW, Michel, ...  -> Thank you!)
+  * Knowledge Graph [Annotator](http://semlab1.liacs.nl:8081/annotator-demo/)  (contact [MarkT](mailto:m.thompson@lumc.nl); input from Erick, Nuria, Jee-Hyub, Wei, Jin-Dong, Gang, MarkW, Michel, ...  -> Thank you!)
     * purpose: service for human curation directly on knowledge graph
       * UI
       * machine readable annotations
