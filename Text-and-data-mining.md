@@ -74,6 +74,8 @@
 * Manual curated MESH term annotation
    * Integrated the MeSH-PMIDs manual curated annotation in PubAnnotation.
        * E-utilites for accessing the title/abstract and MESH terms.
+          * http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/PubAnnotationByMeSH.cgi
+          * http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/PubAnnotationByPubTator.cgi
        * Disease/Chemical are recognized as two individual categories, otherwise are represented by the general category: "MESH".
        * Gang Fu used SPARQL to extract MeSH synonyms for string match.
        * Exact match with simple pre- and post-processing.
