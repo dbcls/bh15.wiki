@@ -75,6 +75,10 @@ Others (1552/1979 terms) = Manual mapping...
 * DINTO: 1
 * AURA: 1
 
+### BioHackathon usage
+
+(http://leechuck.de/aberowl-stats.png)
+
 ## Uniprot to OWL
 
 * [UniProtToOWL](UniProtToOWL) is still converting (not enough memory)
