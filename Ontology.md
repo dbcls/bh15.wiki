@@ -77,7 +77,7 @@ Others (1552/1979 terms) = Manual mapping...
 
 ### BioHackathon usage
 
-(http://leechuck.de/aberowl-stats.png)
+![](http://leechuck.de/aberowl-stats.png)
 
 ## Uniprot to OWL
 
