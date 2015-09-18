@@ -19,7 +19,7 @@
   * AOE update: Inclusion of RNA-seq data in SRA (Bono, Nakazato, Oishi)
 * GGGenome & CRISPRdirect update (Yuki Naito)
   * Results:
-    * [GGGenome](http://GGGenome.dbcls.jp/) sequence searcher now supports 220+ genomes!
+    * [GGGenome](http://GGGenome.dbcls.jp/) sequence searcher now supports [220+ genomes](http://GGGenome.dbcls.jp/en/help.html#genomelist)!
       * Newly added:
         * Xenopus laevis genome, XenBase/JGI 9.1
         * Xenopus tropicalis genome, XenBase/JGI 9.0
@@ -33,6 +33,7 @@
         * Vigna angularis genome, ver3 (Nov, 2011)
         * Raphanus sativus genome, RSA_r1.0 (May, 2014)
         * Populus trichocarpa genome, v3.0
+    * CRSIRPdirect
 * Liftover Allele Frequencies of Japanese 1200 exome [HGVD](http://www.genome.med.kyoto-u.ac.jp/SnpDB/) from hg19 to hg38 [Hiro Mishima]
 
 # Day 1
