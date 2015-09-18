@@ -35,6 +35,7 @@ Development of tools and applications for Linked Open Data
     * experimental design
     * rdf specification for workflows
     * tools for designing, planning and running experiments (how good should look like, use case)
+  * [[Report BH 2015]]
 * [[Reproducible Software]] and data deployment (Pjotr Prins)
   * GUIX for databases  (Jerven Bolleman, Raoul)
   * Software discovery (Pjotr, Raoul)
