@@ -98,6 +98,7 @@
   * curl -d sourcedb="PubMed" -d sourceid="123456" URL_of_annotation_web_service
 * PubTator: http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/PubTator/PubAnnotationByPubTator.cgi
 * PhenoCR: http://phenocr.bio-lark.org:5555/pubannotation
+* Demo: http://pubannotation.org/projects/system-maintenance/docs/sourcedb/PubMed/sourceid/1394444
 
 ## Textmining phenotypes
 * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
