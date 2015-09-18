@@ -167,7 +167,7 @@ Experiment setup:
   * Reason: Integration between several bioinformatics tools, JSON stdin and stdout (easy to integrate with Bionode).
   * [Streamable CWL](https://github.com/common-workflow-language/cwltool-service) (Peter, Bruno)
   * [CWL Guix package](https://github.com/genenetwork/guix-bioinformatics/blob/master/gn/packages/cwl.scm) (Pjotr, Bruno)
-* Run Docker tarball with [Dat/Hyperos](http://hyperos.io) (Bruno)
+* [Run Docker tarball](https://github.com/bmpvieira/Dockerfiles/blob/master/README.md#run-containers-without-docker) with [Dat/Hyperos](http://hyperos.io) (Bruno)
   * Reason: Run tarball in non-Docker environments (e.g., HPC)
 * Discussion around standards and distribution of containers for bioinformatics (Benedict, Peter, Bruno) 
 * Implemented CWL support within Toil (pip install toil), a scaleable workflow execution engine (Peter, Benedict)
