@@ -33,13 +33,10 @@ Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.
 * Lv.3 Metabolite from PlantMetaolomics.org (Not in Lv.1,2)
 * (All Glucosinolate from litarature)
 
-##### Result
-Finsish manual curation of 108 flavonoids and 38 glucosinolates
-
-
-#### Link the metabolite list to the public databases (KNApSAcK, KEGG, Nikkaji, PubChem, ChEBI, ChEMBL etc.)
-
-#### Reconstruct pathway from the metabolite
+##### Result and future work
+- Finsish manual curation of 108 flavonoids and 38 glucosinolates
+- Link the metabolite list to the public databases (KNApSAcK, KEGG, Nikkaji, PubChem, ChEBI, ChEMBL etc.)
+- Reconstructing pathway from the metabolite
 
 ### Developing a webapp with R/shiny (Atushi Fukushima & Kozo Nishida)
 - developed a webapp called PVT (Prime Visualization Tool) with shiny framework and have fixed some bugs. As an example, we constructed a toy app for correlation network based on d3Network. You will be able to check https://github.com/afukushima/PVT.
