@@ -158,7 +158,7 @@ Experiment setup:
 ## [[VCF to RDF Mapping]]
 
 ## Reproducible and distributable software and data
-* Use [Bionode](http://bionode.io) for streamable workflow (Bruno)
+* Use [Bionode](http://bionode.io) for [streamable workflow](https://github.com/bionode/bionode-flow/blob/master/index.ls) (Bruno)
   * Reason: Node.js events and Streams are very flexible for scalable pipelines and workflows
 * Use [Guix](http://www.gnu.org/software/guix) for package management
   * Reason: Reproducible software installation, dependency management, toolchain independent from OS.
