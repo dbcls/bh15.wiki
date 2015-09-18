@@ -33,7 +33,7 @@
         * Vigna angularis genome, ver3 (Nov, 2011)
         * Raphanus sativus genome, RSA_r1.0 (May, 2014)
         * Populus trichocarpa genome, v3.0
-    * [CRSIRPdirect](http://crispr.dbcls.jp/), target-specific design of CRISPR
+    * [CRSIRPdirect](http://crispr.dbcls.jp/), target-specific guide RNA design for CRISPR
       * Incorporating 220+ genomes (CRISPRdirect uses GGGenome API & Jellyfish k-mer counter)
         * GGGenome API (done)
         * Creating Jellyfish hash tables (in progress...)
