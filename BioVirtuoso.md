@@ -10,4 +10,4 @@ Participants: Hiro Mishima, Jeremy Nguyen Xuan, Tudor Grosa
 * Containers are all updated using Momarch Initiative's TTLs. Documents are also updated.
 * A SPARQL endpoint using bio-virtuoso is at http://www6069ui.sakura.ne.jp:8890/sparql . To test, please submit "SELECT DISTINCT ?g WHERE { GRAPH ?g {?s ?p ?o .}}"
 * try to make sample web-apps using Bio-virtuoso. 
-  * A tiny sample using BioVirtuoso + TogoStanza is at http://www6069ui.sakura.ne.jp:8080/stanza/bio-virtuoso/help.html 
+  * A tiny sample using BioVirtuoso + TogoStanza2 (JS based) is at http://www6069ui.sakura.ne.jp:8080/stanza/bio-virtuoso/help.html 
