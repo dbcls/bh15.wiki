@@ -20,9 +20,13 @@ Constructing Arabidopsis metabolome database, AtMetExpress (http://atmetexpress.
 
 ## PIERO Reaction Ontology
 * Data curation (adding/correcting more terminology)
+
 ** Data format to add more reactions
+
 * RDF standardization (following the guidelines)
+
 ** Definition page for predicates
+
 * R package distribution (for the benefit to the potential users)
 
 ## Glycomics
