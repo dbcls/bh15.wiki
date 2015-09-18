@@ -69,5 +69,10 @@ http://www.researchgate.net/publication/262936829_A_geologic_timescale_ontology_
   ( 250,000 fossils from Florida Museum, etc.)
   ( The International Commission on Stratigraphy )
 
+# Day 5
+
+
+
+
 ###Liftover HGVD
 * see [[HGVDinHg38]]
