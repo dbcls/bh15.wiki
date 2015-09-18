@@ -141,6 +141,7 @@ Experiment setup:
 
 ### Improve performance of a query
 Typical query performed in our group:
+
 START disease = node:node_auto_index(iri={disease_id})
 MATCH path = **(disease)<-[:subClassOf*0..]-(diseaseSubclass)**-[:hasPhenotype]->(phenotype)
 RETURN distinct phenotype
