@@ -102,6 +102,3 @@ Others (1552/1979 terms) = Manual mapping...
   * [protein](http://www.uniprot.org/uniprot/P05067) [classified with](http://purl.uniprot.org/core/classifiedWith) [blood](http://purl.obolibrary.org/obo/GO_0007596)
   * [coagulation](http://purl.obolibrary.org/obo/GO_0007596)
 * A non-semantic Haiku:
-  * Biohackathon
-  * Hacking semantics in Japan
-  * Coding in the rain
