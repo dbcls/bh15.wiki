@@ -154,3 +154,18 @@ Experiment setup:
 * Query runtime was divided by half.
 
 ## [[VCF to RDF Mapping]]
+
+## Reproducible and distributable software and data
+* Use [Bionode](http://bionode.io) for streamable workflow (Bruno)
+  * Reason: Node.js events and Streams are very flexible for scalable pipelines and workflows
+* Use [Guix](http://www.gnu.org/software/guix) for package management
+  * Reason: Reproducible software installation, dependency management, toolchain independent from OS.
+  * [Docker](http://docker.com) container [with Guix](https://github.com/bmpvieira/Dockerfiles/tree/master/guix) (Bruno, Pjotr, Raoul)
+* Use [CWL](http://common-workflow-language.github.io) for tools integration
+  * Reason: Integration between several bioinformatics tools, JSON stdin and stdout (easy to integrate with Bionode).
+  * [Streamable CWL](https://github.com/common-workflow-language/cwltool-service) (Peter, Bruno)
+  * [CWL Guix package](https://github.com/genenetwork/guix-bioinformatics/blob/master/gn/packages/cwl.scm) (Pjotr, Bruno)
+* Run Docker tarball with [Dat/Hyperos](http://hyperos.io) (Bruno)
+  * Reason: Run tarball in non-Docker environments (e.g., HPC)
+* Discussion around standards and distribution of containers for bioinformatics (Benedict, Peter, Bruno) 
+* Implemented CWL support within Toil (pip install toil), a scaleable workflow execution engine (Peter, Benedict)
