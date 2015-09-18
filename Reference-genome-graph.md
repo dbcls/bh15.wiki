@@ -1,6 +1,6 @@
 Assume using [VG](https://github.com/ekg/vg) as an input source.
 
-One can generate a test json file using this bash script
+One can generate a test json file using this bash script [pull request at VG](https://github.com/ekg/vg/pull/103)
 ```
 #!/bin/bash
 ((
@@ -43,7 +43,14 @@ Longest sequence fragment
 ```
 sparql --data x.nt "SELECT (max(?len) as ?maxlen) WHERE  { ?x  <rdf:value> ?s . BIND (strlen(?s) as ?len)}"
 ```
-#Draft stuff
+
+## Work still to be done
+* Generate stabilish IRIs for nodes in the graphs
+* Determine what terms/predicates we should use to describe the relations captured in the graph.
+* Instead of using multi pass sed/jq bash script actually writeout a RDF serialisation from the C++ code.
+
+
+##Draft stuff while working on the idea
 In your git checkout of VG
 
 ```
@@ -53,7 +60,7 @@ In your git checkout of VG
 jq . ./test/x.json > ./test/nx.json 
 ```
 
-#Idea1: Use jq to format output as [RDF/JSON](http://jena.apache.org/documentation/io/rdf-json.html)
+##Idea1: Use jq to format output as [RDF/JSON](http://jena.apache.org/documentation/io/rdf-json.html)
 
 Convert the "Nodes" into simple triples where the nodid is related to the sequence
 ```
