@@ -77,9 +77,6 @@ Finsish manual curation of 108 flavonoids and 38 glucosinolates
 * ACY and TT visited Kyushu University to discuss about it with our wet collaborator.
  * We updated the [list](https://docs.google.com/spreadsheets/d/1qHJOUzgGe8VfohvV7DK_V-Srl5aZGpl6P_iSsBEeVuE/edit#gid=1530460384) of metadata candidates.
 
-### Day 3,4
-* Based on the discussion on Day2, we (mainly SK) began to build an ontology for the metadata. (continued)
-
 ### Day 3-5
-* We have developed jPOST RDF [schema](https://drive.draw.io/#G0BwK2V_eTQIUNNDdyV0VQTnZmckk) and [ontology](https://github.com/orenogithub/BH15/blob/master/jpost/jpost_pure.owl). But not yet finished.
+* We (mainly SK) have developed jPOST RDF [schema](https://drive.draw.io/#G0BwK2V_eTQIUNNDdyV0VQTnZmckk) and [ontology](https://github.com/orenogithub/BH15/blob/master/jpost/jpost_pure.owl). But not yet finished.
  * ![jPOST RDF schema](https://github.com/orenogithub/BH15/blob/master/jpost/jpostRDFschema.png)
