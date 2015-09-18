@@ -7,12 +7,13 @@ The team worked to produce an ontology mapping from Variant Call Format (VCF) fi
 * Based on [previous work](https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter) at BioHackathon 2014 by [Raoul](https://github.com/helios) and [Francesco](https://github.com/fstrozzi).
 
 ## Software Produced
-* https://github.com/ruby-rdf/rdf-vcf
-  * Installable with `jruby -S gem install rdf-vcf`. (Requires JRuby 9.0+.)
+* https://github.com/ruby-rdf/rdf-vcf (RDF::VCF plugin for RDF.rb)
+  * Released on RubyGems, installable with `jruby -S gem install rdf-vcf`. (Requires JRuby 9.0+.)
   * Includes a CLI tool called `vcf2rdf` to transform VCF files into RDF in batch processes.
   * Implements an RDF.rb reader for VCF and BCF files, supporting also bgzipped and indexed files.
-* https://github.com/helios/bio-sparql-otf
-  * Implements 
+* https://github.com/helios/bio-sparql-otf (OTF)
+  * Implements a proof-of-concept-quality SPARQL backend for VCF files, based on RDF.rb and RDF::VCF.
+  * Based on BioHackathon 2014 work: https://github.com/dbcls/bh14/wiki/On-The-Fly-RDF-converter
 
 Examples
 ========
