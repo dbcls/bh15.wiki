@@ -115,5 +115,14 @@
 * Setting up for Bio2RDF and UniProt's begun.
   * not yet finished.
 
+## Phenotype data analytics
+* Processed NCBI disease - gene corpus and the HPO annotation corpus - ~6.5Mio abstracts
+* Results:
+ * Gene & GO BP annotations for 4,722 diseases
+ * HPO TF-IDF annotations for 4,691 diseases
+ * ~5,000 HPO terms
+ * ~8,000 GO BP terms
+* Integrated: a large HP - GO BP association matrix based on additive TF-IDF scores
+
 ## Textmining phenotypes
 * Drug labels and human/mouse/rat phenotypes: first attempt at http://aber-owl.net/aber-owl/diseasephenotypes/drugs/
