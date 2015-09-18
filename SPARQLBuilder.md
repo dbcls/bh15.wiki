@@ -9,6 +9,7 @@
  * LSDB archive includes more than 300 datasets
  * We selected 9 datasets for alpha version from the datasets
  * http://sparqlbuilder.org/dba/
-* An instance of SPARQL Builder with uploaded SPARQL Builder metadata 
- * cooperation with Arto 
- * http://sparqlbuilder.org/mydb/
+* An instance of SPARQL Builder with function for uploading SPARQL Builder metadata for your DB 
+ * cooperation with Arto from Dydra
+  * Dydra can now generate SB metadata when uploading your RDF data
+ * http://sparqlbuilder.org/mydb/ accepts SB metadata made by external tools such as Dydra
