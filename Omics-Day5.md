@@ -37,7 +37,7 @@ We had tried to create cross reference table for the compounds in these maps usi
  Definition page for predicates
 
 
-## Glycomics
+## Glycomics (Aoki, Paul; Bolton, Evan; Fu, Gang; Kawashima, Shuichi; Kinjo, Akira; Kotera, Masaaki; Kushida, Tatsuya; Lütteke, Thomas; Matsubara, Masaaki; Okuda, Shujiro; Shinmachi, Daisuke; Tokimatsu, Toshiaki; Yamada, Issaku)
 * https://docs.google.com/presentation/d/1GNCjlWXGvYpQrX-rbSHRseVQQkkJNiLMGNGJruoUq5w/edit#slide=id.p
 
 ## Proteomics (Shin Kawano, Yuki Moriya, Shujiro Okuda, Tsuyoshi Tabata, Akiyasu C. Yoshizawa, interested: Shuichi Kawashima)
