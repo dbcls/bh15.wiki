@@ -137,5 +137,7 @@ Elasticsearch allows synonym search (doc: https://www.elastic.co/guide/en/elasti
 
 Experiment setup: 
 1) Elasticsearch index of PubMed title (data file 2.4G, index file 1.7G)
+
 2) search phrase: "drug treat disease" returned 415 230 records;  "gene mutation cause disease" returned 598 057 records.
+
 3) embed the results into sparql query using 'values' keyword: challenges cannot allow too many records.
