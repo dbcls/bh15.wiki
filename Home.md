@@ -37,6 +37,8 @@ The room-wide chat channel on Freenode IRC is #biohack15.
 
 Plan for the review manuscript will be put here.
 
+* https://docs.google.com/document/d/13YNayrON1_FUg3TvDc8mwUbf15GLA0Pqpi7HxKMDHrA/edit?usp=sharing
+
 ## Tweets
 
 The meeting hashtag is [#biohack15](https://twitter.com/search?q=%23biohack15)
