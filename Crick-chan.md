@@ -33,6 +33,9 @@ Crick-chan mimics the architecture, and works as follows:
 UPDATED (2015.09.18 21:35JST) v.0.3
  * Crick-chan now embeds ALICE-bot v.1 (ProgramV 0.09) for general chatting, when question has (keyterm < 2 && isBio != 1)
 
+UPDATED (2015.09.20 01:34JST) v.0.4
+ * Crick-chan now embeds G-language Genie (https://github.com/dbcls/bh12/wiki/G-language-project) for gene-centric information retrieval and genome analysis methods.
+
 ### Crick-chan software
 
 Crick-chan is accessible at: 
