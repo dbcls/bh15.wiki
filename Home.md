@@ -13,8 +13,6 @@ BioHackathon 2015 action items (drafted in the Google Docs at [http://tinyurl.co
 
 The room-wide chat channel on Freenode IRC is #biohack15.
 
-[Intro](https://docs.google.com/presentation/d/1TX9vwO87L_6c6kDMOZA5WxKFBlK608dJc9KiRCXrjr0/edit?usp=sharing)
-
 ## Symposium slides
 
 * [BioHackathon2015](http://www.slideshare.net/misshie/biohackathon-2015-in-nagasaki) by [@mishima_eng](https://twitter.com/mishima_eng)
@@ -33,6 +31,10 @@ The room-wide chat channel on Freenode IRC is #biohack15.
 * [￼AOE: All of publicly available gene expression data](http://figshare.com/articles/_AOE_All_of_publicly_available_gene_expression_data/1540820) by [@drbonohu](https://twitter.com/drbonohu)
 * [D2RQ mapper that gives RDF powers to RDB](http://yayamamo.github.io/BH15/D2RQmapper@bh15) by [@yayamamo](https://twitter.com/yayamamo)
 
+### Wrap-up
+
+* [Intro](https://docs.google.com/presentation/d/1TX9vwO87L_6c6kDMOZA5WxKFBlK608dJc9KiRCXrjr0/edit?usp=sharing)
+
 ## Publication
 
 Plan for the review manuscript will be put here.
@@ -45,4 +47,5 @@ The meeting hashtag is [#biohack15](https://twitter.com/search?q=%23biohack15)
 
 ## Photos
 
-[Group photos](https://flic.kr/s/aHskkhSA8R)
+* [Group photos](https://flic.kr/s/aHskkhSA8R)
+* [Kieron's photos](https://photos.google.com/share/AF1QipM4ewKtCb4K-gsYBiQ7JN0SEGNjS-RWJBIp6Qg_XprzRoKblnU2mZFy_mu4ZlRXuA?key=M0VaTV9MUnEyVmtaaG1hYWlSRFJ2bEJzMXEwWDBB)
