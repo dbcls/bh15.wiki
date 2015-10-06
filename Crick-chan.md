@@ -46,6 +46,8 @@ https://github.com/gaou/crick-chan
 requires G-language Genome Analysis Environment.
 
 ### Examples
+http://www.g-language.org/wiki/_media/crick-chan-fig.png
+
 1. What genes are associated with Alzheimer disease?
 2. What is G-language Genome Analysis Environment?
 3. Who is Luke Skywalker married to?
