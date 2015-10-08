@@ -19,6 +19,7 @@ The room-wide chat channel on Freenode IRC is #biohack15.
 * [The UniProt SPARQL endpoint in production](http://www.slideshare.net/jervenbolleman/sparqluniprotorg-in-production)
 * [Efforts in the semantic standardization of orthology content](https://speakerdeck.com/jesualdotomasfernandezbreis/efforts-in-the-semantic-standardization-of-orthology-content)
 * [Applying RDF/SPARQL   to ortholog databases](http://mbgd.genome.ad.jp/sparql/docs/Chiba8.pdf)
+* [DisGeNET: A discovery platform for the dynamical exploration of human diseases and their genes](http://www.slideshare.net/nuriaqueraltrosinach/disgenet-a-discovery-platform-for-the-dynamical-exploration-of-human-diseases-and-their-genes)
 
 ### Software development in bioinformatics
 
