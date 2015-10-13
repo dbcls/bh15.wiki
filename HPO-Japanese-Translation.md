@@ -7,7 +7,7 @@ Participants: Hiroyuki Mishima, Terue Takatsuki, Yasunori Yamamoto, Soichi Ogish
 * [HPO (@bioportal)](http://bioportal.bioontology.org/ontologies/HP)
 * [HPO](http://www.human-phenotype-ontology.org/)
 
-HPO has 11,516 unique concepts, and has a conceptually hierarchical structure using the rdfs:subClassOf predicate. Some concepts have multiple paths from the root, and the following statistics shows the numbers of the concepts (left) at each depth (right).
+HPO has 11,425 unique concepts, and has a conceptually hierarchical structure using the rdfs:subClassOf predicate. Some concepts have multiple paths from the root, and the following statistics shows the numbers of the concepts (left) at each depth (right).
 ```
       4 1
      41 2
