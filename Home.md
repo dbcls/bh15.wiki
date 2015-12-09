@@ -15,6 +15,8 @@ The room-wide chat channel on Freenode IRC is #biohack15.
 
 ## Symposium slides
 
+[Video recordings](https://www.youtube.com/playlist?list=PL0uaKHgcG00bSajcVd8qIQ__Mss8xkPoH) of the selected symposium talks are made available on YouTube (Nov 2015).
+
 * [BioHackathon2015](http://www.slideshare.net/misshie/biohackathon-2015-in-nagasaki) by [@mishima_eng](https://twitter.com/mishima_eng)
 * [The UniProt SPARQL endpoint in production](http://www.slideshare.net/jervenbolleman/sparqluniprotorg-in-production)
 * [Efforts in the semantic standardization of orthology content](https://speakerdeck.com/jesualdotomasfernandezbreis/efforts-in-the-semantic-standardization-of-orthology-content)
