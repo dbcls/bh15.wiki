@@ -29,6 +29,10 @@ Then, we can distinguish the following:
 * Suggested solution: Transform statement in: at least one member of XYZ_all is located in membrane (or participates in process, etc.): `XYZ_all SubClassOf: has-member some (located-in some GO:321)`, or for processes: `XYZ_all SubClassOf: has-member some (participates-in some GO:321)`
 * This is in OWL-EL!
 
+## Open questions
+
+* given a DL Query `Q`, how can we decide whether to rewrite the query (to use the set representation of proteins) or use the class for individual proteins?
+
 ## Example and code
 
 * Small example conversion of two protein entries in UniProt is at [http://aber-owl.net/aber-owl/diseasephenotypes/drugs/uniprot-test.owl](http://aber-owl.net/aber-owl/diseasephenotypes/drugs/uniprot-test.owl) 
