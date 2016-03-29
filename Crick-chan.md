@@ -36,6 +36,10 @@ UPDATED (2015.09.18 21:35JST) v.0.3
 UPDATED (2015.09.20 01:34JST) v.0.4
  * Crick-chan now embeds G-language Genie (https://github.com/dbcls/bh12/wiki/G-language-project) for gene-centric information retrieval and genome analysis methods.
 
+UPDATED (2016.03.29 18:54JST) v.0.5
+ * Crick-chan now first categorize the query as 1. Personal question, 2. Keyword question, 3. natural language question. Personal questions are handled by AIML, keyword questions are redirected to Wikipedia, and other questions are handled by the existing Crick-chan engine.
+
+
 ### Crick-chan software
 
 Crick-chan is accessible at: 
