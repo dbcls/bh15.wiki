@@ -39,6 +39,9 @@ UPDATED (2015.09.20 01:34JST) v.0.4
 UPDATED (2016.03.29 18:54JST) v.0.5
  * Crick-chan now first categorize the query as 1. Personal question, 2. Keyword question, 3. natural language question. Personal questions are handled by AIML, keyword questions are redirected to Wikipedia, and other questions are handled by the existing Crick-chan engine.
 
+UPDATED (2016.03.29 19:51JST) v.0.6
+ * Crick-chan now handles generic question first using Evi (http://www.evi.com). When the question is considered a math question, it is redirected to WolframAlpha API. (https://www.wolframalpha.com)
+
 
 ### Crick-chan software
 
