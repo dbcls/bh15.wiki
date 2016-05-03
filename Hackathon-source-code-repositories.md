@@ -7,3 +7,4 @@ This page lists the locations of source code repositories that BioHackathon part
 - https://github.com/kozo2/linkdbRDF - R client library for LinkDB RDF Endpoint
 - https://github.com/bio-ontology-research-group/uniprot2owl/ - UniProt to OWL conversion
 - https://github.com/orenogithub/BH15 - jPost RDF schema and ontology
+- https://github.com/NuriaQueralt/disgenet/tree/bh15 - DisGeNET-RDF parser scripts
