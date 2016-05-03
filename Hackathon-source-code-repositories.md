@@ -5,3 +5,4 @@ This page lists the locations of source code repositories that BioHackathon part
 - https://github.com/wilkinsonlab/OpenLifeData2SADI - OpenLifeData2SADI
 - https://github.com/ruby-rdf/rdf-vcf - reader plugin for Variant Call Format (VCF) files
 - https://github.com/kozo2/linkdbRDF - R client library for LinkDB RDF Endpoint
+- https://github.com/bio-ontology-research-group/uniprot2owl/ - UniProt to OWL conversion
