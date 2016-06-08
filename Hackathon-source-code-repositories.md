@@ -9,3 +9,7 @@ This page lists the locations of source code repositories that BioHackathon part
 - https://github.com/orenogithub/BH15 - jPost RDF schema and ontology
 - https://github.com/NuriaQueralt/disgenet/tree/bh15 - DisGeNET-RDF parser scripts
 - https://github.com/leechuck/semantichaiku - semantic haiku
+- https://github.com/genenetwork/guix - GNU Guix build system for Rubygems etc.
+- https://github.com/pjotrp/guix-notes - GNU Guix notes
+- https://github.com/genenetwork/guix-bioinformatics - Guix packages
+- https://hub.docker.com/r/bmpvieira/guix/ - Guix Docker image by Bruno
