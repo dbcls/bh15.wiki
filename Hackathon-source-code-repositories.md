@@ -15,4 +15,5 @@ This page lists the locations of source code repositories that BioHackathon part
 - https://github.com/vgteam/vg - variant graphs
 - https://github.com/misshie/bio-virtuoso - Bio-Virtuoso docker container
 - https://github.com/helios/ensembl-docker - EnsEMBL API in docker
+- https://github.com/ga4gh/tool-registry-service-schemas - discovering genomics tools
 - https://hub.docker.com/r/bmpvieira/guix/ - Guix Docker image by Bruno
