@@ -12,4 +12,5 @@ This page lists the locations of source code repositories that BioHackathon part
 - https://github.com/genenetwork/guix - GNU Guix build system for Rubygems etc.
 - https://github.com/pjotrp/guix-notes - GNU Guix notes
 - https://github.com/genenetwork/guix-bioinformatics - Guix packages
+- https://github.com/vgteam/vg - variant graphs
 - https://hub.docker.com/r/bmpvieira/guix/ - Guix Docker image by Bruno
