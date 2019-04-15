@@ -1,5 +1,5 @@
 This page lists the locations of source code repositories that BioHackathon participants committed code to.
-- https://github.com/rvosa/bh15 - ortholog/fossil pipeline
+- https://github.com/rvosa/bh15-fossil-paralogy - ortholog/fossil pipeline
 - https://github.com/qfo/OrthologyOntology - Orthology Ontology
 - https://github.com/FAIRDataInitiative/DataFairPort - Data FAIR Port
 - https://github.com/wilkinsonlab/OpenLifeData2SADI - OpenLifeData2SADI
